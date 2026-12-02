@@ -1,5 +1,158 @@
 {
- "agg_days": {},
+ "agg_days": {
+  "2026-12-01": {
+   "closes": {
+    "2308": 1165.0,
+    "2330": 2280.0,
+    "2360": 1290.0,
+    "2368": 989.0,
+    "3017": 2900.0,
+    "3036": 174.5,
+    "3231": 167.0,
+    "3665": 1825.0,
+    "5274": 11190.0,
+    "6139": 624.0,
+    "6213": 479.0,
+    "6669": 1660.0,
+    "6805": 1930.0
+   },
+   "date": "2026-12-01",
+   "day_chg": null,
+   "dividends": [],
+   "flags": [],
+   "index": 100.0,
+   "taiex": 41540.04,
+   "taiex_tr": 96064.46,
+   "trades": [
+    {
+     "code": "2330",
+     "px": 2280.0,
+     "reason": "基期",
+     "side": "buy",
+     "units": 0.004385964912
+    },
+    {
+     "code": "2308",
+     "px": 1165.0,
+     "reason": "基期",
+     "side": "buy",
+     "units": 0.008583690987
+    },
+    {
+     "code": "3231",
+     "px": 167.0,
+     "reason": "基期",
+     "side": "buy",
+     "units": 0.05673413174
+    },
+    {
+     "code": "6669",
+     "px": 1660.0,
+     "reason": "基期",
+     "side": "buy",
+     "units": 0.005135783133
+    },
+    {
+     "code": "5274",
+     "px": 11190.0,
+     "reason": "基期",
+     "side": "buy",
+     "units": 0.0006255585344
+    },
+    {
+     "code": "3665",
+     "px": 1825.0,
+     "reason": "基期",
+     "side": "buy",
+     "units": 0.003835616438
+    },
+    {
+     "code": "3036",
+     "px": 174.5,
+     "reason": "基期",
+     "side": "buy",
+     "units": 0.04011461318
+    },
+    {
+     "code": "2368",
+     "px": 989.0,
+     "reason": "基期",
+     "side": "buy",
+     "units": 0.007077856421
+    },
+    {
+     "code": "2360",
+     "px": 1290.0,
+     "reason": "基期",
+     "side": "buy",
+     "units": 0.005426356589
+    },
+    {
+     "code": "3017",
+     "px": 2900.0,
+     "reason": "基期",
+     "side": "buy",
+     "units": 0.002413793103
+    },
+    {
+     "code": "6139",
+     "px": 624.0,
+     "reason": "基期",
+     "side": "buy",
+     "units": 0.008012820513
+    },
+    {
+     "code": "6805",
+     "px": 1930.0,
+     "reason": "基期",
+     "side": "buy",
+     "units": 0.002590673575
+    },
+    {
+     "code": "6213",
+     "px": 479.0,
+     "reason": "基期",
+     "side": "buy",
+     "units": 0.01043841336
+    }
+   ],
+   "verified": true
+  },
+  "2026-12-02": {
+   "closes": {
+    "2308": 1125.0,
+    "2330": 2310.0,
+    "2360": 1250.0,
+    "2368": 921.0,
+    "3017": 2830.0,
+    "3036": 170.0,
+    "3231": 165.0,
+    "3665": 1695.0,
+    "5274": 11165.0,
+    "6139": 604.0,
+    "6213": 516.0,
+    "6669": 1555.0,
+    "6805": 1830.0
+   },
+   "date": "2026-12-02",
+   "day_chg": -2.46,
+   "dividends": [],
+   "flags": [],
+   "index": 97.5403,
+   "taiex": 41252.01,
+   "taiex_tr": 95398.35,
+   "trades": [
+    {
+     "code": "6213",
+     "px": 516.0,
+     "reason": "減碼價",
+     "side": "sell",
+     "units": 0.005219206681
+    }
+   ],
+   "verified": true
+  }
+ },
  "agg_events": {
   "2026-12-01-01": {
    "approved": true,
@@ -7,69 +160,83 @@
    "date": "2026-12-01",
    "text": "規則與選股定案：規格與選股結果經 Fable AGREE (final)，使用者 2026-12-01 06:41 選定方案 C15-M（最低權重 5%，13 檔，選股日 2026-11-30 收盤）。定案早於當天 13:30，基期是當天收盤：2026-12-01 收盤時，指數將照規則以收盤價全部買進 13 檔、保留現金 5%，指數設為 100；基期不回溯。這是假設性模型組合的規則紀錄，不是買賣建議。",
    "type": "finalize"
+  },
+  "2026-12-01-02": {
+   "approved": true,
+   "code": null,
+   "date": "2026-12-01",
+   "text": "基期日：2026-12-01 收盤，指數設為 100。指數照規則以收盤價全部買進 13 檔：台積電、台達電、緯創、緯穎、信驊、貿聯-KY、文曄、金像電、致茂、奇鋐、亞翔、富世達、聯茂。持股 95.00%，保留現金 5.00%。這是假設性模型組合的記帳，不是買賣建議。",
+   "type": "base"
+  },
+  "2026-12-02-01": {
+   "approved": true,
+   "code": "6213",
+   "date": "2026-12-02",
+   "text": "聯茂 收盤 516 ≥ 減碼價 458.8，賣出一半（2.693 點入現金），記為已減碼；重跑補回前不再因減碼價賣出。",
+   "type": "trim"
   }
  },
  "agg_meta": {
   "current": {
-   "base_date": null,
+   "base_date": "2026-12-01",
    "base_date_planned": "2026-12-01",
-   "bench_px": null,
-   "bench_tr": null,
+   "bench_px": 99.3066,
+   "bench_tr": 99.3066,
    "cash": {
-    "proceeds": 0.0,
+    "proceeds": 2.6931,
     "reserve": 5.0
    },
-   "day_chg": null,
+   "day_chg": -2.46,
    "div_cum": 0.0,
-   "fees_memo": 0.0,
+   "fees_memo": 0.1473,
    "finalized_at": "2026-12-01T06:41:45+08:00",
    "groups": [
     {
      "name": "AI伺服器ODM",
-     "w": 18.0
+     "w": 17.78
     },
     {
      "name": "電源/被動/連接器",
-     "w": 17.0
-    },
-    {
-     "name": "CCL/PCB",
-     "w": 12.0
+     "w": 16.57
     },
     {
      "name": "散熱/滑軌/機殼",
-     "w": 12.0
+     "w": 11.86
     },
     {
      "name": "晶圓代工",
-     "w": 10.0
+     "w": 10.39
+    },
+    {
+     "name": "CCL/PCB",
+     "w": 9.44
     },
     {
      "name": "IC設計",
-     "w": 7.0
-    },
-    {
-     "name": "測試介面/設備",
-     "w": 7.0
+     "w": 7.16
     },
     {
      "name": "電子通路",
-     "w": 7.0
+     "w": 6.99
+    },
+    {
+     "name": "測試介面/設備",
+     "w": 6.95
     },
     {
      "name": "廠務工程",
-     "w": 5.0
+     "w": 4.96
     }
    ],
    "holdings": [
     {
-     "base_close": null,
+     "base_close": 2280.0,
      "cap_tier": 15.0,
      "code": "2330",
-     "contrib": null,
+     "contrib": 0.1316,
      "flag": null,
      "group": "晶圓代工",
-     "last_close": null,
+     "last_close": 2310.0,
      "name": "台積電",
      "rank": 3,
      "scores": {
@@ -78,34 +245,34 @@
       "total": 65.2,
       "val": 47.7
      },
-     "since_base": null,
-     "state": "待基期",
+     "since_base": 1.32,
+     "state": "持有",
      "tech": {
       "above_ma52": true,
       "exit_date": null,
       "exit_signal": "none",
       "m_below_ma52": false,
-      "ma52": 2120.66,
+      "ma52": 2121.23,
       "ma52_slope": "up",
       "multi_year_high": true,
-      "off_high_pct": -11.8,
-      "rs_12m_pp": 8.79,
-      "rs_6m_pp": 4.47
+      "off_high_pct": -10.64,
+      "rs_12m_pp": 10.41,
+      "rs_6m_pp": 5.45
      },
      "tgt": 2797.0,
      "trim": 2596.6,
-     "units": null,
-     "w_now": null,
+     "units": 0.004385964912,
+     "w_now": 10.3871,
      "w_target": 10.0
     },
     {
-     "base_close": null,
+     "base_close": 1165.0,
      "cap_tier": 15.0,
      "code": "2308",
-     "contrib": null,
+     "contrib": -0.3433,
      "flag": null,
      "group": "電源/被動/連接器",
-     "last_close": null,
+     "last_close": 1125.0,
      "name": "台達電",
      "rank": 10,
      "scores": {
@@ -114,34 +281,34 @@
       "total": 50.8,
       "val": 32.7
      },
-     "since_base": null,
-     "state": "待基期",
+     "since_base": -3.43,
+     "state": "持有",
      "tech": {
       "above_ma52": false,
       "exit_date": null,
       "exit_signal": "watch",
       "m_below_ma52": true,
-      "ma52": 1585.54,
+      "ma52": 1584.77,
       "ma52_slope": "up",
       "multi_year_high": true,
-      "off_high_pct": -53.53,
-      "rs_12m_pp": -25.84,
-      "rs_6m_pp": -41.56
+      "off_high_pct": -55.12,
+      "rs_12m_pp": -30.64,
+      "rs_6m_pp": -43.6
      },
      "tgt": 1358.9,
      "trim": 1284.8,
-     "units": null,
-     "w_now": null,
+     "units": 0.008583690987,
+     "w_now": 9.9002,
      "w_target": 10.0
     },
     {
-     "base_close": null,
+     "base_close": 167.0,
      "cap_tier": 15.0,
      "code": "3231",
-     "contrib": null,
+     "contrib": -0.1135,
      "flag": null,
      "group": "AI伺服器ODM",
-     "last_close": null,
+     "last_close": 165.0,
      "name": "緯創",
      "rank": 1,
      "scores": {
@@ -150,34 +317,34 @@
       "total": 82.1,
       "val": 100.0
      },
-     "since_base": null,
-     "state": "待基期",
+     "since_base": -1.2,
+     "state": "持有",
      "tech": {
       "above_ma52": true,
       "exit_date": null,
       "exit_signal": "none",
       "m_below_ma52": false,
-      "ma52": 153.64,
+      "ma52": 153.6,
       "ma52_slope": "up",
       "multi_year_high": true,
-      "off_high_pct": -15.66,
-      "rs_12m_pp": -31.67,
-      "rs_6m_pp": 8.77
+      "off_high_pct": -16.67,
+      "rs_12m_pp": -33.6,
+      "rs_6m_pp": 7.26
      },
      "tgt": 277.8,
      "trim": 252.4,
-     "units": null,
-     "w_now": null,
+     "units": 0.05673413174,
+     "w_now": 9.5972,
      "w_target": 9.4746
     },
     {
-     "base_close": null,
+     "base_close": 1660.0,
      "cap_tier": 12.0,
      "code": "6669",
-     "contrib": null,
+     "contrib": -0.5393,
      "flag": null,
      "group": "AI伺服器ODM",
-     "last_close": null,
+     "last_close": 1555.0,
      "name": "緯穎",
      "rank": 2,
      "scores": {
@@ -186,34 +353,34 @@
       "total": 73.9,
       "val": 92.4
      },
-     "since_base": null,
-     "state": "待基期",
+     "since_base": -6.33,
+     "state": "持有",
      "tech": {
-      "above_ma52": true,
+      "above_ma52": false,
       "exit_date": null,
-      "exit_signal": "none",
+      "exit_signal": "watch",
       "m_below_ma52": false,
-      "ma52": 1640.72,
+      "ma52": 1637.26,
       "ma52_slope": "up",
       "multi_year_high": true,
-      "off_high_pct": -33.65,
-      "rs_12m_pp": -34.97,
-      "rs_6m_pp": 1.61
+      "off_high_pct": -40.54,
+      "rs_12m_pp": -47.54,
+      "rs_6m_pp": -8.45
      },
      "tgt": 2640.4,
      "trim": 2353.2,
-     "units": null,
-     "w_now": null,
+     "units": 0.005135783133,
+     "w_now": 8.1875,
      "w_target": 8.5254
     },
     {
-     "base_close": null,
+     "base_close": 11190.0,
      "cap_tier": 7.0,
      "code": "5274",
-     "contrib": null,
+     "contrib": -0.0156,
      "flag": null,
      "group": "IC設計",
-     "last_close": null,
+     "last_close": 11165.0,
      "name": "信驊",
      "rank": 6,
      "scores": {
@@ -222,34 +389,34 @@
       "total": 54.9,
       "val": 38.4
      },
-     "since_base": null,
-     "state": "待基期",
+     "since_base": -0.22,
+     "state": "持有",
      "tech": {
       "above_ma52": false,
       "exit_date": null,
       "exit_signal": "watch",
       "m_below_ma52": true,
-      "ma52": 12810.81,
+      "ma52": 12822.45,
       "ma52_slope": "up",
       "multi_year_high": true,
-      "off_high_pct": -49.49,
-      "rs_12m_pp": 8.04,
-      "rs_6m_pp": -25.81
+      "off_high_pct": -46.59,
+      "rs_12m_pp": 16.69,
+      "rs_6m_pp": -22.29
      },
      "tgt": 12470.8,
      "trim": 12053.3,
-     "units": null,
-     "w_now": null,
+     "units": 0.0006255585344,
+     "w_now": 7.1605,
      "w_target": 7.0
     },
     {
-     "base_close": null,
+     "base_close": 1825.0,
      "cap_tier": 7.0,
      "code": "3665",
-     "contrib": null,
+     "contrib": -0.4986,
      "flag": null,
      "group": "電源/被動/連接器",
-     "last_close": null,
+     "last_close": 1695.0,
      "name": "貿聯-KY",
      "rank": 12,
      "scores": {
@@ -258,34 +425,34 @@
       "total": 46.6,
       "val": 29.4
      },
-     "since_base": null,
-     "state": "待基期",
+     "since_base": -7.12,
+     "state": "持有",
      "tech": {
       "above_ma52": false,
       "exit_date": null,
       "exit_signal": "watch",
       "m_below_ma52": true,
-      "ma52": 1900.6,
+      "ma52": 1898.1,
       "ma52_slope": "up",
-      "multi_year_high": true,
-      "off_high_pct": -37.39,
-      "rs_12m_pp": -37.16,
-      "rs_6m_pp": -8.8
+      "multi_year_high": false,
+      "off_high_pct": -41.85,
+      "rs_12m_pp": -45.79,
+      "rs_6m_pp": -15.06
      },
      "tgt": 2248.2,
      "trim": 2091.0,
-     "units": null,
-     "w_now": null,
+     "units": 0.003835616438,
+     "w_now": 6.6653,
      "w_target": 7.0
     },
     {
-     "base_close": null,
+     "base_close": 174.5,
      "cap_tier": 7.0,
      "code": "3036",
-     "contrib": null,
+     "contrib": -0.1805,
      "flag": null,
      "group": "電子通路",
-     "last_close": null,
+     "last_close": 170.0,
      "name": "文曄",
      "rank": 13,
      "scores": {
@@ -294,34 +461,34 @@
       "total": 41.0,
       "val": 49.4
      },
-     "since_base": null,
-     "state": "待基期",
+     "since_base": -2.58,
+     "state": "持有",
      "tech": {
       "above_ma52": false,
       "exit_date": null,
       "exit_signal": "watch",
       "m_below_ma52": true,
-      "ma52": 198.74,
+      "ma52": 198.65,
       "ma52_slope": "up",
-      "multi_year_high": true,
-      "off_high_pct": -40.47,
-      "rs_12m_pp": -25.98,
-      "rs_6m_pp": -28.6
+      "multi_year_high": false,
+      "off_high_pct": -42.01,
+      "rs_12m_pp": -29.7,
+      "rs_6m_pp": -30.55
      },
      "tgt": 220.1,
      "trim": 213.0,
-     "units": null,
-     "w_now": null,
+     "units": 0.04011461318,
+     "w_now": 6.9915,
      "w_target": 7.0
     },
     {
-     "base_close": null,
+     "base_close": 989.0,
      "cap_tier": 7.0,
      "code": "2368",
-     "contrib": null,
+     "contrib": -0.4813,
      "flag": null,
      "group": "CCL/PCB",
-     "last_close": null,
+     "last_close": 921.0,
      "name": "金像電",
      "rank": 5,
      "scores": {
@@ -330,34 +497,34 @@
       "total": 55.7,
       "val": 29.3
      },
-     "since_base": null,
-     "state": "待基期",
+     "since_base": -6.88,
+     "state": "持有",
      "tech": {
-      "above_ma52": true,
+      "above_ma52": false,
       "exit_date": null,
-      "exit_signal": "none",
+      "exit_signal": "watch",
       "m_below_ma52": false,
-      "ma52": 993.03,
+      "ma52": 991.13,
       "ma52_slope": "up",
       "multi_year_high": true,
-      "off_high_pct": -31.29,
-      "rs_12m_pp": 10.79,
-      "rs_6m_pp": -14.36
+      "off_high_pct": -37.96,
+      "rs_12m_pp": -5.45,
+      "rs_6m_pp": -22.24
      },
      "tgt": 1274.9,
      "trim": 1142.7,
-     "units": null,
-     "w_now": null,
+     "units": 0.007077856421,
+     "w_now": 6.6831,
      "w_target": 7.0
     },
     {
-     "base_close": null,
+     "base_close": 1290.0,
      "cap_tier": 7.0,
      "code": "2360",
-     "contrib": null,
+     "contrib": -0.2171,
      "flag": null,
      "group": "測試介面/設備",
-     "last_close": null,
+     "last_close": 1250.0,
      "name": "致茂",
      "rank": 14,
      "scores": {
@@ -366,34 +533,34 @@
       "total": 39.8,
       "val": 24.1
      },
-     "since_base": null,
-     "state": "待基期",
+     "since_base": -3.1,
+     "state": "持有",
      "tech": {
       "above_ma52": false,
       "exit_date": null,
       "exit_signal": "watch",
       "m_below_ma52": true,
-      "ma52": 1700.84,
+      "ma52": 1702.28,
       "ma52_slope": "up",
       "multi_year_high": true,
-      "off_high_pct": -54.86,
-      "rs_12m_pp": -6.81,
-      "rs_6m_pp": -46.28
+      "off_high_pct": -51.98,
+      "rs_12m_pp": 1.94,
+      "rs_6m_pp": -43.63
      },
      "tgt": 1387.5,
      "trim": 1267.5,
-     "units": null,
-     "w_now": null,
+     "units": 0.005426356589,
+     "w_now": 6.954,
      "w_target": 7.0
     },
     {
-     "base_close": null,
+     "base_close": 2900.0,
      "cap_tier": 7.0,
      "code": "3017",
-     "contrib": null,
+     "contrib": -0.169,
      "flag": null,
      "group": "散熱/滑軌/機殼",
-     "last_close": null,
+     "last_close": 2830.0,
      "name": "奇鋐",
      "rank": 7,
      "scores": {
@@ -402,34 +569,34 @@
       "total": 54.1,
       "val": 16.5
      },
-     "since_base": null,
-     "state": "待基期",
+     "since_base": -2.41,
+     "state": "持有",
      "tech": {
       "above_ma52": true,
       "exit_date": null,
       "exit_signal": "none",
       "m_below_ma52": false,
-      "ma52": 2413.11,
+      "ma52": 2409.45,
       "ma52_slope": "up",
       "multi_year_high": true,
-      "off_high_pct": -18.05,
-      "rs_12m_pp": 69.67,
-      "rs_6m_pp": 24.48
+      "off_high_pct": -23.2,
+      "rs_12m_pp": 55.27,
+      "rs_6m_pp": 16.83
      },
      "tgt": 3943.6,
      "trim": 3272.7,
-     "units": null,
-     "w_now": null,
+     "units": 0.002413793103,
+     "w_now": 7.0033,
      "w_target": 7.0
     },
     {
-     "base_close": null,
+     "base_close": 624.0,
      "cap_tier": 5.0,
      "code": "6139",
-     "contrib": null,
+     "contrib": -0.1603,
      "flag": null,
      "group": "廠務工程",
-     "last_close": null,
+     "last_close": 604.0,
      "name": "亞翔",
      "rank": 8,
      "scores": {
@@ -438,34 +605,34 @@
       "total": 52.2,
       "val": 41.4
      },
-     "since_base": null,
-     "state": "待基期",
+     "since_base": -3.21,
+     "state": "持有",
      "tech": {
       "above_ma52": false,
       "exit_date": null,
       "exit_signal": "watch",
       "m_below_ma52": true,
-      "ma52": 660.08,
+      "ma52": 659.67,
       "ma52_slope": "up",
       "multi_year_high": true,
-      "off_high_pct": -32.54,
-      "rs_12m_pp": -10.05,
-      "rs_6m_pp": -12.74
+      "off_high_pct": -34.81,
+      "rs_12m_pp": -15.29,
+      "rs_6m_pp": -15.72
      },
      "tgt": 882.8,
      "trim": 731.7,
-     "units": null,
-     "w_now": null,
+     "units": 0.008012820513,
+     "w_now": 4.9618,
      "w_target": 5.0
     },
     {
-     "base_close": null,
+     "base_close": 1930.0,
      "cap_tier": 5.0,
      "code": "6805",
-     "contrib": null,
+     "contrib": -0.2591,
      "flag": null,
      "group": "散熱/滑軌/機殼",
-     "last_close": null,
+     "last_close": 1830.0,
      "name": "富世達",
      "rank": 11,
      "scores": {
@@ -474,34 +641,34 @@
       "total": 47.4,
       "val": 23.2
      },
-     "since_base": null,
-     "state": "待基期",
+     "since_base": -5.18,
+     "state": "持有",
      "tech": {
-      "above_ma52": false,
+      "above_ma52": true,
       "exit_date": null,
-      "exit_signal": "watch",
+      "exit_signal": "none",
       "m_below_ma52": true,
-      "ma52": 1798.65,
+      "ma52": 1799.61,
       "ma52_slope": "up",
       "multi_year_high": true,
-      "off_high_pct": -31.54,
-      "rs_12m_pp": -37.32,
-      "rs_6m_pp": -0.55
+      "off_high_pct": -29.62,
+      "rs_12m_pp": -34.6,
+      "rs_6m_pp": 1.73
      },
      "tgt": 2529.5,
      "trim": 1920.9,
-     "units": null,
-     "w_now": null,
+     "units": 0.002590673575,
+     "w_now": 4.8605,
      "w_target": 5.0
     },
     {
-     "base_close": null,
+     "base_close": 479.0,
      "cap_tier": 5.0,
      "code": "6213",
-     "contrib": null,
+     "contrib": 0.3862,
      "flag": null,
      "group": "CCL/PCB",
-     "last_close": null,
+     "last_close": 516.0,
      "name": "聯茂",
      "rank": 9,
      "scores": {
@@ -510,34 +677,34 @@
       "total": 52.1,
       "val": 7.9
      },
-     "since_base": null,
-     "state": "待基期",
+     "since_base": 7.72,
+     "state": "已減碼",
      "tech": {
       "above_ma52": true,
       "exit_date": null,
       "exit_signal": "none",
       "m_below_ma52": false,
-      "ma52": 328.02,
+      "ma52": 329.35,
       "ma52_slope": "up",
       "multi_year_high": true,
-      "off_high_pct": -47.78,
-      "rs_12m_pp": 254.6,
-      "rs_6m_pp": 84.64
+      "off_high_pct": -39.72,
+      "rs_12m_pp": 316.79,
+      "rs_6m_pp": 111.68
      },
      "tgt": 585.9,
      "trim": 458.8,
-     "units": null,
-     "w_now": null,
+     "units": 0.005219206681,
+     "w_now": 2.761,
      "w_target": 5.0
     }
    ],
-   "index": null,
-   "invested": null,
-   "last_date": null,
+   "index": 97.5403,
+   "invested": 92.11,
+   "last_date": "2026-12-02",
    "n_holdings": 13,
-   "next_due": "2026-12-01",
+   "next_due": "2026-12-03",
    "note": null,
-   "phase": "pending",
+   "phase": "live",
    "schema": 1,
    "score_max": 100,
    "score_weights": {
@@ -545,17 +712,17 @@
     "tech": 30,
     "val": 40
    },
-   "since_base": null,
+   "since_base": -2.46,
    "source_line": "資料：證交所、櫃買中心、FinMind；每個交易日收盤後更新",
-   "tech_asof": "2026-11-30",
+   "tech_asof": "2026-12-02",
    "upcoming": [
-    {
-     "date": "2026-12-01",
-     "label": "預定基期：2026-12-01 收盤，指數照規則以收盤價全部買進 13 檔、保留現金 5%，指數設為 100（基期不回溯；當天不做賣出判斷與月底檢查）"
-    },
     {
      "date": "2026-12-07",
      "label": "re:Invent 判定（日期約略；Fable 同意後才記錄）：通過不動；不通過時緯穎依紀錄出場或減半，以生效日收盤成交、不回溯"
+    },
+    {
+     "date": "2026-12-10",
+     "label": "台積電除息（交易所預告）：每股現金股利 7.000001 元，除息日入指數現金；技術面的還原價同步調整。兩個來源核對相符才入帳。"
     },
     {
      "date": "2026-12-31",
@@ -590,13 +757,35 @@
      "label": "11 月下旬重跑（日期約略）：第三季季報後；只有 8 月決定延續時才有"
     }
    ],
-   "updated_at": "2026-12-01T07:05:41+08:00",
+   "updated_at": "2026-12-02T20:20:40+08:00",
    "verified": true,
    "version": "aggressive",
-   "vs_bench_pp": null
+   "vs_bench_pp": -1.77
+  },
+  "series": {
+   "bench_px": [
+    100.0,
+    99.3066
+   ],
+   "bench_tr": [
+    100.0,
+    99.3066
+   ],
+   "dates": [
+    "2026-12-01",
+    "2026-12-02"
+   ],
+   "index": [
+    100.0,
+    97.5403
+   ],
+   "invested": [
+    95.0,
+    92.11
+   ]
   }
  },
- "as_of": "2026-11-30",
+ "as_of": "2026-12-02",
  "days": {
   "2026-11-30": {
    "closes": {
@@ -696,6 +885,78 @@
     }
    ],
    "verified": true
+  },
+  "2026-12-01": {
+   "closes": {
+    "2308": 1165.0,
+    "2317": 226.5,
+    "2330": 2280.0,
+    "2345": 1650.0,
+    "2360": 1290.0,
+    "2368": 989.0,
+    "3036": 174.5,
+    "3231": 167.0,
+    "3324": 918.0,
+    "3665": 1825.0,
+    "3702": 81.3,
+    "5274": 11190.0,
+    "6139": 624.0,
+    "6669": 1660.0,
+    "6805": 1930.0
+   },
+   "date": "2026-12-01",
+   "day_chg": 0.23,
+   "dividends": [],
+   "flags": [],
+   "index": 100.2302,
+   "taiex": 41540.04,
+   "taiex_tr": 96064.46,
+   "trades": [
+    {
+     "code": "2368",
+     "px": 989.0,
+     "reason": "進場價",
+     "side": "buy",
+     "units": 0.003902932255
+    }
+   ],
+   "verified": true
+  },
+  "2026-12-02": {
+   "closes": {
+    "2308": 1125.0,
+    "2317": 224.0,
+    "2330": 2310.0,
+    "2345": 1595.0,
+    "2360": 1250.0,
+    "2368": 921.0,
+    "3036": 170.0,
+    "3231": 165.0,
+    "3324": 894.0,
+    "3665": 1695.0,
+    "3702": 81.2,
+    "5274": 11165.0,
+    "6139": 604.0,
+    "6669": 1555.0,
+    "6805": 1830.0
+   },
+   "date": "2026-12-02",
+   "day_chg": -1.04,
+   "dividends": [],
+   "flags": [],
+   "index": 99.1902,
+   "taiex": 41252.01,
+   "taiex_tr": 95398.35,
+   "trades": [
+    {
+     "code": "3665",
+     "px": 1695.0,
+     "reason": "進場價",
+     "side": "buy",
+     "units": 0.002949852507
+    }
+   ],
+   "verified": true
   }
  },
  "events": {
@@ -705,252 +966,266 @@
    "date": "2026-11-30",
    "text": "基期日：2026-11-30 收盤，指數設為 100。指數照規則以收盤價買進 8 檔：緯創、台積電、台達電、大聯大、文曄、信驊、鴻海、亞翔。緯穎、智邦各買一半，另一半保留現金，等 re:Invent 判定。貿聯-KY、致茂、金像電、雙鴻、富世達的收盤高於進場價，先不買，保留現金等待。持股 54.52%，現金 45.48%（訊號現金 20.00%、等待進場 19.48%、re:Invent 保留 6.00%）。這是假設性模型組合的記帳，不是買賣建議。",
    "type": "base"
+  },
+  "2026-12-01-01": {
+   "approved": true,
+   "code": "2368",
+   "date": "2026-12-01",
+   "text": "金像電 收盤 989 ≤ 進場價 1,001.9，以收盤買進保留的 3.86 點。",
+   "type": "buy"
+  },
+  "2026-12-02-01": {
+   "approved": true,
+   "code": "3665",
+   "date": "2026-12-02",
+   "text": "貿聯-KY 收盤 1,695 ≤ 進場價 1,714.1，以收盤買進保留的 5.00 點。",
+   "type": "buy"
   }
  },
  "meta": {
   "current": {
    "base_date": "2026-11-30",
-   "bench_px": 100.0,
-   "bench_tr": 100.0,
+   "bench_px": 100.3221,
+   "bench_tr": 100.3221,
    "cash": {
     "proceeds": 0.0,
     "reinvent": 6.0,
     "signal": 20.0,
-    "waiting": 19.48
+    "waiting": 10.62
    },
-   "day_chg": null,
+   "day_chg": -1.04,
    "div_cum": 0.0,
-   "fees_memo": 0.0777,
-   "fullbuy": 100.0,
+   "fees_memo": 0.0903,
+   "fullbuy": 98.7737,
    "holdings": [
     {
      "add_cap": 229.4,
      "base_close": 167.0,
      "code": "3231",
-     "contrib": 0.0,
-     "dist_entry": 30.3,
-     "dist_tgt": 66.35,
-     "dist_trim": 51.14,
+     "contrib": -0.1309,
+     "dist_entry": 31.88,
+     "dist_tgt": 68.36,
+     "dist_trim": 52.97,
      "entry_px": 217.6,
      "entry_rule": "展望",
      "flag": null,
      "group": "AI伺服器ODM",
-     "last_close": 167.0,
+     "last_close": 165.0,
      "name": "緯創",
      "reserved": 0.0,
-     "since_base": 0.0,
+     "since_base": -1.2,
      "state": "持有",
      "tgt": 277.8,
      "trim": 252.4,
      "units": 0.0654491018,
-     "w_now": 10.93,
+     "w_now": 10.8873,
      "w_target": 10.93
     },
     {
      "add_cap": 2360.6,
      "base_close": 2280.0,
      "code": "2330",
-     "contrib": 0.0,
-     "dist_entry": 0.19,
-     "dist_tgt": 22.68,
-     "dist_trim": 13.89,
+     "contrib": 0.1316,
+     "dist_entry": -1.11,
+     "dist_tgt": 21.08,
+     "dist_trim": 12.41,
      "entry_px": 2284.4,
      "entry_rule": "壓力",
      "flag": null,
      "group": "晶圓代工",
-     "last_close": 2280.0,
+     "last_close": 2310.0,
      "name": "台積電",
      "reserved": 0.0,
-     "since_base": 0.0,
+     "since_base": 1.32,
      "state": "持有",
      "tgt": 2797.0,
      "trim": 2596.6,
      "units": 0.004385964912,
-     "w_now": 10.0,
+     "w_now": 10.2143,
      "w_target": 10.0
     },
     {
      "add_cap": 2139.3,
      "base_close": 1735.0,
      "code": "6669",
-     "contrib": 0.0,
-     "dist_entry": 22.4,
-     "dist_tgt": 52.18,
-     "dist_trim": 35.63,
+     "contrib": -0.3667,
+     "dist_entry": 36.57,
+     "dist_tgt": 69.8,
+     "dist_trim": 51.33,
      "entry_px": 2123.7,
      "entry_rule": "展望",
      "flag": null,
      "group": "AI伺服器ODM",
-     "last_close": 1735.0,
+     "last_close": 1555.0,
      "name": "緯穎",
      "reserved": 3.535,
-     "since_base": 0.0,
+     "since_base": -10.37,
      "state": "半倉",
      "tgt": 2640.4,
      "trim": 2353.2,
      "units": 0.002037463977,
-     "w_now": 3.535,
+     "w_now": 3.1941,
      "w_target": 7.07
     },
     {
      "add_cap": 1168.0,
      "base_close": 1165.0,
      "code": "2308",
-     "contrib": 0.0,
-     "dist_entry": 0.26,
-     "dist_tgt": 16.64,
-     "dist_trim": 10.28,
+     "contrib": -0.1748,
+     "dist_entry": 3.82,
+     "dist_tgt": 20.79,
+     "dist_trim": 14.2,
      "entry_px": 1168.0,
      "entry_rule": "加碼",
      "flag": null,
      "group": "電源/被動/連接器",
-     "last_close": 1165.0,
+     "last_close": 1125.0,
      "name": "台達電",
      "reserved": 0.0,
-     "since_base": 0.0,
+     "since_base": -3.43,
      "state": "持有",
      "tgt": 1358.9,
      "trim": 1284.8,
      "units": 0.004369098712,
-     "w_now": 5.09,
+     "w_now": 4.9554,
      "w_target": 5.09
     },
     {
      "add_cap": 82.5,
      "base_close": 80.3,
      "code": "3702",
-     "contrib": 0.0,
-     "dist_entry": 2.74,
-     "dist_tgt": 20.3,
-     "dist_trim": 12.95,
+     "contrib": 0.056,
+     "dist_entry": 1.6,
+     "dist_tgt": 18.97,
+     "dist_trim": 11.7,
      "entry_px": 82.5,
      "entry_rule": "加碼",
      "flag": null,
      "group": "電子通路",
-     "last_close": 80.3,
+     "last_close": 81.2,
      "name": "大聯大",
      "reserved": 0.0,
-     "since_base": 0.0,
+     "since_base": 1.12,
      "state": "持有",
      "tgt": 96.6,
      "trim": 90.7,
      "units": 0.06226650062,
-     "w_now": 5.0,
+     "w_now": 5.0973,
      "w_target": 5.0
     },
     {
      "add_cap": 193.7,
      "base_close": 174.5,
      "code": "3036",
-     "contrib": 0.0,
-     "dist_entry": 0.8,
-     "dist_tgt": 26.13,
-     "dist_trim": 22.06,
+     "contrib": -0.1289,
+     "dist_entry": 3.47,
+     "dist_tgt": 29.47,
+     "dist_trim": 25.29,
      "entry_px": 175.9,
      "entry_rule": "展望",
      "flag": null,
      "group": "電子通路",
-     "last_close": 174.5,
+     "last_close": 170.0,
      "name": "文曄",
      "reserved": 0.0,
-     "since_base": 0.0,
+     "since_base": -2.58,
      "state": "持有",
      "tgt": 220.1,
      "trim": 213.0,
      "units": 0.02865329513,
-     "w_now": 5.0,
+     "w_now": 4.9108,
      "w_target": 5.0
     },
     {
      "add_cap": 10957.5,
      "base_close": 10560.0,
      "code": "5274",
-     "contrib": 0.0,
-     "dist_entry": 3.67,
-     "dist_tgt": 18.09,
-     "dist_trim": 14.14,
+     "contrib": 0.2865,
+     "dist_entry": -1.94,
+     "dist_tgt": 11.7,
+     "dist_trim": 7.96,
      "entry_px": 10947.9,
      "entry_rule": "展望",
      "flag": null,
      "group": "IC設計",
-     "last_close": 10560.0,
+     "last_close": 11165.0,
      "name": "信驊",
      "reserved": 0.0,
-     "since_base": 0.0,
+     "since_base": 5.73,
      "state": "持有",
      "tgt": 12470.8,
      "trim": 12053.3,
      "units": 0.0004734848485,
-     "w_now": 5.0,
+     "w_now": 5.3296,
      "w_target": 5.0
     },
     {
      "add_cap": 1939.5,
      "base_close": 1620.0,
      "code": "2345",
-     "contrib": 0.0,
-     "dist_entry": 2.73,
-     "dist_tgt": 42.03,
-     "dist_trim": 31.69,
+     "contrib": -0.038,
+     "dist_entry": 4.34,
+     "dist_tgt": 44.26,
+     "dist_trim": 33.76,
      "entry_px": 1664.2,
      "entry_rule": "展望",
      "flag": null,
      "group": "網通/光通訊",
-     "last_close": 1620.0,
+     "last_close": 1595.0,
      "name": "智邦",
      "reserved": 2.465,
-     "since_base": 0.0,
+     "since_base": -1.54,
      "state": "半倉",
      "tgt": 2300.9,
      "trim": 2133.4,
      "units": 0.001521604938,
-     "w_now": 2.465,
+     "w_now": 2.4468,
      "w_target": 4.93
     },
     {
      "add_cap": 232.2,
      "base_close": 227.5,
      "code": "2317",
-     "contrib": 0.0,
-     "dist_entry": 0.7,
-     "dist_tgt": 20.04,
-     "dist_trim": 12.26,
+     "contrib": -0.0615,
+     "dist_entry": 2.28,
+     "dist_tgt": 21.92,
+     "dist_trim": 14.02,
      "entry_px": 229.1,
      "entry_rule": "壓力",
      "flag": null,
      "group": "AI伺服器ODM",
-     "last_close": 227.5,
+     "last_close": 224.0,
      "name": "鴻海",
      "reserved": 0.0,
-     "since_base": 0.0,
+     "since_base": -1.54,
      "state": "持有",
      "tgt": 273.1,
      "trim": 255.4,
      "units": 0.01758241758,
-     "w_now": 4.0,
+     "w_now": 3.9706,
      "w_target": 4.0
     },
     {
      "add_cap": 665.2,
      "base_close": 625.0,
      "code": "6139",
-     "contrib": 0.0,
-     "dist_entry": 1.54,
-     "dist_tgt": 41.25,
-     "dist_trim": 17.07,
+     "contrib": -0.1176,
+     "dist_entry": 5.07,
+     "dist_tgt": 46.16,
+     "dist_trim": 21.14,
      "entry_px": 634.6,
      "entry_rule": "展望",
      "flag": null,
      "group": "廠務工程",
-     "last_close": 625.0,
+     "last_close": 604.0,
      "name": "亞翔",
      "reserved": 0.0,
-     "since_base": 0.0,
+     "since_base": -3.36,
      "state": "持有",
      "tgt": 882.8,
      "trim": 731.7,
      "units": 0.0056,
-     "w_now": 3.5,
+     "w_now": 3.41,
      "w_target": 3.5
     },
     {
@@ -958,22 +1233,22 @@
      "base_close": 1825.0,
      "code": "3665",
      "contrib": 0.0,
-     "dist_entry": -6.08,
-     "dist_tgt": 23.19,
-     "dist_trim": 14.58,
+     "dist_entry": 1.13,
+     "dist_tgt": 32.64,
+     "dist_trim": 23.36,
      "entry_px": 1714.1,
      "entry_rule": "展望",
      "flag": null,
      "group": "電源/被動/連接器",
-     "last_close": 1825.0,
+     "last_close": 1695.0,
      "name": "貿聯-KY",
-     "reserved": 5.0,
-     "since_base": 0.0,
-     "state": "待買",
+     "reserved": 0.0,
+     "since_base": -7.12,
+     "state": "持有",
      "tgt": 2248.2,
      "trim": 2091.0,
-     "units": 0.0,
-     "w_now": 0.0,
+     "units": 0.002949852507,
+     "w_now": 5.0408,
      "w_target": 5.0
     },
     {
@@ -981,17 +1256,17 @@
      "base_close": 1175.0,
      "code": "2360",
      "contrib": 0.0,
-     "dist_entry": -1.93,
-     "dist_tgt": 18.09,
-     "dist_trim": 7.87,
+     "dist_entry": -7.82,
+     "dist_tgt": 11.0,
+     "dist_trim": 1.4,
      "entry_px": 1152.3,
      "entry_rule": "加碼",
      "flag": null,
      "group": "測試介面/設備",
-     "last_close": 1175.0,
+     "last_close": 1250.0,
      "name": "致茂",
      "reserved": 4.61,
-     "since_base": 0.0,
+     "since_base": 6.38,
      "state": "待買",
      "tgt": 1387.5,
      "trim": 1267.5,
@@ -1003,23 +1278,23 @@
      "add_cap": 1038.8,
      "base_close": 1020.0,
      "code": "2368",
-     "contrib": 0.0,
-     "dist_entry": -1.77,
-     "dist_tgt": 24.99,
-     "dist_trim": 12.03,
+     "contrib": -0.2654,
+     "dist_entry": 8.78,
+     "dist_tgt": 38.43,
+     "dist_trim": 24.07,
      "entry_px": 1001.9,
      "entry_rule": "壓力",
      "flag": null,
      "group": "CCL/PCB",
-     "last_close": 1020.0,
+     "last_close": 921.0,
      "name": "金像電",
-     "reserved": 3.86,
-     "since_base": 0.0,
-     "state": "待買",
+     "reserved": 0.0,
+     "since_base": -9.71,
+     "state": "持有",
      "tgt": 1274.9,
      "trim": 1142.7,
-     "units": 0.0,
-     "w_now": 0.0,
+     "units": 0.003902932255,
+     "w_now": 3.6239,
      "w_target": 3.86
     },
     {
@@ -1027,17 +1302,17 @@
      "base_close": 872.0,
      "code": "3324",
      "contrib": 0.0,
-     "dist_entry": -3.15,
-     "dist_tgt": 36.4,
-     "dist_trim": 9.47,
+     "dist_entry": -5.54,
+     "dist_tgt": 33.04,
+     "dist_trim": 6.78,
      "entry_px": 844.5,
      "entry_rule": "展望",
      "flag": null,
      "group": "散熱/滑軌/機殼",
-     "last_close": 872.0,
+     "last_close": 894.0,
      "name": "雙鴻",
      "reserved": 3.27,
-     "since_base": 0.0,
+     "since_base": 2.52,
      "state": "待買",
      "tgt": 1189.4,
      "trim": 954.6,
@@ -1050,17 +1325,17 @@
      "base_close": 1780.0,
      "code": "6805",
      "contrib": 0.0,
-     "dist_entry": -1.9,
-     "dist_tgt": 42.11,
-     "dist_trim": 7.92,
+     "dist_entry": -4.58,
+     "dist_tgt": 38.22,
+     "dist_trim": 4.97,
      "entry_px": 1746.2,
      "entry_rule": "加碼",
      "flag": null,
      "group": "散熱/滑軌/機殼",
-     "last_close": 1780.0,
+     "last_close": 1830.0,
      "name": "富世達",
      "reserved": 2.74,
-     "since_base": 0.0,
+     "since_base": 2.81,
      "state": "待買",
      "tgt": 2529.5,
      "trim": 1920.9,
@@ -1069,13 +1344,13 @@
      "w_target": 2.74
     }
    ],
-   "index": 100.0,
-   "invested": 54.52,
-   "last_date": "2026-11-30",
-   "next_due": "2026-12-01",
+   "index": 99.1902,
+   "invested": 63.08,
+   "last_date": "2026-12-02",
+   "next_due": "2026-12-03",
    "note": null,
    "schema": 1,
-   "since_base": 0.0,
+   "since_base": -0.81,
    "source_line": "資料：證交所、櫃買中心；每個交易日收盤後更新",
    "upcoming": [
     {
@@ -1111,28 +1386,40 @@
      "label": "11 月下旬重跑（日期約略）：第三季季報後"
     }
    ],
-   "updated_at": "2026-11-30T22:13:17+08:00",
+   "updated_at": "2026-12-02T20:20:06+08:00",
    "verified": true,
-   "vs_bench_pp": 0.0
+   "vs_bench_pp": -1.13
   },
   "series": {
    "bench_px": [
-    100.0
+    100.0,
+    101.0226,
+    100.3221
    ],
    "bench_tr": [
-    100.0
+    100.0,
+    101.0226,
+    100.3221
    ],
    "dates": [
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02"
    ],
    "fullbuy": [
-    100.0
+    100.0,
+    100.8603,
+    98.7737
    ],
    "index": [
-    100.0
+    100.0,
+    100.2302,
+    99.1902
    ],
    "invested": [
-    54.52
+    54.52,
+    58.48,
+    63.08
    ]
   }
  },
