@@ -167,6 +167,9 @@ h3.sub{margin:0 0 10px;font-size:19px;font-weight:900}
 .legend i{width:18px;height:0;border-top:3px solid;display:inline-block}
 .legend i.dash{border-top-style:dashed;border-top-width:2px}
 .chart-cap{font-size:12.5px;color:var(--ink-3);margin:10px 2px 2px}
+.retro-note{margin:14px 0 4px;padding:12px 14px;border-left:4px solid var(--s-agg);border-radius:8px;background:var(--surface);border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);font-size:14.5px;line-height:1.7;color:var(--ink)}
+.retro-note b{font-weight:800}
+.chart-card .retro-note{margin:0 0 12px}
 .charts{display:grid;gap:14px;margin-top:10px}
 .charts>div{min-width:0}
 .charts h3{margin:4px 2px 0;font-size:14px;font-weight:700}
@@ -361,7 +364,7 @@ table.ht.small th:first-child{font-weight:500;font-size:13.5px;max-width:22em}
         <a class="btn primary" href="#s-perf">看今天的對帳 <span aria-hidden="true">↓</span></a>
         <a class="btn" href="research.html">讀完整研究 <span aria-hidden="true">→</span></a>
       </div>
-      <p class="short-dis rv d3">研究整理，不是買賣建議；作者不是持牌投資顧問。兩個版本都是假設性的模型組合，規則沒有回測，可能損失本金。選股日 S＝2026-12-03 收盤，指數用新算。</p>
+      <p class="short-dis rv d3">研究整理，不是買賣建議；作者不是持牌投資顧問。兩個版本都是假設性的模型組合，規則沒有回測，可能損失本金。選股日 S＝2026-12-03 收盤，指數用新算；基期 2026-12-01 為回溯基期，含事後資訊。</p>
     </div>
 
     <aside class="slip rv d2" aria-label="今日對帳單">
@@ -420,7 +423,7 @@ table.ht.small th:first-child{font-weight:500;font-size:13.5px;max-width:22em}
     <div class="err-box" role="status">暫時讀不到追蹤資料，請稍後重新整理。<a href="research.html#claude">到研究頁看 →</a></div>
 
     <div class="live">
-      <p class="verdict rv"><span data-derived="verdict">—</span><small>各自從自己的基期算起，對照加權報酬指數（含息）。短期數字不代表規則好壞。</small></p>
+      <p class="verdict rv"><span data-derived="verdict">—</span><small>各自從自己的基期算起（回溯基期，12/1～12/3 含事後資訊），對照加權報酬指數（含息）。短期數字不代表規則好壞。</small></p>
 
       <div class="chart-card rv" id="s-chart-card">
         <div class="chart-top">
@@ -430,6 +433,7 @@ table.ht.small th:first-child{font-weight:500;font-size:13.5px;max-width:22em}
             <span><i class="dash" style="border-color:var(--s-bench)"></i>加權報酬指數（含息）</span>
           </div>
         </div>
+        <p class="retro-note" role="note"><b>回溯基期，含事後資訊：</b>名單與權重是用 2026-12-03 收盤選的（v5 研究價格日 12/2），基期卻設在更早的 12/1，所以 12/1～12/3 的表現含事後資訊，<b>不能當成規則的實際成績</b>；從 12/4 起才是規則定案後的真實追蹤。</p>
         <div class="charts" id="s-charts"></div>
         <p class="chart-cap" id="s-chart-cap"></p>
       </div>
@@ -471,12 +475,13 @@ table.ht.small th:first-child{font-weight:500;font-size:13.5px;max-width:22em}
     <div class="sec-no rv">02 ／ 公開的帳</div>
     <h2 class="rv">先定規則、每天對帳、賺賠攤開</h2>
     <p class="sec-lede rv">這個指數想推銷的不是報酬，是紀律：做法先寫下來，之後每一天都對得上帳。</p>
+    <p class="retro-note rv" role="note"><b>回溯基期，含事後資訊：</b>名單與權重是用 2026-12-03 收盤選的（v5 研究價格日 12/2），基期卻設在更早的 12/1，所以 12/1～12/3 的表現含事後資訊，<b>不能當成規則的實際成績</b>；從 12/4 起才是規則定案後的真實追蹤。</p>
     <div class="cards3">
       <article class="pcard rv">
         <span class="n">承諾 1</span>
-        <h3>規則先定，基期不回溯</h3>
-        <p>選哪幾檔、各占多少、什麼價位減碼或出場，都在基期之前寫好（選股日 S＝2026-12-03 收盤）。基期當天的收盤設為 100，之後不回頭改。</p>
-        <div class="proof live">基期 <b data-derived="base">—</b><br>兩版同一個基期，規則照同一天定案</div>
+        <h3>規則先定，基期是回溯的</h3>
+        <p>選哪幾檔、各占多少、什麼價位減碼或出場，都在 2026-12-03 收盤後寫好定案（選股日 S＝2026-12-03 收盤）。基期設在更早的 2026-12-01 收盤＝100，所以這是<b>回溯基期</b>：12/1～12/3 含事後資訊，12/4 起才是定案後的真實追蹤。</p>
+        <div class="proof live">基期 <b data-derived="base">—</b>（回溯）<br>兩版同一個基期；定案日 2026-12-04</div>
       </article>
       <article class="pcard rv d1">
         <span class="n">承諾 2</span>
@@ -522,7 +527,7 @@ table.ht.small th:first-child{font-weight:500;font-size:13.5px;max-width:22em}
       <li><span class="n">2</span><b>股數</b><span>股數＝權重 × 100 萬 ÷ 基期收盤，零股捨去，餘額進現金。穩健版要收盤 ≤ 進場價才買，否則留現金等；積極版基期全買。</span></li>
       <li><span class="n">3</span><b>全部賣出</b><span>收盤 ≥ 基本目標價，整檔賣出，之後不再買回。</span></li>
       <li><span class="n">4</span><b>減碼一次</b><span>收盤 ≥ 減碼價，賣一半，只做一次。占比超過目標權重 × 1.5 時，賣回目標權重。</span></li>
-      <li><span class="n">5</span><b>除權息</b><span>現金股利進現金，股數與價位用調整係數調整；基期當天除權，只調價位。例：智邦 2026-12-04 除權，價位 ÷ 約 1.0051。</span></li>
+      <li><span class="n">5</span><b>除權息</b><span>現金股利進現金，股數與價位用調整係數調整；基期當天除權只調價位。例：智邦 2026-12-04 除權（基期之後的一般除權），股數 × f、價位 ÷ 約 1.0051。</span></li>
       <li class="last"><span class="n">6</span><b>現金與費用</b><span>現金利率 0；不扣手續費與證交稅；基期之後的買賣用小數股。</span></li>
     </ol>
     <p class="swipe-hint">← 左右滑動看六條 →</p>
@@ -612,7 +617,7 @@ table.ht.small th:first-child{font-weight:500;font-size:13.5px;max-width:22em}
       <div>
         <h3 class="sub">離分界很近</h3>
         <ul class="notes">
-          <li>基期順延重算時，名單可能變動。</li>
+          <li>若重新選股，名單可能變動。</li>
           <li><b>穩健版資格剛好通過：</b>中磊（敏感度下緣 +0.1%）、英業達（+0.7%）、亞光（+0.9%）；股價漲不到 1% 就不合格。</li>
           <li><b>技術面（52 週均線斜率）：</b>鴻海、雙鴻（−0.09%，判向下被排除）；廣達（+0.07%，混合、合格，積極版持有 7%）；貿聯-KY（+0.20%，混合、合格）。</li>
           <li><b>產業：</b>大聯大（電子通路 2028 三情境全為負，基本情境 −10.3% 離 −15% 門檻最近）。</li>
@@ -626,7 +631,7 @@ table.ht.small th:first-child{font-weight:500;font-size:13.5px;max-width:22em}
           <li><b>留現金的代價：</b>合格股少，現金遠高於目標，大盤上漲時會落後；換來的是不硬塞不合格的股票。</li>
           <li><b>範圍：</b>只限 34 檔有完整 dossier 的股票。舊版持有的台積電、台達電、金像電、文曄、致茂、奇鋐等，因為 v5 沒有 dossier 或數字不合格，不在範圍內。</li>
           <li><b>技術面是追趨勢：</b>趨勢反轉時會失靈。</li>
-          <li><b>選股日不是基期：</b>S 日是 2026-12-03 收盤，基期收盤是之後的價；基期順延，數字要用新的收盤整套重算、重新送審。</li>
+          <li><b>選股日晚於基期（回溯基期）：</b>S 日是 2026-12-03 收盤，基期是更早的 2026-12-01 收盤，所以 12/1～12/3 的表現含事後資訊，不能當成規則的實際成績；2026-12-04 起才是定案後的真實追蹤。</li>
           <li><b>舊指標換了替代指標：</b>「敏感度下緣」「產業評等」「2027 成長」等不是 v5 研究本身的結論，意義和舊版不同。</li>
           <li><b>記錄方式：</b>基期之後的買賣用小數股（基期零股捨去）；不扣手續費與證交稅；現金利率 0。</li>
         </ul>
@@ -776,9 +781,10 @@ function render(D){
   var V=[{k:'st',n:'穩健版',c:S,s:ss,live:isLive(S)},{k:'ag',n:'積極版',c:A,s:as,live:isLive(A)}];
   V.forEach(function(v){v.h=v.c.holdings||[];v.stat=v.c.static||{}});
   var anyPend=!V[0].live||!V[1].live, allPend=!V[0].live&&!V[1].live, allLive=V[0].live&&V[1].live;
-  var planned=S.base_date_planned||A.base_date_planned||'2026-12-04';
+  var planned=S.base_date_planned||A.base_date_planned||'2026-12-01';
+  var FINAL='2026-12-04';
   var sel=S.selection_date||A.selection_date||D.as_of;
-  var pendText='基期 '+planned+' 收盤，當天 18:10 後更新';
+  var pendText='基期 '+planned+' 收盤（回溯基期），等待資料驗證';
 
   /* 1. data-bind：直接顯示欄位 */
   [].forEach.call(document.querySelectorAll('[data-bind]'),function(el){bindEl(el,D)});
@@ -827,12 +833,13 @@ function render(D){
   var pS=ss.dates.length>0, pA=as.dates.length>0;
   var sameDates=pS&&pA&&ss.dates.length===as.dates.length&&ss.dates.every(function(d,i){return d===as.dates[i]});
   var cfgs=[];
-  if(sameDates) cfgs.push({dates:ss.dates,series:[{short:'加權報酬',values:ss.bench_tr,color:cB,dash:true},{short:'穩健版',values:ss.index,color:cS},{short:'積極版',values:as.index,color:cA,sq:true}]});
+  if(sameDates) cfgs.push({mark:FINAL,dates:ss.dates,series:[{short:'加權報酬',values:ss.bench_tr,color:cB,dash:true},{short:'穩健版',values:ss.index,color:cS},{short:'積極版',values:as.index,color:cA,sq:true}]});
   else{
-    if(pS) cfgs.push({title:'穩健版 <small>基期 '+md(ss.dates[0])+' 收盤 = 100</small>',dates:ss.dates,series:[{short:'加權報酬',values:ss.bench_tr,color:cB,dash:true},{short:'穩健版',values:ss.index,color:cS}]});
-    if(pA) cfgs.push({title:'積極版 <small>基期 '+md(as.dates[0])+' 收盤 = 100</small>',dates:as.dates,series:[{short:'加權報酬',values:as.bench_tr,color:cB,dash:true},{short:'積極版',values:as.index,color:cA,sq:true}]});
+    if(pS) cfgs.push({mark:FINAL,title:'穩健版 <small>基期 '+md(ss.dates[0])+' 收盤 = 100</small>',dates:ss.dates,series:[{short:'加權報酬',values:ss.bench_tr,color:cB,dash:true},{short:'穩健版',values:ss.index,color:cS}]});
+    if(pA) cfgs.push({mark:FINAL,title:'積極版 <small>基期 '+md(as.dates[0])+' 收盤 = 100</small>',dates:as.dates,series:[{short:'加權報酬',values:as.bench_tr,color:cB,dash:true},{short:'積極版',values:as.index,color:cA,sq:true}]});
   }
   $('s-chart-card').hidden=!cfgs.length;
+  function retroCap(ds){var l=ds[ds.length-1];return ' 灰色底的區段是回溯期（基期到 12/3，含事後資訊）；'+(l>=FINAL?'虛線是 '+md(FINAL)+' 定案日，右側才是定案後的真實追蹤。':'尚未走到 '+md(FINAL)+' 定案日，目前整段都是回溯期。')}
   function paint(){
     var box=$('s-charts');box.innerHTML='';box.className='charts'+(cfgs.length>1?' two':'');
     cfgs.forEach(function(cfg){var w=document.createElement('div');
@@ -840,7 +847,7 @@ function render(D){
       var s=document.createElementNS('http://www.w3.org/2000/svg','svg');s.setAttribute('class','chart');s.setAttribute('role','img');
       s.setAttribute('aria-label',(cfg.title?cfg.title.replace(/<[^>]+>/g,'')+'：':'')+'到 '+cfg.dates[cfg.dates.length-1]+' 收盤，'+cfg.series.map(function(x){var l=x.values[x.values.length-1];return x.short+' '+(num(l)?fmt(l,2):'—')}).join('，'));
       w.appendChild(s);box.appendChild(w);draw(s,cfg)});
-    $('s-chart-cap').textContent=cfgs.length?(sameDates?'兩個版本和加權報酬指數同一天設為 100（基期 '+md(ss.dates[0])+' 收盤），可以直接比高低。':'兩張圖的起算日不同，不能跨圖比高低；每張圖只和同一天設為 100 的加權報酬指數比。'):'';
+    $('s-chart-cap').textContent=cfgs.length?(sameDates?'兩個版本和加權報酬指數同一天設為 100（基期 '+md(ss.dates[0])+' 收盤），可以直接比高低。'+retroCap(ss.dates):'兩張圖的起算日不同，不能跨圖比高低；每張圖只和同一天設為 100 的加權報酬指數比。'+retroCap(ss.dates.length?ss.dates:as.dates)):'';
   }
   if(cfgs.length){paint();var rt,lastW=innerWidth;addEventListener('resize',function(){if(innerWidth===lastW)return;lastW=innerWidth;clearTimeout(rt);rt=setTimeout(paint,150)})}
 
@@ -898,7 +905,7 @@ function render(D){
   /* 9. 持股明細表 */
   V.forEach(function(v){$('s-tbl-'+v.k).innerHTML=holdTable(v)});
   var nm=function(v,code){return nameOf(v,code)};
-  $('s-tbl-note').innerHTML=(anyPend?'「待基期」＝基期還沒建立。智邦 2026-12-04 除權，建立基期時價位會 ÷ 約 1.0051。':'')+
+  $('s-tbl-note').innerHTML=(anyPend?'「待基期」＝基期還沒建立。':'')+
     V.map(function(v){var l=(v.stat.trim_gt_target||[]).map(function(c){return esc(nm(v,c))});return l.length?'<br>'+v.n+'「減碼價高於基本目標價」（會先在基本目標價全部出場）：'+l.join('、')+'。':''}).join('')+
     '<br>「待買」＝收盤還高於進場價，先留現金（穩健版）；「已減碼」＝收盤到過減碼價，已賣出一半；「已出場」＝收盤到過基本目標價，全部賣出。';
 
@@ -983,6 +990,9 @@ function draw(svg,cfg){
   var every=Math.ceil(n/5);
   cfg.dates.forEach(function(d,i){if(n<=5||i===0||i===n-1||(i%every===0&&i<n-1-every/2))
     h+='<text x="'+x(i)+'" y="'+(H-8)+'" text-anchor="'+(n===1?'middle':i===0?'start':i===n-1?'end':'middle')+'">'+md(d)+(i===0?' 基期':'')+'</text>'});
+  if(cfg.mark){var mi=cfg.dates.indexOf(cfg.mark),xe=mi>=0?x(mi):(cfg.dates[n-1]<cfg.mark?W-m.r:m.l);
+    if(xe>m.l)h+='<rect x="'+m.l+'" y="'+m.t+'" width="'+(xe-m.l)+'" height="'+(H-m.t-m.b)+'" fill="var(--s-bench)" opacity=".12"/><text x="'+(m.l+6)+'" y="'+(m.t+13)+'" style="font-size:11px">回溯期（含事後資訊）</text>';
+    if(mi>=0)h+='<line x1="'+x(mi)+'" x2="'+x(mi)+'" y1="'+m.t+'" y2="'+(H-m.b)+'" stroke="var(--ink-3)" stroke-width="1.4" stroke-dasharray="5 4"/><text x="'+(x(mi)+5)+'" y="'+(m.t+13)+'" style="font-size:11px">'+md(cfg.mark)+' 定案日</text>'}
   cfg.series.forEach(function(s){
     if(n>1){var p='',pen=false;s.values.forEach(function(v,i){if(!num(v)){pen=false;return}p+=(pen?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1)+' ';pen=true});
       if(p)h+='<path class="ln" pathLength="1" d="'+p+'" stroke="'+s.color+'"'+(s.dash?' style="stroke-width:2;opacity:.9"':'')+'/>';}

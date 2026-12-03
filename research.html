@@ -894,7 +894,7 @@ table.md td.rng{white-space:nowrap;overflow-wrap:normal}
 <div class="strip"><div class="wrap">
   <span class="dis-l">研究整理，不是買賣建議・作者不是持牌投資顧問・CLAUDE 指數（兩個版本）都是假設性模型組合・規則沒有回測</span>
   <span class="dis-s">不是買賣建議・非持牌顧問・假設性組合</span>
-  <span class="basechips"><span class="bchip on" id="base-rank">排名與估值報酬：自 12/2 收盤（v5）</span><span class="bchip" id="base-sel">指數選股日：12/3 收盤</span><span class="bchip" id="base-b">指數基期：12/4 收盤＝100</span></span>
+  <span class="basechips"><span class="bchip on" id="base-rank">排名與估值報酬：自 12/2 收盤（v5）</span><span class="bchip" id="base-sel">指數選股日：12/3 收盤</span><span class="bchip" id="base-b">指數基期：12/1 收盤＝100（回溯，12/4 起為真實追蹤）</span></span>
 </div></div>
 
 <main>
@@ -948,7 +948,7 @@ table.md td.rng{white-space:nowrap;overflow-wrap:normal}
           <li><b>今天倍數口徑（使用者原話「改用今天倍數」）：</b>本益比高於今天、但「高於今天的理由」未經 Fable 認定成立的股票，主排名改用「今天倍數不變」的報酬；模型值列為參考。理由成立（智邦、雙鴻）或未觸發的，照模型值。</li>
           <li><b>現金選 A：</b>CLAUDE 指數照規則留現金，不放大持股、不放寬上限。</li>
           <li><b>v5 取代舊版：</b>公開站只追蹤新版（v5 兩版）。</li>
-          <li><b>基期：</b>B＝2026-12-04 收盤＝100；選股日 S＝2026-12-03 收盤。</li>
+          <li><b>基期：</b>原訂 B＝2026-12-04 收盤＝100，後依使用者要求改為 B＝2026-12-01 收盤＝100（回溯基期）；選股日 S＝2026-12-03 收盤。</li>
         </ul>
       </div>
     </div>
@@ -1133,7 +1133,7 @@ table.md td.rng{white-space:nowrap;overflow-wrap:normal}
 <section id="home-results"><div class="wrap">
   <div class="sec-head"><h2>看結果</h2></div>
   <div class="entry">
-    <a href="#claude"><b>CLAUDE 指數 v5</b><span>穩健版 11 檔、積極版 12 檔，各加現金的假設性模型組合。基期 2026-12-04 收盤＝100。這裡是規則與持股說明。</span><em>看兩版說明 →</em></a>
+    <a href="#claude"><b>CLAUDE 指數 v5</b><span>穩健版 11 檔、積極版 12 檔，各加現金的假設性模型組合。基期 2026-12-01 收盤＝100（回溯基期，含事後資訊）。這裡是規則與持股說明。</span><em>看兩版說明 →</em></a>
     <a href="#rank"><b>前 25 名</b><span>第一名緯創約 +93%，其次世芯-KY、智邦、雙鴻、緯穎；穩健只有世芯-KY 與智邦。</span><em>看 v5 主排名 →</em></a>
     <a href="#outlook"><b>16 個產業</b><span>2027 年與 2028–2030 年各一個評等，附最重要的追蹤指標。</span><em>看產業展望 →</em></a>
   </div>
@@ -1147,7 +1147,7 @@ table.md td.rng{white-space:nowrap;overflow-wrap:normal}
   <p class="tab-h">CLAUDE 指數</p>
   <div class="sec-head"><h2>CLAUDE 指數 v5：穩健版與積極版</h2>
   <p>同一份 v5 研究，兩套規則：穩健版目標現金 20%、等價格回到進場價才買；積極版目標現金 5%、基期當天全部買進，並多看長周期技術面。兩個都是假設性的 100 萬元模型組合，沒有回測。兩個版本並排，是為了比較規則的差別，不是要你選一個照做。</p></div>
-  <p class="vnote">這一頁是靜態說明（規則、持股、現金、區間與風險）。每日指數與今日漲跌在<a href="./">首頁</a>。選股日 S＝2026-12-03 收盤；基期 B＝2026-12-04 收盤＝100。v5 取代舊版，舊版只放在<a href="#claude-legacy">本頁最後一小段</a>。</p>
+  <p class="vnote">這一頁是靜態說明（規則、持股、現金、區間與風險）。每日指數與今日漲跌在<a href="./">首頁</a>。選股日 S＝2026-12-03 收盤；基期 B＝2026-12-01 收盤＝100（回溯基期：12/1～12/3 含事後資訊，不能當成規則的實際成績；2026-12-04 起才是定案後的真實追蹤）。v5 取代舊版，舊版只放在<a href="#claude-legacy">本頁最後一小段</a>。</p>
   <div class="vcards">
     <article class="vcard" aria-labelledby="cmp-s-name">
       <header><b id="cmp-s-name">穩健版</b><span class="stamp">11 檔</span></header>
@@ -1192,7 +1192,7 @@ table.md td.rng{white-space:nowrap;overflow-wrap:normal}
 </div></section>
 
 <section id="claude-stable"><div class="wrap">
-  <div class="sec-head"><h2>穩健版持股（11 檔）</h2><p>現金目標 20%，單檔上限 12%／5%／3.5%，最低 2%。S 收盤是 2026-12-03 收盤；股數是依 S 收盤取整股的配置，基期（12/4 收盤）才會重新計算股數。</p></div>
+  <div class="sec-head"><h2>穩健版持股（11 檔）</h2><p>現金目標 20%，單檔上限 12%／5%／3.5%，最低 2%。S 收盤是 2026-12-03 收盤；股數是依 S 收盤取整股的配置，基期（12/1 收盤）才會重新計算股數。</p></div>
   <div id="claude-holdings"><div class="tbl"><table class="md w9"><thead><tr><th>#</th><th>股票</th><th>v5 細分類</th><th>權重</th><th>上限</th><th>S 收盤</th><th>股數</th><th>減碼價</th><th>基本目標價</th><th>v5 判定</th><th>RA</th><th>敏感度下緣</th></tr></thead><tbody><tr id="hold-2345"><td class="num">1</td><td><span class="num">2345</span> 智邦</td><td>網通－資料中心</td><td class="num">7.00%</td><td class="num">12.0%</td><td class="num">1,720</td><td class="num">40</td><td class="num">2,836.9</td><td class="num">2,784.35</td><td><span class="pill">穩健</span></td><td class="num">+64.9%</td><td class="num">+30.6%</td></tr><tr id="hold-3231"><td class="num">2</td><td><span class="num">3231</span> 緯創</td><td>AI 伺服器代工</td><td class="num">5.00%</td><td class="num">5.0%</td><td class="num">167</td><td class="num">299</td><td class="num">318.3</td><td class="num">311.22</td><td><span class="flag">脆弱</span></td><td class="num">+90.6%</td><td class="num">+62.0%</td></tr><tr id="hold-3661"><td class="num">3</td><td><span class="num">3661</span> 世芯-KY</td><td>IC 設計－AI／ASIC／IP／高速介面</td><td class="num">5.00%</td><td class="num">5.0%</td><td class="num">4,200</td><td class="num">11</td><td class="num">7,077.1</td><td class="num">7,423.4</td><td><span class="pill">穩健</span></td><td class="num">+68.5%</td><td class="num">+46.5%</td></tr><tr id="hold-3324"><td class="num">4</td><td><span class="num">3324</span> 雙鴻</td><td>散熱</td><td class="num">5.00%</td><td class="num">5.0%</td><td class="num">983</td><td class="num">50</td><td class="num">1,478.5</td><td class="num">1,480.29</td><td><span class="flag">脆弱</span></td><td class="num">+50.4%</td><td class="num">+10.8%</td></tr><tr id="hold-6669"><td class="num">5</td><td><span class="num">6669</span> 緯穎</td><td>AI 伺服器代工</td><td class="num">5.00%</td><td class="num">5.0%</td><td class="num">1,640</td><td class="num">30</td><td class="num">2,564.4</td><td class="num">2,507.67</td><td><span class="flag">脆弱</span></td><td class="num">+56.4%</td><td class="num">+32.9%</td></tr><tr id="hold-2317"><td class="num">6</td><td><span class="num">2317</span> 鴻海</td><td>AI 伺服器代工</td><td class="num">5.00%</td><td class="num">5.0%</td><td class="num">228</td><td class="num">219</td><td class="num">328.0</td><td class="num">317.34</td><td><span class="flag">脆弱</span></td><td class="num">+43.9%</td><td class="num">+22.3%</td></tr><tr id="hold-5274"><td class="num">7</td><td><span class="num">5274</span> 信驊</td><td>IC 設計－AI／ASIC／IP／高速介面</td><td class="num">5.00%</td><td class="num">5.0%</td><td class="num">11,525</td><td class="num">4</td><td class="num">13,912.7</td><td class="num">13,930.2</td><td><span class="flag">脆弱</span></td><td class="num">+20.7%</td><td class="num">+5.6%</td></tr><tr id="hold-2356"><td class="num">8</td><td><span class="num">2356</span> 英業達</td><td>AI 伺服器代工</td><td class="num">5.00%</td><td class="num">5.0%</td><td class="num">43</td><td class="num">1,162</td><td class="num">50.9</td><td class="num">49.8</td><td><span class="flag">脆弱</span></td><td class="num">+18.4%</td><td class="num">+0.7%</td></tr><tr id="hold-3019"><td class="num">9</td><td><span class="num">3019</span> 亞光</td><td>光學鏡頭與元件</td><td class="num">5.00%</td><td class="num">5.0%</td><td class="num">124</td><td class="num">403</td><td class="num">147.2</td><td class="num">141.53</td><td><span class="flag">脆弱</span></td><td class="num">+18.7%</td><td class="num">+0.9%</td></tr><tr id="hold-5388"><td class="num">10</td><td><span class="num">5388</span> 中磊</td><td>網通－消費／寬頻／企業與衛星</td><td class="num">5.00%</td><td class="num">5.0%</td><td class="num">69.5</td><td class="num">719</td><td class="num">81.8</td><td class="num">78.94</td><td><span class="flag">脆弱</span></td><td class="num">+17.7%</td><td class="num">+0.1%</td></tr><tr id="hold-6213"><td class="num">11</td><td><span class="num">6213</span> 聯茂</td><td>CCL 與上游材料</td><td class="num">3.50%</td><td class="num">3.5%</td><td class="num">567</td><td class="num">61</td><td class="num">811.0</td><td class="num">868.38</td><td><span class="flag">脆弱</span></td><td class="num">+43.0%</td><td class="num">+19.6%</td></tr></tbody></table></div></div>
 </div></section>
 
@@ -1296,9 +1296,9 @@ table.md td.rng{white-space:nowrap;overflow-wrap:normal}
   <div class="cols">
     <div class="panel">
       <ul class="facts">
-        <li><b>基期 B＝2026-12-04 收盤＝100</b>（指數 100 ＝ 100 萬元）。規則：研究與規則都經 Fable AGREE (final) 之後的第一個收盤；13:30 以前定案用當天收盤，否則用下一個交易日；不可回溯。成分在基期之前已固定，之後才建置、回補也不算回溯。</li>
+        <li><b>基期 B＝2026-12-01 收盤＝100</b>（指數 100 ＝ 100 萬元）。<b>這是回溯基期：</b>名單與權重是用 2026-12-03 收盤選的，基期卻設在更早的 12/1，所以 12/1～12/3 的表現含事後資訊，不能當成規則的實際成績；2026-12-04 起才是規則定案後的真實追蹤。原訂基期是 12/4 收盤，後依使用者要求改為 12/1。</li>
         <li><b>選股日 S＝2026-12-03 收盤</b>（證交所、櫃買中心官方表）。12/4 收盤在選股作業時還沒公布。</li>
-        <li><b>智邦 12/4 除權</b>（參考價 1,711.19），在 S 之後：基期股數用 12/4 收盤，價位（進場價、加碼上限價、減碼價、基本目標價）÷ 約 1.0051。</li>
+        <li><b>智邦 12/4 除權</b>（參考價 1,711.19），在基期之後：照一般除權處理，股數 × f、價位（進場價、加碼上限價、減碼價、基本目標價）÷ 約 1.0051。</li>
         <li>12/1～12/3 這批股票沒有除權息、減資或變更面額；事件已用證交所、櫃買中心與 FinMind 逐筆雙來源核對。</li>
       </ul>
     </div>
@@ -1373,7 +1373,7 @@ table.md td.rng{white-space:nowrap;overflow-wrap:normal}
       <ul class="facts" style="margin-top:.6rem">
         <li><b>12/2 晚：</b>目標時點 2027 年底、用 2028 年 EPS；拿掉本益比上限；要有個股層但限制幅度；三情境共用；全部重新篩，價格用 12/2 收盤。</li>
         <li><b>12/3：</b>「精簡做完」，深入估值名單 60 檔，簡式更新結果前 25 名才做完整 dossier，每檔仍要 Fable 同意。</li>
-        <li><b>12/4：</b>今天倍數口徑；CLAUDE 指數現金選 A；v5 取代舊版、只追蹤新版；基期 12/4 收盤。</li>
+        <li><b>12/4：</b>今天倍數口徑；CLAUDE 指數現金選 A；v5 取代舊版、只追蹤新版；基期原訂 12/4 收盤，後改為 12/1 收盤（回溯基期）。</li>
       </ul>
     </div>
     <div class="panel">
@@ -1515,7 +1515,7 @@ table.md td.rng{white-space:nowrap;overflow-wrap:normal}
 
 <section id="cal-index"><div class="wrap">
   <div class="sec-head"><h2>CLAUDE 指數 v5 的日期</h2><p>和 <a href="#claude-upcoming">CLAUDE 指數分頁</a>的追蹤規則相同；每日數字在<a href="./">首頁</a>。</p></div>
-  <ul class="dec"><li><b>2026-12-04</b>基期：收盤＝100。智邦當天除權（參考價 1,711.19），價位 ÷ 約 1.0051。</li><li><b>2026-12-10 後</b>11 月營收公布；對 v5 前 40 名檢查一次（尚未做）。</li><li><b>2026 年 12 月中</b>官方本益比檢查（尚未做）。</li><li><b>每月底</b>積極版的技術檢查（人工事件，尚未自動化）。</li><li><b>2027 年 2 月中</b>兩版重跑，合格股不足的現金交給重跑決定（人工事件，尚未自動化）。</li></ul>
+  <ul class="dec"><li><b>2026-12-04</b>定案日（真實追蹤起點；基期是回溯的 12/1 收盤＝100）。智邦當天除權（參考價 1,711.19），股數 × f、價位 ÷ 約 1.0051。</li><li><b>2026-12-10 後</b>11 月營收公布；對 v5 前 40 名檢查一次（尚未做）。</li><li><b>2026 年 12 月中</b>官方本益比檢查（尚未做）。</li><li><b>每月底</b>積極版的技術檢查（人工事件，尚未自動化）。</li><li><b>2027 年 2 月中</b>兩版重跑，合格股不足的現金交給重跑決定（人工事件，尚未自動化）。</li></ul>
   <p class="cap">日期是依 v5 追蹤規則排定的人工檢查點，不是研究結論；重跑要用新的收盤整套重算並重新送審。</p>
 </div></section>
 
@@ -1591,7 +1591,7 @@ table.md td.rng{white-space:nowrap;overflow-wrap:normal}
   <div class="sec-head"><h2>資料限制</h2></div>
   <div class="cols">
     <div class="prose"><ul>
-        <li>排名、目標價和所有估值報酬都以 2026/12/2 收盤為準，之後的股價變動沒有反映。CLAUDE 指數的選股日用 2026/12/3 收盤，基期是 2026/12/4 收盤＝100。</li>
+        <li>排名、目標價和所有估值報酬都以 2026/12/2 收盤為準，之後的股價變動沒有反映。CLAUDE 指數的選股日用 2026/12/3 收盤，基期是 2026/12/1 收盤＝100（回溯基期，12/1～12/3 含事後資訊）。</li>
         <li>報酬只算股價，不含股利（含息 RA 另列欄位，不改主排名）。</li>
         <li>預估另用第二來源核對過，本頁不列出該來源的原始數字。</li>
         <li>部分小型股沒有共識預估，用自估，在旗標標「自估」。</li>
@@ -1641,7 +1641,7 @@ table.md td.rng{white-space:nowrap;overflow-wrap:normal}
 <footer><div class="wrap">
   <span>研究整理，不是買賣建議。我不是持牌投資顧問。CLAUDE 指數是假設性的模型組合，不是針對個人的建議。</span>
   <span>CLAUDE 指數有兩個版本（穩健版、積極版），兩個都是假設性的模型組合，不是針對個人的建議；規則都沒有回測。</span>
-  <span>台股電子 2027 研究（v5） · 排名與估值報酬以 2026/12/2 收盤為準 · CLAUDE 指數選股日 2026/12/3、基期 2026/12/4 收盤＝100 · 資料：證交所、櫃買中心、FinMind、公開資訊觀測站</span>
+  <span>台股電子 2027 研究（v5） · 排名與估值報酬以 2026/12/2 收盤為準 · CLAUDE 指數選股日 2026/12/3、基期 2026/12/1 收盤＝100（回溯基期） · 資料：證交所、櫃買中心、FinMind、公開資訊觀測站</span>
 </div></footer>
 <div id="tip" hidden></div>
 
