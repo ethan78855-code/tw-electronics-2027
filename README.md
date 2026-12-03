@@ -2,7 +2,9 @@
 
 台灣電子與半導體類股的研究整理：估值方法、個股排名、產業展望、觀察日曆，以及兩個假設性的模型組合（CLAUDE 指數・穩健版與積極版）的每日追蹤。
 
-- 網頁：`index.html`。產業全文在 `outlook_full.json`，點開才載入。
+- 首頁：`index.html`。介紹 CLAUDE 指數，所有即時數字都在瀏覽器端從 `data/tracking.json` 讀出來，HTML 裡沒有寫死的數字。
+- 完整研究：`research.html`（原本的六個分頁）。產業全文在 `outlook_full.json`，點開才載入。舊的分享連結（例如 `/#claude`、`/#rank`）會自動轉到 `research.html` 的同一個位置。
+- `assets/`：網站圖示（`favicon.svg`、`apple-touch-icon.png`）與分享預覽圖（`og.png`）。這三個檔不含任何指數數字，不需要每天更新。
 - 追蹤資料：`data/tracking.json`，每個交易日收盤後（約 18:10）更新一次。資料來源是證交所、櫃買中心與 FinMind。
 - 這個資料夾裡的檔案由程式產生，請不要手動修改。
 
