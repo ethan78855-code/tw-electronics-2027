@@ -853,6 +853,15 @@ a.vmore{text-decoration:underline}
 table.md td .num{font-size:.9em}
 .tbl table.md td{vertical-align:middle}
 table.md .pill,table.md .flag{white-space:nowrap}
+
+/* stage0: table alignment fix */
+table.md{display:table}
+table.md td,table.md th{white-space:normal}
+table.md th.n,table.md td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums lining-nums;font-feature-settings:"tnum" 1;overflow-wrap:normal}
+table.md td.rng{white-space:nowrap;overflow-wrap:normal}
+.tbl-hint{display:none;font-size:.75rem;color:var(--ink-2);margin:.3rem 0 .6rem}
+.tbl.is-scroll + .tbl-hint{display:block}
+@media(min-width:900px){.tbl-hint{display:none!important}}
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700;900&display=swap">
 <noscript><style>.tabp[hidden]{display:block!important}</style></noscript>
@@ -1777,5 +1786,37 @@ if(document.readyState!=='complete')addEventListener('load',()=>setTimeout(()=>{
 })();
 </script>
 
+<script>
+/* stage0: numeric column alignment + scroll hint (presentation only) */
+(function(){
+var NUM=/^[+\-−~≈約]?\s*\d[\d,]*(\.\d+)?\s*(%|元|倍|億|萬|x|X|張|股|pp|個月|天)?(\s*[～~–\-至]\s*[+\-−]?\d[\d,]*(\.\d+)?\s*(%|元|倍|億)?)?$/;
+var RNG=/[～~–至]/;
+function fix(){
+ document.querySelectorAll('table.md').forEach(function(t){
+  if(t.dataset.fx)return; var rows=[].slice.call(t.querySelectorAll('tbody tr')); if(!rows.length)return; t.dataset.fx=1;
+  var n=t.querySelectorAll('thead th').length;
+  for(var c=0;c<n;c++){
+   var cells=rows.map(function(r){return r.children[c]}).filter(function(x){return x&&x.textContent.trim()&&!/^[—–-]$/.test(x.textContent.trim())});
+   if(!cells.length)continue;
+   var ok=cells.filter(function(x){return NUM.test(x.textContent.trim())}).length;
+   if(ok/cells.length>=0.8){
+    t.querySelectorAll('thead th')[c].classList.add('n');
+    rows.forEach(function(r){var x=r.children[c]; if(x){x.classList.add('n'); if(RNG.test(x.textContent))x.classList.add('rng');}});
+   }
+  }
+  if(!t.closest('.tbl')){var w=document.createElement('div');w.className='tbl';t.parentNode.insertBefore(w,t);w.appendChild(t);}
+ });
+ hint();
+}
+function hint(){document.querySelectorAll('.tbl').forEach(function(w){
+ var on=w.scrollWidth>w.clientWidth+2; w.classList.toggle('is-scroll',on);
+ if(on&&!(w.nextElementSibling&&w.nextElementSibling.classList.contains('tbl-hint'))){var h=document.createElement('p');h.className='tbl-hint';h.textContent='← 表格可左右滑動 →';w.parentNode.insertBefore(h,w.nextSibling);}
+});}
+var tm;function sched(){clearTimeout(tm);tm=setTimeout(fix,120);}
+new MutationObserver(sched).observe(document.body,{childList:true,subtree:true});
+window.addEventListener('resize',sched);document.addEventListener('toggle',sched,true);
+if(document.readyState!=='loading')sched();else document.addEventListener('DOMContentLoaded',sched);
+})();
+</script>
 </body>
 </html>
