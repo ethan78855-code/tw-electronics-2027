@@ -801,6 +801,16 @@
    "index": 91.5436,
    "invested": 70.83,
    "last_date": "2026-12-14",
+   "model": "v5",
+   "model_history": [
+    {
+     "discretionary": false,
+     "from": "2026-12-01",
+     "model": "v5",
+     "selection_date": "2026-12-03"
+    }
+   ],
+   "model_label": "v5（12/03 定稿）",
    "next_due": "2026-12-15",
    "note": null,
    "phase": "live",
@@ -857,9 +867,37 @@
      "2345"
     ]
    },
+   "switch": {
+    "base_date": null,
+    "batch_ld": [],
+    "cost_deducted": true,
+    "decided_date": "2026-12-14",
+    "discretionary": true,
+    "discretionary_note": "使用者裁量、非規則觸發",
+    "engine_status": "planned",
+    "fable_note": "Fable 原本建議先不換，等 2 月中例行重跑",
+    "from_model": "v5",
+    "id": "v5_to_v51_S1214R",
+    "model_label": "v5.1（v5.2 前的過渡版）",
+    "nvda": null,
+    "planned_base_date": "2026-12-15",
+    "postponed": [],
+    "roll_count": 0,
+    "selection_date": "2026-12-14",
+    "shadow_until": "2027-02-15",
+    "status": "planned",
+    "to_model": "v5.1",
+    "transitional": true,
+    "transitional_note": "v5.2 前的過渡版",
+    "variant": "12/14 建議版 R"
+   },
    "title": "CLAUDE 指數 v5 積極版",
    "total_w": 74.0,
    "upcoming": [
+    {
+     "date": "2026-12-15",
+     "label": "換版基期（待換版）：v5 → v5.1（使用者裁量、非規則觸發），以這天收盤只買賣差額；選股範圍收跌停 10% 以上就順延一個交易日，最多 5 天"
+    },
     {
      "date": "2026-12-31",
      "label": "月底技術檢查（積極版規則；程式尚未自動化，不會自動賣出，有結果會人工記錄並經 Fable 同意）"
@@ -869,7 +907,7 @@
      "label": "2 月中重跑（日期約略）：合格股不足而多留的現金，等重跑時重新判斷（需 Fable 審查）"
     }
    ],
-   "updated_at": "2026-12-14T21:53:53+08:00",
+   "updated_at": "2026-12-15T00:02:34+08:00",
    "verified": true,
    "version": "aggressive",
    "vs_bench_pp": 2.28
@@ -1705,6 +1743,16 @@
    "index": 96.3524,
    "invested": 52.74,
    "last_date": "2026-12-14",
+   "model": "v5",
+   "model_history": [
+    {
+     "discretionary": false,
+     "from": "2026-12-01",
+     "model": "v5",
+     "selection_date": "2026-12-03"
+    }
+   ],
+   "model_label": "v5（12/03 定稿）",
    "next_due": "2026-12-15",
    "note": null,
    "phase": "live",
@@ -1759,9 +1807,37 @@
      "5388"
     ]
    },
+   "switch": {
+    "base_date": null,
+    "batch_ld": [],
+    "cost_deducted": true,
+    "decided_date": "2026-12-14",
+    "discretionary": true,
+    "discretionary_note": "使用者裁量、非規則觸發",
+    "engine_status": "planned",
+    "fable_note": "Fable 原本建議先不換，等 2 月中例行重跑",
+    "from_model": "v5",
+    "id": "v5_to_v51_S1214R",
+    "model_label": "v5.1（12/14 建議版 R）",
+    "nvda": null,
+    "planned_base_date": "2026-12-15",
+    "postponed": [],
+    "roll_count": 0,
+    "selection_date": "2026-12-14",
+    "shadow_until": "2027-02-15",
+    "status": "planned",
+    "to_model": "v5.1",
+    "transitional": false,
+    "transitional_note": null,
+    "variant": "12/14 建議版 R"
+   },
    "title": "CLAUDE 指數 v5 穩健版",
    "total_w": 55.5,
    "upcoming": [
+    {
+     "date": "2026-12-15",
+     "label": "換版基期（待換版）：v5 → v5.1（使用者裁量、非規則觸發），以這天收盤只買賣差額；選股範圍收跌停 10% 以上就順延一個交易日，最多 5 天"
+    },
     {
      "date": "2026-12-31",
      "label": "月底技術檢查（積極版規則；程式尚未自動化，不會自動賣出，有結果會人工記錄並經 Fable 同意）"
@@ -1771,7 +1847,7 @@
      "label": "2 月中重跑（日期約略）：合格股不足而多留的現金，等重跑時重新判斷（需 Fable 審查）"
     }
    ],
-   "updated_at": "2026-12-14T21:53:53+08:00",
+   "updated_at": "2026-12-15T00:02:34+08:00",
    "verified": true,
    "version": "stable",
    "vs_bench_pp": 7.08
@@ -1839,5 +1915,18 @@
    ]
   }
  },
- "schema": 2
+ "schema": 2,
+ "switch": {
+  "base_date": null,
+  "decided_date": "2026-12-14",
+  "discretionary": true,
+  "from_model": "v5",
+  "id": "v5_to_v51_S1214R",
+  "planned_base_date": "2026-12-15",
+  "roll_count": 0,
+  "selection_date": "2026-12-14",
+  "shadow_until": "2027-02-15",
+  "status": "planned",
+  "to_model": "v5.1"
+ }
 }
