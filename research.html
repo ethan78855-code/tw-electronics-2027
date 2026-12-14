@@ -862,11 +862,18 @@ table.md td.rng{white-space:nowrap;overflow-wrap:normal}
 .tbl-hint{display:none;font-size:.75rem;color:var(--ink-2);margin:.3rem 0 .6rem}
 .tbl.is-scroll + .tbl-hint{display:block}
 @media(min-width:900px){.tbl-hint{display:none!important}}
+/* 換版（v5 → v5.1）：body 的 data-sw 是 planned 時顯示換版前的文字；基期後改成 done，並把換版後文字裡的待填數字填完 */
+body:not([data-sw="done"]) .sw-post{display:none!important}
+body[data-sw="done"] .sw-pre{display:none!important}
+.oldtag-p{margin:0}
+.oldtag-p .stamp{white-space:normal;display:inline-block}
+h3.sw-h{margin:1.75rem 0 .7rem;font-size:1.08rem}
+#claude-switch .panel h3,#claude-v51 .panel h3{font-size:1rem}
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700;900&display=swap">
 <noscript><style>.tabp[hidden]{display:block!important}</style></noscript>
 </head>
-<body>
+<body data-sw="planned">
 <!-- home-link:start（新首頁的返回列；整份檔案只有這一段是插入的） -->
 <style>.cx-home{display:block;background:#0B1424;color:#F2F5FB;font:700 14px/1.4 system-ui,-apple-system,'PingFang TC','Microsoft JhengHei',sans-serif;padding:11px 20px;text-decoration:none;border-bottom:2px solid #F2B04A;letter-spacing:.02em}.cx-home:hover,.cx-home:focus-visible{background:#131E33;text-decoration:underline}.cx-home span{display:block;max-width:1088px;margin:0 auto}@media print{.cx-home{display:none}}</style>
 <a class="cx-home" href="./"><span>← 回 CLAUDE 指數首頁</span></a>
@@ -894,7 +901,7 @@ table.md td.rng{white-space:nowrap;overflow-wrap:normal}
 <div class="strip"><div class="wrap">
   <span class="dis-l">研究整理，不是買賣建議・作者不是持牌投資顧問・CLAUDE 指數（兩個版本）都是假設性模型組合・規則沒有回測</span>
   <span class="dis-s">不是買賣建議・非持牌顧問・假設性組合</span>
-  <span class="basechips"><span class="bchip on" id="base-rank">排名與估值報酬：自 12/2 收盤（v5）</span><span class="bchip" id="base-sel">指數選股日：12/3 收盤</span><span class="bchip" id="base-b">指數基期：12/1 收盤＝100（回溯，12/4 起為真實追蹤）</span></span>
+  <span class="basechips"><span class="bchip on" id="base-rank">排名與估值報酬：自 12/2 收盤（v5）</span><span class="bchip" id="base-sel"><span class="sw-post">指數選股日：12/14 收盤（v5.1，〔12/15〕換版）</span><span class="sw-pre">指數選股日：12/3 收盤（已決定換版）</span></span><span class="bchip" id="base-b">指數基期：12/1 收盤＝100（回溯，12/4 起為真實追蹤）</span></span>
 </div></div>
 
 <main>
@@ -1143,9 +1150,230 @@ table.md td.rng{white-space:nowrap;overflow-wrap:normal}
 
 <!-- ============================================================ 2 claude -->
 <div class="tabp" id="claude" role="tabpanel" aria-labelledby="tab-claude" hidden>
-<section id="claude-compare"><div class="wrap">
+<section id="claude-switch"><div class="wrap">
   <p class="tab-h">CLAUDE 指數</p>
-  <div class="sec-head"><h2>CLAUDE 指數 v5：穩健版與積極版</h2>
+  <div class="sw-pre">
+  <div class="sec-head"><h2>已決定換版：v5 → v5.1（使用者裁量、非規則觸發）</h2>
+  <p>CLAUDE 指數的兩個版本已決定換成 v5.1 研究選出的組合。這次換版不在事先寫好的條件之內，是使用者的決定。<b>已決定換版，基期日與進度見<a href="./">首頁</a>。</b></p>
+  <p>換版之前，這個分頁下面的持股與數字仍是原來的 v5 組合。換版完成後，這裡會補上完整的換版紀錄、換版交易表與 v5.1 的持股。</p></div>
+  </div>
+  <div class="sw-post">
+  <div class="sec-head"><h2>〔2026-12-15〕換版紀錄：v5 → v5.1（使用者裁量、非規則觸發）</h2>
+  <p><b>一句話。</b>CLAUDE 指數的兩個版本在〔2026-12-15〕收盤換成 v5.1 研究選出的組合。這次換版不在事先寫好的條件之內，是使用者的決定。</p></div>
+  <div class="cols">
+    <div class="panel">
+      <h3>為什麼換</h3>
+      <ul class="facts" style="margin-top:.6rem">
+        <li>v5 的名單是 2026-12-03 收盤選的，研究價格日是 12/2。12/2 起有輝達暫停出貨的報導，v5 的估值沒有算進這件事。暫停的範圍說法不一，輝達沒有正式說明：
+          <ul class="facts" style="margin-top:.45rem">
+            <li>12/2 日經報導：輝達要求伺服器供應商全面暫停出貨，包含美國客戶。（我們讀到的是其他媒體的轉述，不是日經原文。）</li>
+            <li>12/7 工商時報報導、TrendForce 轉述：只暫停受管制產品，加上 5 個新納管市場（印尼、馬來西亞、新加坡、泰國、巴西）的出貨，其他訂單照常。</li>
+            <li>12/4 輝達的延遲申報通知（NT 10-Q）：寫明正在重新評估台灣部分受管制產品的出貨，並揭露財報內部控制有重大缺失；沒有寫暫停的範圍。</li>
+            <li>美東 12/9（台灣 12/10）輝達如期申報季報（10-Q），沒有重編。就我們讀到的部分，季報也沒有寫明暫停或重審的範圍。</li>
+          </ul>
+        </li>
+        <li>v5.1 研究把這件事加進估值（見本段最後的<a href="#claude-v51-method">「v5.1 比 v5 多了什麼」</a>），再用 2026-12-14 收盤重選。</li>
+        <li>用 v5.1 的門檻看原來的持股（12/14 計算）：穩健版約 26% 的部位不合格；積極版約 25% 不合格，另有約 11% 長期趨勢向下。</li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h3>事先寫好的條件是什麼，為什麼說這次是裁量</h3>
+      <ul class="facts" style="margin-top:.6rem">
+        <li>例行換版只在排定的重跑日，下一次是 2 月中。</li>
+        <li>提前換版要三項同時成立：加權指數收盤跌破 35,306；新版研究做完、逐檔審過，而且範圍內有一半股票的事件後預估已更新；距例行重跑超過 20 個交易日，當天範圍內收跌停不到 10%。</li>
+        <li>12/14 加權指數收 37,028，沒有跌破；事件後預估照定義更新的是 0 檔。條件沒有成立。</li>
+        <li>Fable 的建議是不換，把 v5.1 的名單當影子組合，等 2 月中。使用者先同意，後來改變決定，理由是原來那一版沒有算到這個風險。</li>
+        <li>條件之外換版是使用者的權利，但要公開註明，並保留原組合的淨值對照。這兩件事都照做了。</li>
+      </ul>
+    </div>
+  </div>
+  <div class="panel" style="margin-top:1.25rem">
+    <h3>基期</h3>
+    <ul class="facts" style="margin-top:.6rem">
+      <li>規則：換版審查完成、推上去之後的第一個正常收盤日。13:30 以前推上去用當天，否則用下一個交易日。不回溯。</li>
+      <li>「正常收盤日」：範圍 49 檔裡收在跌停價的不到 10%。超過就順延，最多 5 個交易日；還是超過就中止，組合不動。</li>
+      <li>這次的基期是〔2026-12-15〕，當天範圍內收跌停〔0〕／49 檔。〔沒有順延。／順延了〔 〕個交易日。〕</li>
+      <li>指數沒有重設。換版當天，換版前的淨值是多少，換版後就從那裡接下去〔，只少掉成本〕。</li>
+      <li>換版那天的股數＝權重 × 換版前淨值 ÷ 當天收盤，只買賣差額。</li>
+    </ul>
+  </div>
+
+  <h3 class="sw-h" id="claude-switch-cost">換手與成本（〔2026-12-15〕收盤）</h3>
+  <div>
+    <div class="tbl"><table class="md w5"><thead><tr><th>項目</th><th class="n">穩健版</th><th class="n">積極版（v5.2 前的過渡版）</th></tr></thead><tbody>
+      <tr><td>換版前淨值（元）</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td></tr>
+      <tr><td>賣出（元）</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td></tr>
+      <tr><td>買進（元）</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td></tr>
+      <tr><td>單邊換手率</td><td class="num n">〔 〕%</td><td class="num n">〔 〕%</td></tr>
+      <tr><td>成本（手續費＋證交稅，元）</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td></tr>
+      <tr><td>成本有沒有扣進淨值</td><td>〔 〕</td><td>〔 〕</td></tr>
+      <tr><td>換版後持股／現金</td><td class="num n">〔 〕%／〔 〕%</td><td class="num n">〔 〕%／〔 〕%</td></tr>
+      <tr><td>延後的股票</td><td>〔無〕</td><td>〔無〕</td></tr>
+    </tbody></table></div>
+    <p class="cap">手續費 0.1425%（買賣都收）、證交稅 0.3%（賣出才收）。成本以換版當天收盤的成交計算。</p>
+    <h3 class="sw-h" id="claude-switch-trades">換版交易表：穩健版</h3>
+    <div class="tbl"><table class="md w9"><thead><tr><th>股票</th><th>動作</th><th class="n">換版前權重</th><th class="n">目標權重</th><th class="n">換版後權重</th><th class="n">股數變化</th><th class="n">成交價</th><th class="n">金額</th><th>狀態</th><th>原因</th></tr></thead><tbody><tr id="swt-2059"><td><span class="num">2059</span> 川湖</td><td>加入</td><td class="num n">〔 〕</td><td class="num n">5.00%</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td>〔 〕</td><td>—</td></tr><tr id="swt-2382"><td><span class="num">2382</span> 廣達</td><td>加入</td><td class="num n">〔 〕</td><td class="num n">5.00%</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td>〔 〕</td><td>—</td></tr><tr id="swt-6409"><td><span class="num">6409</span> 旭隼</td><td>加入</td><td class="num n">〔 〕</td><td class="num n">5.00%</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td>〔 〕</td><td>—</td></tr><tr id="swt-6781"><td><span class="num">6781</span> AES-KY</td><td>加入</td><td class="num n">〔 〕</td><td class="num n">5.00%</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td>〔 〕</td><td>—</td></tr><tr id="swt-6669"><td><span class="num">6669</span> 緯穎</td><td>加碼</td><td class="num n">〔 〕</td><td class="num n">5.00%</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td>〔 〕</td><td>—</td></tr><tr id="swt-2317"><td><span class="num">2317</span> 鴻海</td><td>加碼</td><td class="num n">〔 〕</td><td class="num n">5.00%</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td>〔 〕</td><td>—</td></tr><tr id="swt-2345"><td><span class="num">2345</span> 智邦</td><td>減碼</td><td class="num n">〔 〕</td><td class="num n">5.00%</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td>〔 〕</td><td>—</td></tr><tr id="swt-5388"><td><span class="num">5388</span> 中磊</td><td>減碼</td><td class="num n">〔 〕</td><td class="num n">5.00%</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td>〔 〕</td><td>—</td></tr><tr id="swt-3231"><td><span class="num">3231</span> 緯創</td><td>減碼</td><td class="num n">〔 〕</td><td class="num n">3.50%</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td>〔 〕</td><td>—</td></tr><tr id="swt-2356"><td><span class="num">2356</span> 英業達</td><td>剔除</td><td class="num n">〔 〕</td><td class="num n">0%</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td>〔 〕</td><td>模型報酬低於 10%（約 +7.8%），敏感度下緣也低於 0（約 −8.3%）</td></tr><tr id="swt-3661"><td><span class="num">3661</span> 世芯-KY</td><td>剔除</td><td class="num n">〔 〕</td><td class="num n">0%</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td>〔 〕</td><td>敏感度下緣低於 0（約 −11.5%）</td></tr><tr id="swt-5274"><td><span class="num">5274</span> 信驊</td><td>剔除</td><td class="num n">〔 〕</td><td class="num n">0%</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td>〔 〕</td><td>敏感度下緣低於 0（約 −27.8%）</td></tr><tr id="swt-3019"><td><span class="num">3019</span> 亞光</td><td>剔除</td><td class="num n">〔 〕</td><td class="num n">0%</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td>〔 〕</td><td>敏感度下緣低於 0（約 −3.2%）</td></tr><tr id="swt-3324"><td><span class="num">3324</span> 雙鴻</td><td>剔除</td><td class="num n">〔 〕</td><td class="num n">0%</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td>〔 〕</td><td>保守算法（跌下來不算加分）的敏感度下緣低於 0（約 −3.7%）</td></tr><tr id="swt-6213"><td><span class="num">6213</span> 聯茂</td><td>剔除</td><td class="num n">〔 〕</td><td class="num n">0%</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td>〔 〕</td><td>敏感度下緣低於 0（約 −10.9%）</td></tr></tbody></table></div>
+    <h3 class="sw-h" id="agg-switch-trades">換版交易表：積極版（v5.2 前的過渡版）</h3>
+    <div class="tbl"><table class="md w9"><thead><tr><th>股票</th><th>動作</th><th class="n">換版前權重</th><th class="n">目標權重</th><th class="n">換版後權重</th><th class="n">股數變化</th><th class="n">成交價</th><th class="n">金額</th><th>狀態</th><th>原因</th></tr></thead><tbody><tr id="aswt-2059"><td><span class="num">2059</span> 川湖</td><td>加入</td><td class="num n">〔 〕</td><td class="num n">7.00%</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td>〔 〕</td><td>—</td></tr><tr id="aswt-6414"><td><span class="num">6414</span> 樺漢</td><td>加入</td><td class="num n">〔 〕</td><td class="num n">7.00%</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td>〔 〕</td><td>—</td></tr><tr id="aswt-6669"><td><span class="num">6669</span> 緯穎</td><td>加碼</td><td class="num n">〔 〕</td><td class="num n">7.00%</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td>〔 〕</td><td>—</td></tr><tr id="aswt-1785"><td><span class="num">1785</span> 光洋科</td><td>加碼</td><td class="num n">〔 〕</td><td class="num n">7.00%</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td>〔 〕</td><td>—</td></tr><tr id="aswt-6139"><td><span class="num">6139</span> 亞翔</td><td>加碼</td><td class="num n">〔 〕</td><td class="num n">5.00%</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td>〔 〕</td><td>—</td></tr><tr id="aswt-2345"><td><span class="num">2345</span> 智邦</td><td>減碼</td><td class="num n">〔 〕</td><td class="num n">5.00%</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td>〔 〕</td><td>—</td></tr><tr id="aswt-3231"><td><span class="num">3231</span> 緯創</td><td>減碼</td><td class="num n">〔 〕</td><td class="num n">5.00%</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td>〔 〕</td><td>—</td></tr><tr id="aswt-3702"><td><span class="num">3702</span> 大聯大</td><td>減碼</td><td class="num n">〔 〕</td><td class="num n">5.00%</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td>〔 〕</td><td>—</td></tr><tr id="aswt-2382"><td><span class="num">2382</span> 廣達</td><td>剔除</td><td class="num n">〔 〕</td><td class="num n">0%</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td>〔 〕</td><td>長期趨勢向下（跌破 52 週均線，均線也往下彎）</td></tr><tr id="aswt-6209"><td><span class="num">6209</span> 今國光</td><td>剔除</td><td class="num n">〔 〕</td><td class="num n">0%</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td>〔 〕</td><td>長期趨勢向下（跌破 52 週均線，均線也往下彎）</td></tr><tr id="aswt-5274"><td><span class="num">5274</span> 信驊</td><td>剔除</td><td class="num n">〔 〕</td><td class="num n">0%</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td>〔 〕</td><td>敏感度下緣低於 −10%（約 −27.8%）</td></tr><tr id="aswt-3661"><td><span class="num">3661</span> 世芯-KY</td><td>剔除</td><td class="num n">〔 〕</td><td class="num n">0%</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td>〔 〕</td><td>敏感度下緣低於 −10%（約 −11.5%）</td></tr><tr id="aswt-3665"><td><span class="num">3665</span> 貿聯-KY</td><td>剔除</td><td class="num n">〔 〕</td><td class="num n">0%</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td>〔 〕</td><td>敏感度下緣低於 −10%（約 −18.6%）</td></tr><tr id="aswt-6213"><td><span class="num">6213</span> 聯茂</td><td>剔除</td><td class="num n">〔 〕</td><td class="num n">0%</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td class="num n">〔 〕</td><td>〔 〕</td><td>敏感度下緣低於 −10%（約 −10.9%）</td></tr></tbody></table></div>
+    <p class="cap">動作、目標權重與剔除的原因是 2026-12-14 收盤的計算；其餘欄位以換版當天引擎的實際成交為準。狀態：已成交、延後買進、延後賣出、取消。</p>
+  </div>
+
+  <div class="cols" style="margin-top:1.25rem">
+    <div class="panel">
+      <h3>積極版是過渡版</h3>
+      <ul class="facts" style="margin-top:.6rem">
+        <li>12/14 的計算裡，積極版名單和穩健版名單比，五項全部比較差：模型主值、敏感度下緣、年化波動、6 個月最大回落、事件期（12/2～12/11）表現。</li>
+        <li>這不是算錯。是積極版的規則在現在的市場失靈：通過門檻的 19 檔裡有 11 檔因為長期趨勢向下被排除，剩下的有一半是報酬低、下緣為負的股票。</li>
+        <li>Fable 不建議把積極版換成這份名單，建議留在原版等 v5.2。使用者決定兩版都換。</li>
+        <li>所以這一版積極版標為「v5.2 前的過渡版」。v5.2 要修積極版的選股與配權；修好之後會再換一次，那一次照規則走。</li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h3>輝達曝險</h3>
+      <p class="small" style="margin-top:.4rem">只看持股的輝達供應鏈曝險（各檔權重 × 估計的輝達相關比重，加總）。</p>
+      <div>
+        <div class="tbl" style="margin-top:.6rem"><table class="md w3"><thead><tr><th></th><th class="n">換版後（v5.1）</th><th class="n">原 v5 組合</th></tr></thead><tbody>
+          <tr><td>穩健版，只看持股</td><td class="num n">約〔28〕%</td><td class="num n">約〔17〕%</td></tr>
+          <tr><td>穩健版，占總資金</td><td class="num n">約〔12〕%</td><td class="num n">約〔 〕%</td></tr>
+          <tr><td>積極版，只看持股</td><td class="num n">約〔18〕%</td><td class="num n">約〔 〕%</td></tr>
+          <tr><td>積極版，占總資金</td><td class="num n">約〔9〕%</td><td class="num n">約〔 〕%</td></tr>
+        </tbody></table></div>
+      </div>
+      <ul class="facts" style="margin-top:.6rem">
+        <li>數字用〔2026-12-15〕市值計算。每檔的比重多數是低信心的推測，誤差比這張表的差距大。</li>
+        <li>新穩健版比原版高，主要來自廣達、川湖、鴻海、緯創四檔。研究裡有一條 25% 的提醒線，新穩健版超過了；那條線是提醒，不是上限。</li>
+        <li>換版不是為了降低輝達曝險。</li>
+      </ul>
+    </div>
+  </div>
+  <div class="cols" style="margin-top:1.25rem">
+    <div class="panel">
+      <h3>影子淨值</h3>
+      <ul class="facts" style="margin-top:.6rem">
+        <li>原來的 v5 兩版從〔2026-12-15〕收盤起，照原規則繼續算淨值，算到 2 月中的例行重跑（日期約略：2027-02-15）。</li>
+        <li>它不是正式指數，只用來回答「如果沒換，會差多少」。</li>
+        <li>首頁的走勢圖用細點線畫出來，旁邊有一張差距小圖。</li>
+      </ul>
+    </div>
+    <div class="panel cite-block">
+      <h3>模型估計的區間</h3>
+      <p class="small" style="margin-top:.4rem">S＝2026-12-14 收盤，占總資金，現金以 0% 計。</p>
+      <ul class="facts" style="margin-top:.6rem">
+        <li>穩健版：約 +9.1%～+19.2%；保守算法（不把事件後的跌價當成便宜）約 +8.0%～+18.0%。</li>
+        <li>積極版：約 +7.7%～+19.0%；保守算法約 +5.8%～+16.8%。</li>
+        <li>這是模型估計到 2027 年底的區間，沒有回測。<b>模型沒有算出虧損不代表不會虧；敏感度下緣不是悲觀情境。</b></li>
+        <li>過去 6 個月，這些持股實際的最大回落：占總資金約 −18%～−21%，只看持股約 −37%～−39%。</li>
+      </ul>
+    </div>
+  </div>
+  <div class="panel" style="margin-top:1.25rem">
+    <h3>還沒解決的事</h3>
+    <ul class="facts" style="margin-top:.6rem">
+      <li>幾乎所有股票用的還是事件前的分析師預估。</li>
+      <li>穩健版有 4 檔（共 20%）的下緣只比 0 高 1.5～3.4 個百分點，比模型誤差小：中磊、川湖（保守算法）、AES-KY、廣達。</li>
+      <li>v5.1 新增的規則和參數都是事件後才訂的，沒有回測。</li>
+      <li>美國升息還沒有算進估值。</li>
+    </ul>
+  </div>
+  </div>
+  <div class="panel" id="claude-v51-method" style="margin-top:1.25rem">
+    <h3>v5.1 比 v5 多了什麼</h3>
+    <ol class="facts" style="margin-top:.6rem">
+      <li><b>把輝達事件算進估值（事件層）。</b>v5.1 把事件分成四種狀況，各給一個判斷的機率，加權算進每檔的報酬：E0 八週內大致放行、E1 延後一季、E2 延到明年上半年、E3 2027 年需求下修。每檔扣多少，看它有多少生意和輝達供應鏈有關。機率是判斷值，不是統計出來的：E0～E3 依序 17.5%／47.5%／22.5%／12.5%；另有兩個判斷參數 θ＝0.35、x̄<sub>D</sub>＝0.15。</li>
+      <li><b>跌停的價格不拿來選股（R1）。</b>選股那天如果範圍內 10% 以上的股票收跌停，整批順延，最多 5 個交易日。個別鎖跌停的股票：要買的先不買，等打開那天重新檢查，跌太多（超過 15%）或 5 個交易日沒打開就取消；要賣的等賣得掉再賣。鎖漲停同樣處理。</li>
+      <li><b>跌下來不算加分（R2）。</b>事件後股價跌了，模型算出來的報酬會自動變高。但分析師的預估還沒更新，這個「變便宜」不一定是真的。所以另外用事件前的價格再算一次。</li>
+      <li><b>穩健版多一道門檻。</b>原本要「模型報酬 ≥ 10%、敏感度下緣 &gt; 0」。現在加一條：用第 3 點的保守算法，下緣也要 &gt; 0。雙鴻就是被這一條擋下的。</li>
+      <li><b>智邦的上限降到 5%（R3）。</b>智邦原本因為判定「穩健」可以拿到較高的上限。那個判定附帶的幾個條件現在都離失效很近，所以先照一般股票的上限。</li>
+      <li><b>沒有改的。</b>每天的追蹤規則（減碼、出場、除權息）、兩版的現金目標（20%、5%）、單檔與群組上限都沒變。積極版的選股規則這次沒有修，所以它是過渡版。</li>
+    </ol>
+    <p class="small" style="margin-top:.6rem">這些新規則和參數都是事件發生後才訂的，沒有回測。幾乎所有股票用的還是事件前的分析師預估。</p>
+    <p class="small"><b>模型沒有算出虧損不代表不會虧；敏感度下緣不是悲觀情境。</b></p>
+  </div>
+  <p class="cap">研究整理，不是買賣建議；作者不是持牌投資顧問；假設性模型組合。</p>
+</div></section>
+
+<section id="claude-v51" class="sw-post"><div class="wrap">
+  <div class="sec-head"><h2>現在的組合：v5.1</h2>
+  <p>12/14 建議版 R，選股日 S＝2026-12-14 收盤。穩健版 9 檔、積極版 8 檔；價位與股數是 S 日收盤的試算，換版當天用當天收盤重算股數，只買賣差額。積極版是 v5.2 前的過渡版。</p></div>
+  <div class="vcards">
+    <article class="vcard" aria-labelledby="v51-s-name">
+      <header><b id="v51-s-name">穩健版（v5.1）</b><span class="stamp">9 檔</span></header>
+      <p class="tagline">現金目標 20%｜試算現金 57.1%｜單檔上限 5%／3.5%（智邦也是 5%）</p>
+      <dl class="vkp">
+        <div><dt>持股</dt><dd>42.9%</dd></div>
+        <div><dt>現金</dt><dd>57.1%</dd></div>
+        <div><dt>引用區間</dt><dd>+9.1% ～ +19.2%</dd></div>
+      </dl>
+      <a class="vmore" href="#claude-v51-stable">看穩健版 v5.1 的持股</a>
+    </article>
+    <article class="vcard agg" aria-labelledby="v51-a-name">
+      <header><b id="v51-a-name">積極版（v5.1，v5.2 前的過渡版）</b><span class="stamp">8 檔</span></header>
+      <p class="tagline">現金目標 5%｜試算現金 52.1%｜合格股不夠，現金遠高於目標</p>
+      <dl class="vkp">
+        <div><dt>持股</dt><dd>47.9%</dd></div>
+        <div><dt>現金</dt><dd>52.1%</dd></div>
+        <div><dt>引用區間</dt><dd>+7.7% ～ +19.0%</dd></div>
+      </dl>
+      <a class="vmore" href="#claude-v51-agg">看積極版 v5.1 的持股</a>
+    </article>
+  </div>
+  <p class="cap cite-block">引用區間＝敏感度下緣 ～ 主 RA，持股加權、占總資金、現金以 0% 計、新算、未回測。模型沒有算出虧損不代表不會虧；敏感度下緣不是悲觀情境。</p>
+
+  <h3 class="sw-h" id="claude-v51-stable">穩健版持股（v5.1，9 檔）</h3>
+  <div class="tbl"><table class="md w9"><thead><tr><th class="n">#</th><th>股票</th><th>細分類</th><th class="n">權重</th><th class="n">上限</th><th class="n">S 收盤</th><th class="n">股數（S 日試算）</th><th class="n">減碼價</th><th class="n">基本目標價</th><th class="n">進場價</th><th>判定</th><th class="n">RA</th><th class="n">敏感度下緣</th></tr></thead><tbody><tr id="hold51-2059"><td class="num n">1</td><td><span class="num">2059</span> 川湖</td><td>滑軌與伺服器機殼</td><td class="num n">5.00%</td><td class="num n">5.0%</td><td class="num n">5,830</td><td class="num n">8</td><td class="num n">8,236.6</td><td class="num n">8,557.02</td><td class="num n">7,319.14</td><td><span class="flag">脆弱</span></td><td class="num n">+41.3%</td><td class="num n">+25.5%</td></tr><tr id="hold51-2317"><td class="num n">2</td><td><span class="num">2317</span> 鴻海</td><td>AI 伺服器代工</td><td class="num n">5.00%</td><td class="num n">5.0%</td><td class="num n">209</td><td class="num n">239</td><td class="num n">301.9</td><td class="num n">300.31</td><td class="num n">253.94</td><td><span class="flag">脆弱</span></td><td class="num n">+44.5%</td><td class="num n">+21.5%</td></tr><tr id="hold51-2345"><td class="num n">3</td><td><span class="num">2345</span> 智邦</td><td>網通－資料中心</td><td class="num n">5.00%</td><td class="num n">5.0%</td><td class="num n">1,655</td><td class="num n">30</td><td class="num n">2,788.2</td><td class="num n">2,784.35</td><td class="num n">2,208.17</td><td><span class="pill">穩健</span></td><td class="num n">+68.5%</td><td class="num n">+33.4%</td></tr><tr id="hold51-2382"><td class="num n">4</td><td><span class="num">2382</span> 廣達</td><td>AI 伺服器代工</td><td class="num n">5.00%</td><td class="num n">5.0%</td><td class="num n">265</td><td class="num n">188</td><td class="num n">322.3</td><td class="num n">324.83</td><td class="num n">273.92</td><td><span class="flag">脆弱</span></td><td class="num n">+21.6%</td><td class="num n">+3.4%</td></tr><tr id="hold51-5388"><td class="num n">5</td><td><span class="num">5388</span> 中磊</td><td>網通－消費／寬頻／企業與衛星</td><td class="num n">5.00%</td><td class="num n">5.0%</td><td class="num n">72</td><td class="num n">694</td><td class="num n">86.0</td><td class="num n">82.92</td><td class="num n">73.06</td><td><span class="flag">脆弱</span></td><td class="num n">+19.4%</td><td class="num n">+1.5%</td></tr><tr id="hold51-6409"><td class="num n">6</td><td><span class="num">6409</span> 旭隼</td><td>電源與電池模組</td><td class="num n">5.00%</td><td class="num n">5.0%</td><td class="num n">719</td><td class="num n">69</td><td class="num n">1,049.6</td><td class="num n">1,040.34</td><td class="num n">885.43</td><td><span class="flag">脆弱</span></td><td class="num n">+46.0%</td><td class="num n">+23.1%</td></tr><tr id="hold51-6669"><td class="num n">7</td><td><span class="num">6669</span> 緯穎</td><td>AI 伺服器代工</td><td class="num n">5.00%</td><td class="num n">5.0%</td><td class="num n">1,395</td><td class="num n">35</td><td class="num n">2,369.4</td><td class="num n">2,355.70</td><td class="num n">1,978.75</td><td><span class="flag">脆弱</span></td><td class="num n">+69.8%</td><td class="num n">+41.9%</td></tr><tr id="hold51-6781"><td class="num n">8</td><td><span class="num">6781</span> AES-KY</td><td>電源與電池模組</td><td class="num n">5.00%</td><td class="num n">5.0%</td><td class="num n">599</td><td class="num n">83</td><td class="num n">725.2</td><td class="num n">730.09</td><td class="num n">616.45</td><td><span class="flag">脆弱</span></td><td class="num n">+21.1%</td><td class="num n">+2.9%</td></tr><tr id="hold51-3231"><td class="num n">9</td><td><span class="num">3231</span> 緯創</td><td>AI 伺服器代工</td><td class="num n">3.50%</td><td class="num n">3.5%</td><td class="num n">146.5</td><td class="num n">238</td><td class="num n">266.4</td><td class="num n">276.34</td><td class="num n">212.32</td><td><span class="flag">脆弱</span></td><td class="num n">+81.8%</td><td class="num n">+44.9%</td></tr></tbody></table></div>
+  <div class="cols" style="margin-top:1.25rem">
+    <div class="panel">
+      <h3>穩健版：現金與集中度</h3>
+      <ul class="facts" style="margin-top:.6rem">
+        <li>S 日收盤試算：投入約 429,049 元（42.9%），<b>現金約 570,951 元（57.1%）</b>，含零股餘數；目標權重合計 43.5%。</li>
+        <li>現金遠高於目標 20%：合格股不足，放不進去的權重留現金，等 2 月中重跑。</li>
+        <li>前五大合計 25.0%；最大群組 AI 伺服器代工 18.5%。</li>
+        <li>判為「脆弱」合計 38.5%、「穩健」合計 5.0%（只有智邦）。</li>
+        <li>減碼價高於基本目標價的有：智邦、鴻海、緯穎、旭隼、中磊。這幾檔會先在基本目標價全部出場，減碼價用不到。</li>
+        <li>進場：換版的新買與加碼都要過進場測試；換版當天收盤高於進場價的，先留現金等（「待買」）。</li>
+      </ul>
+    </div>
+    <div class="panel cite-block">
+      <h3>穩健版：引用區間</h3>
+      <p class="small" style="margin-top:.4rem">敏感度下緣 ～ 主 RA：<b>+9.1% ～ +19.2%</b>（持股加權、占總資金、現金 0%、新算、未回測）；保守算法 +8.0% ～ +18.0%；只看持股 +21.1% ～ +44.7%。</p>
+      <ul class="facts" style="margin-top:.6rem">
+        <li>全體到基本情境 +19.4%，是條件上限（EPS 達標、倍數不變），不是預測。</li>
+        <li>悲觀端（示意）：EPS 走空頭情境、本益比不變 +7.7%；本益比再降 15% +0.1%；持股全部下跌 30%／50% −12.9%／−21.5%。</li>
+        <li>保守算法適用的有：川湖（下緣 +2.1%）、智邦（和主算法相同）。</li>
+        <li><b>模型沒有算出虧損不代表不會虧；敏感度下緣不是悲觀情境。</b></li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 class="sw-h" id="claude-v51-agg">積極版持股（v5.1，8 檔；v5.2 前的過渡版）</h3>
+  <div class="tbl"><table class="md w9"><thead><tr><th class="n">#</th><th>股票</th><th>細分類</th><th class="n">權重</th><th class="n">上限</th><th class="n">S 收盤</th><th class="n">股數（S 日試算）</th><th class="n">減碼價</th><th class="n">基本目標價</th><th>判定</th><th class="n">RA</th><th class="n">敏感度下緣</th></tr></thead><tbody><tr id="ahold51-1785"><td class="num n">1</td><td><span class="num">1785</span> 光洋科</td><td>半導體材料</td><td class="num n">7.00%</td><td class="num n">7.0%</td><td class="num n">76.2</td><td class="num n">918</td><td class="num n">89.2</td><td class="num n">88.24</td><td><span class="flag">脆弱</span></td><td class="num n">+17.0%</td><td class="num n">−0.5%</td></tr><tr id="ahold51-2059"><td class="num n">2</td><td><span class="num">2059</span> 川湖</td><td>滑軌與伺服器機殼</td><td class="num n">7.00%</td><td class="num n">7.0%</td><td class="num n">5,830</td><td class="num n">12</td><td class="num n">8,236.6</td><td class="num n">8,557.02</td><td><span class="flag">脆弱</span></td><td class="num n">+41.3%</td><td class="num n">+25.5%</td></tr><tr id="ahold51-6414"><td class="num n">3</td><td><span class="num">6414</span> 樺漢</td><td>工業電腦、嵌入式與專業終端</td><td class="num n">7.00%</td><td class="num n">7.0%</td><td class="num n">304.5</td><td class="num n">229</td><td class="num n">364.4</td><td class="num n">367.21</td><td><span class="flag">脆弱</span></td><td class="num n">+19.7%</td><td class="num n">−5.2%</td></tr><tr id="ahold51-6669"><td class="num n">4</td><td><span class="num">6669</span> 緯穎</td><td>AI 伺服器代工</td><td class="num n">7.00%</td><td class="num n">7.0%</td><td class="num n">1,395</td><td class="num n">50</td><td class="num n">2,369.4</td><td class="num n">2,355.70</td><td><span class="flag">脆弱</span></td><td class="num n">+69.8%</td><td class="num n">+41.9%</td></tr><tr id="ahold51-2345"><td class="num n">5</td><td><span class="num">2345</span> 智邦</td><td>網通－資料中心</td><td class="num n">5.00%</td><td class="num n">15.0%</td><td class="num n">1,655</td><td class="num n">30</td><td class="num n">2,788.2</td><td class="num n">2,784.35</td><td><span class="pill">穩健</span></td><td class="num n">+68.5%</td><td class="num n">+33.4%</td></tr><tr id="ahold51-3231"><td class="num n">6</td><td><span class="num">3231</span> 緯創</td><td>AI 伺服器代工</td><td class="num n">5.00%</td><td class="num n">5.0%</td><td class="num n">146.5</td><td class="num n">341</td><td class="num n">266.4</td><td class="num n">276.34</td><td><span class="flag">脆弱</span></td><td class="num n">+81.8%</td><td class="num n">+44.9%</td></tr><tr id="ahold51-3702"><td class="num n">7</td><td><span class="num">3702</span> 大聯大</td><td>電子通路</td><td class="num n">5.00%</td><td class="num n">5.0%</td><td class="num n">80</td><td class="num n">625</td><td class="num n">89.4</td><td class="num n">91.67</td><td><span class="flag">脆弱</span></td><td class="num n">+11.7%</td><td class="num n">−5.0%</td></tr><tr id="ahold51-6139"><td class="num n">8</td><td><span class="num">6139</span> 亞翔</td><td>廠務工程</td><td class="num n">5.00%</td><td class="num n">5.0%</td><td class="num n">520</td><td class="num n">96</td><td class="num n">581.9</td><td class="num n">593.42</td><td><span class="flag">脆弱</span></td><td class="num n">+11.9%</td><td class="num n">−4.9%</td></tr></tbody></table></div>
+  <div class="cols" style="margin-top:1.25rem">
+    <div class="panel">
+      <h3>積極版：現金與集中度</h3>
+      <ul class="facts" style="margin-top:.6rem">
+        <li>S 日收盤試算：投入約 478,919 元（47.9%），<b>現金約 521,081 元（52.1%）</b>，含零股餘數；目標權重合計 48.0%（目標現金 5%）。</li>
+        <li>現金遠高於目標：通過門檻的 19 檔裡有 11 檔因為長期趨勢向下被排除，其餘每檔都卡在單檔上限。</li>
+        <li>前五大合計 33.0%；最大群組 AI 伺服器代工 12.0%。</li>
+        <li>判為「脆弱」合計 43.0%、「穩健」合計 5.0%（只有智邦）。</li>
+        <li>減碼價高於基本目標價的有：緯穎、光洋科、智邦。</li>
+        <li>基期當天全部買進，沒有進場測試；長期趨勢向下的排除。</li>
+      </ul>
+    </div>
+    <div class="panel cite-block">
+      <h3>積極版：引用區間</h3>
+      <p class="small" style="margin-top:.4rem">敏感度下緣 ～ 主 RA：<b>+7.7% ～ +19.0%</b>（持股加權、占總資金、現金 0%、新算、未回測）；保守算法 +5.8% ～ +16.8%；只看持股 +16.1% ～ +39.7%。</p>
+      <ul class="facts" style="margin-top:.6rem">
+        <li>全體到基本情境 +19.9%，是條件上限，不是預測。</li>
+        <li>悲觀端（示意）：EPS 走空頭情境、本益比不變 +7.2%；本益比再降 15% −1.0%；持股全部下跌 30%／50% −14.4%／−23.9%。</li>
+        <li>保守算法適用的有：川湖（下緣 +2.1%）、樺漢（−9.3%）、智邦（和主算法相同）。技術面是追趨勢，趨勢反轉時會失靈。</li>
+        <li><b>模型沒有算出虧損不代表不會虧；敏感度下緣不是悲觀情境。</b></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="claude-compare"><div class="wrap">
+  <div class="sec-head"><h2>CLAUDE 指數 v5：穩健版與積極版</h2><p class="oldtag-p"><span class="stamp warn"><span class="sw-post">v5 原組合（12/1～〔12/15〕；現在是影子組合）</span><span class="sw-pre">v5 原組合（已決定換成 v5.1；基期日見首頁）</span></span></p>
   <p>同一份 v5 研究，兩套規則：穩健版目標現金 20%、等價格回到進場價才買；積極版目標現金 5%、基期當天全部買進，並多看長周期技術面。兩個都是假設性的 100 萬元模型組合，沒有回測。兩個版本並排，是為了比較規則的差別，不是要你選一個照做。</p></div>
   <p class="vnote">這一頁是靜態說明（規則、持股、現金、區間與風險）。每日指數與今日漲跌在<a href="./">首頁</a>。選股日 S＝2026-12-03 收盤；基期 B＝2026-12-01 收盤＝100（回溯基期：12/1～12/3 含事後資訊，不能當成規則的實際成績；2026-12-04 起才是定案後的真實追蹤）。v5 取代舊版，舊版只放在<a href="#claude-legacy">本頁最後一小段</a>。</p>
   <div class="vcards">
@@ -1192,7 +1420,7 @@ table.md td.rng{white-space:nowrap;overflow-wrap:normal}
 </div></section>
 
 <section id="claude-stable"><div class="wrap">
-  <div class="sec-head"><h2>穩健版持股（11 檔）</h2><p>現金目標 20%，單檔上限 12%／5%／3.5%，最低 2%。S 收盤是 2026-12-03 收盤；股數是依 S 收盤取整股的配置，基期（12/1 收盤）才會重新計算股數。</p></div>
+  <div class="sec-head"><h2>穩健版持股（11 檔）</h2><p class="oldtag-p"><span class="stamp warn"><span class="sw-post">v5 原組合（12/1～〔12/15〕；現在是影子組合）</span><span class="sw-pre">v5 原組合（已決定換成 v5.1；基期日見首頁）</span></span></p><p>現金目標 20%，單檔上限 12%／5%／3.5%，最低 2%。S 收盤是 2026-12-03 收盤；股數是依 S 收盤取整股的配置，基期（12/1 收盤）才會重新計算股數。</p></div>
   <div id="claude-holdings"><div class="tbl"><table class="md w9"><thead><tr><th>#</th><th>股票</th><th>v5 細分類</th><th>權重</th><th>上限</th><th>S 收盤</th><th>股數</th><th>減碼價</th><th>基本目標價</th><th>v5 判定</th><th>RA</th><th>敏感度下緣</th></tr></thead><tbody><tr id="hold-2345"><td class="num">1</td><td><span class="num">2345</span> 智邦</td><td>網通－資料中心</td><td class="num">7.00%</td><td class="num">12.0%</td><td class="num">1,720</td><td class="num">40</td><td class="num">2,836.9</td><td class="num">2,784.35</td><td><span class="pill">穩健</span></td><td class="num">+64.9%</td><td class="num">+30.6%</td></tr><tr id="hold-3231"><td class="num">2</td><td><span class="num">3231</span> 緯創</td><td>AI 伺服器代工</td><td class="num">5.00%</td><td class="num">5.0%</td><td class="num">167</td><td class="num">299</td><td class="num">318.3</td><td class="num">311.22</td><td><span class="flag">脆弱</span></td><td class="num">+90.6%</td><td class="num">+62.0%</td></tr><tr id="hold-3661"><td class="num">3</td><td><span class="num">3661</span> 世芯-KY</td><td>IC 設計－AI／ASIC／IP／高速介面</td><td class="num">5.00%</td><td class="num">5.0%</td><td class="num">4,200</td><td class="num">11</td><td class="num">7,077.1</td><td class="num">7,423.4</td><td><span class="pill">穩健</span></td><td class="num">+68.5%</td><td class="num">+46.5%</td></tr><tr id="hold-3324"><td class="num">4</td><td><span class="num">3324</span> 雙鴻</td><td>散熱</td><td class="num">5.00%</td><td class="num">5.0%</td><td class="num">983</td><td class="num">50</td><td class="num">1,478.5</td><td class="num">1,480.29</td><td><span class="flag">脆弱</span></td><td class="num">+50.4%</td><td class="num">+10.8%</td></tr><tr id="hold-6669"><td class="num">5</td><td><span class="num">6669</span> 緯穎</td><td>AI 伺服器代工</td><td class="num">5.00%</td><td class="num">5.0%</td><td class="num">1,640</td><td class="num">30</td><td class="num">2,564.4</td><td class="num">2,507.67</td><td><span class="flag">脆弱</span></td><td class="num">+56.4%</td><td class="num">+32.9%</td></tr><tr id="hold-2317"><td class="num">6</td><td><span class="num">2317</span> 鴻海</td><td>AI 伺服器代工</td><td class="num">5.00%</td><td class="num">5.0%</td><td class="num">228</td><td class="num">219</td><td class="num">328.0</td><td class="num">317.34</td><td><span class="flag">脆弱</span></td><td class="num">+43.9%</td><td class="num">+22.3%</td></tr><tr id="hold-5274"><td class="num">7</td><td><span class="num">5274</span> 信驊</td><td>IC 設計－AI／ASIC／IP／高速介面</td><td class="num">5.00%</td><td class="num">5.0%</td><td class="num">11,525</td><td class="num">4</td><td class="num">13,912.7</td><td class="num">13,930.2</td><td><span class="flag">脆弱</span></td><td class="num">+20.7%</td><td class="num">+5.6%</td></tr><tr id="hold-2356"><td class="num">8</td><td><span class="num">2356</span> 英業達</td><td>AI 伺服器代工</td><td class="num">5.00%</td><td class="num">5.0%</td><td class="num">43</td><td class="num">1,162</td><td class="num">50.9</td><td class="num">49.8</td><td><span class="flag">脆弱</span></td><td class="num">+18.4%</td><td class="num">+0.7%</td></tr><tr id="hold-3019"><td class="num">9</td><td><span class="num">3019</span> 亞光</td><td>光學鏡頭與元件</td><td class="num">5.00%</td><td class="num">5.0%</td><td class="num">124</td><td class="num">403</td><td class="num">147.2</td><td class="num">141.53</td><td><span class="flag">脆弱</span></td><td class="num">+18.7%</td><td class="num">+0.9%</td></tr><tr id="hold-5388"><td class="num">10</td><td><span class="num">5388</span> 中磊</td><td>網通－消費／寬頻／企業與衛星</td><td class="num">5.00%</td><td class="num">5.0%</td><td class="num">69.5</td><td class="num">719</td><td class="num">81.8</td><td class="num">78.94</td><td><span class="flag">脆弱</span></td><td class="num">+17.7%</td><td class="num">+0.1%</td></tr><tr id="hold-6213"><td class="num">11</td><td><span class="num">6213</span> 聯茂</td><td>CCL 與上游材料</td><td class="num">3.50%</td><td class="num">3.5%</td><td class="num">567</td><td class="num">61</td><td class="num">811.0</td><td class="num">868.38</td><td><span class="flag">脆弱</span></td><td class="num">+43.0%</td><td class="num">+19.6%</td></tr></tbody></table></div></div>
 </div></section>
 
@@ -1221,7 +1449,7 @@ table.md td.rng{white-space:nowrap;overflow-wrap:normal}
 </div></section>
 
 <section id="agg"><div class="wrap">
-  <div class="sec-head"><h2>積極版持股（12 檔）</h2><p>C15-M：現金目標 5%，單檔上限 15%／7%／5%，最低 5%；基期當天全部買進，沒有進場測試。</p></div>
+  <div class="sec-head"><h2>積極版持股（12 檔）</h2><p class="oldtag-p"><span class="stamp warn"><span class="sw-post">v5 原組合（12/1～〔12/15〕；現在是影子組合）</span><span class="sw-pre">v5 原組合（已決定換成 v5.1；基期日見首頁）</span></span></p><p>C15-M：現金目標 5%，單檔上限 15%／7%／5%，最低 5%；基期當天全部買進，沒有進場測試。</p></div>
   <div id="agg-holdings"><div class="tbl"><table class="md w9"><thead><tr><th>#</th><th>股票</th><th>v5 細分類</th><th>權重</th><th>上限</th><th>S 收盤</th><th>股數</th><th>減碼價</th><th>基本目標價</th><th>v5 判定</th><th>RA</th><th>敏感度下緣</th></tr></thead><tbody><tr id="ahold-3231"><td class="num">1</td><td><span class="num">3231</span> 緯創</td><td>AI 伺服器代工</td><td class="num">7.00%</td><td class="num">7.0%</td><td class="num">167</td><td class="num">419</td><td class="num">318.3</td><td class="num">311.22</td><td><span class="flag">脆弱</span></td><td class="num">+90.6%</td><td class="num">+62.0%</td></tr><tr id="ahold-3661"><td class="num">2</td><td><span class="num">3661</span> 世芯-KY</td><td>IC 設計－AI／ASIC／IP／高速介面</td><td class="num">7.00%</td><td class="num">7.0%</td><td class="num">4,200</td><td class="num">16</td><td class="num">7,077.1</td><td class="num">7,423.4</td><td><span class="pill">穩健</span></td><td class="num">+68.5%</td><td class="num">+46.5%</td></tr><tr id="ahold-6669"><td class="num">3</td><td><span class="num">6669</span> 緯穎</td><td>AI 伺服器代工</td><td class="num">7.00%</td><td class="num">7.0%</td><td class="num">1,640</td><td class="num">42</td><td class="num">2,564.4</td><td class="num">2,507.67</td><td><span class="flag">脆弱</span></td><td class="num">+56.4%</td><td class="num">+32.9%</td></tr><tr id="ahold-5274"><td class="num">4</td><td><span class="num">5274</span> 信驊</td><td>IC 設計－AI／ASIC／IP／高速介面</td><td class="num">7.00%</td><td class="num">7.0%</td><td class="num">11,525</td><td class="num">6</td><td class="num">13,912.7</td><td class="num">13,930.2</td><td><span class="flag">脆弱</span></td><td class="num">+20.7%</td><td class="num">+5.6%</td></tr><tr id="ahold-3665"><td class="num">5</td><td><span class="num">3665</span> 貿聯-KY</td><td>連接器與線材</td><td class="num">7.00%</td><td class="num">7.0%</td><td class="num">1,790</td><td class="num">39</td><td class="num">2,033.2</td><td class="num">1,985.11</td><td><span class="flag">脆弱</span></td><td class="num">+13.6%</td><td class="num">-1.2%</td></tr><tr id="ahold-2382"><td class="num">6</td><td><span class="num">2382</span> 廣達</td><td>AI 伺服器代工</td><td class="num">7.00%</td><td class="num">7.0%</td><td class="num">278</td><td class="num">251</td><td class="num">325.9</td><td class="num">318.68</td><td><span class="flag">脆弱</span></td><td class="num">+17.2%</td><td class="num">-0.4%</td></tr><tr id="ahold-1785"><td class="num">7</td><td><span class="num">1785</span> 光洋科</td><td>半導體材料</td><td class="num">7.00%</td><td class="num">7.0%</td><td class="num">85.2</td><td class="num">821</td><td class="num">98.3</td><td class="num">96.91</td><td><span class="flag">脆弱</span></td><td class="num">+15.4%</td><td class="num">-1.9%</td></tr><tr id="ahold-6213"><td class="num">8</td><td><span class="num">6213</span> 聯茂</td><td>CCL 與上游材料</td><td class="num">5.00%</td><td class="num">5.0%</td><td class="num">567</td><td class="num">88</td><td class="num">811.0</td><td class="num">868.38</td><td><span class="flag">脆弱</span></td><td class="num">+43.0%</td><td class="num">+19.6%</td></tr><tr id="ahold-6209"><td class="num">9</td><td><span class="num">6209</span> 今國光</td><td>光學鏡頭與元件</td><td class="num">5.00%</td><td class="num">5.0%</td><td class="num">66.4</td><td class="num">753</td><td class="num">74.2</td><td class="num">72.8</td><td><span class="flag">脆弱</span></td><td class="num">+11.7%</td><td class="num">-5.0%</td></tr><tr id="ahold-6139"><td class="num">10</td><td><span class="num">6139</span> 亞翔</td><td>廠務工程</td><td class="num">5.00%</td><td class="num">5.0%</td><td class="num">624</td><td class="num">80</td><td class="num">681.3</td><td class="num">694.82</td><td><span class="flag">脆弱</span></td><td class="num">+9.2%</td><td class="num">+9.2%</td></tr><tr id="ahold-3702"><td class="num">11</td><td><span class="num">3702</span> 大聯大</td><td>電子通路</td><td class="num">5.00%</td><td class="num">5.0%</td><td class="num">81.7</td><td class="num">611</td><td class="num">90.8</td><td class="num">93.02</td><td><span class="flag">脆弱</span></td><td class="num">+11.2%</td><td class="num">-5.5%</td></tr><tr id="ahold-2345"><td class="num">12</td><td><span class="num">2345</span> 智邦</td><td>網通－資料中心</td><td class="num">5.00%</td><td class="num">15.0%</td><td class="num">1,720</td><td class="num">29</td><td class="num">2,836.9</td><td class="num">2,784.35</td><td><span class="pill">穩健</span></td><td class="num">+64.9%</td><td class="num">+30.6%</td></tr></tbody></table></div></div>
   <div class="cols" style="margin-top:1.25rem">
     <div class="panel">
@@ -1247,7 +1475,7 @@ table.md td.rng{white-space:nowrap;overflow-wrap:normal}
 </div></section>
 
 <section id="claude-range"><div class="wrap">
-  <div class="sec-head"><h2>悲觀端怎麼讀</h2><p>不叫「最壞」。v5 主口徑把本益比固定在今天，空頭情境只是 EPS 走低，沒有倍數下修；<b>模型沒有算出虧損，不代表不會虧。</b></p></div>
+  <div class="sec-head"><h2>悲觀端怎麼讀</h2><p class="oldtag-p"><span class="stamp warn"><span class="sw-post">v5 原組合（12/1～〔12/15〕；現在是影子組合）</span><span class="sw-pre">v5 原組合（已決定換成 v5.1；基期日見首頁）</span></span></p><p>不叫「最壞」。v5 主口徑把本益比固定在今天，空頭情境只是 EPS 走低，沒有倍數下修；<b>模型沒有算出虧損，不代表不會虧。</b></p></div>
   <div class="tbl"><table class="md w5"><thead><tr><th>悲觀端（占總資金、現金以 0% 計、新算、示意）</th><th>穩健版</th><th>積極版</th></tr></thead><tbody>
     <tr><td>EPS 走空頭情境、本益比不變</td><td class="num">+7.6%</td><td class="num">+6.8%</td></tr>
     <tr><td>EPS 走空頭情境、本益比再降 15%</td><td class="num">−1.7%</td><td class="num">−5.3%</td></tr>
@@ -1257,7 +1485,7 @@ table.md td.rng{white-space:nowrap;overflow-wrap:normal}
 </div></section>
 
 <section id="agg-risk"><div class="wrap">
-  <div class="sec-head"><h2>脆弱股比重、取捨與風險</h2></div>
+  <div class="sec-head"><h2>脆弱股比重、取捨與風險</h2><p class="oldtag-p"><span class="stamp warn"><span class="sw-post">v5 原組合（12/1～〔12/15〕；現在是影子組合）</span><span class="sw-pre">v5 原組合（已決定換成 v5.1；基期日見首頁）</span></span></p></div>
   <div class="cols">
     <div class="panel">
       <h3>脆弱股比重</h3>
@@ -1281,7 +1509,7 @@ table.md td.rng{white-space:nowrap;overflow-wrap:normal}
 </div></section>
 
 <section id="claude-near"><div class="wrap">
-  <div class="sec-head"><h2>離分界很近（基期順延重算時名單可能變動）</h2></div>
+  <div class="sec-head"><h2>離分界很近（基期順延重算時名單可能變動）</h2><p class="oldtag-p"><span class="stamp warn"><span class="sw-post">v5 原組合（12/1～〔12/15〕；現在是影子組合）</span><span class="sw-pre">v5 原組合（已決定換成 v5.1；基期日見首頁）</span></span></p></div>
   <ul class="facts" style="max-width:60em">
     <li><b>穩健版資格剛好通過：</b>中磊（敏感度下緣 +0.1%）、英業達（+0.7%）、亞光（+0.9%）；股價漲不到 1% 就不合格。</li>
     <li><b>技術面（52 週均線斜率）：</b>鴻海、雙鴻（−0.09%，判向下被排除）；廣達（+0.07%，混合、合格，積極版持有 7%）；貿聯-KY（+0.20%，混合、合格）。</li>
@@ -1297,7 +1525,8 @@ table.md td.rng{white-space:nowrap;overflow-wrap:normal}
     <div class="panel">
       <ul class="facts">
         <li><b>基期 B＝2026-12-01 收盤＝100</b>（指數 100 ＝ 100 萬元）。<b>這是回溯基期：</b>名單與權重是用 2026-12-03 收盤選的，基期卻設在更早的 12/1，所以 12/1～12/3 的表現含事後資訊，不能當成規則的實際成績；2026-12-04 起才是規則定案後的真實追蹤。原訂基期是 12/4 收盤，後依使用者要求改為 12/1。</li>
-        <li><b>選股日 S＝2026-12-03 收盤</b>（證交所、櫃買中心官方表）。12/4 收盤在選股作業時還沒公布。</li>
+        <li class="sw-post"><b>換版基期＝〔2026-12-15〕收盤</b>（使用者裁量、非規則觸發）：兩版換成 v5.1 名單，<b>v5.1 選股日 S＝2026-12-14 收盤</b>。指數沒有重設，從 12/1＝100 接下去；換版用當天收盤成交，不回溯。</li><li class="sw-pre"><b>已決定換版：</b>兩版要換成 v5.1 名單（<b>v5.1 選股日 S＝2026-12-14 收盤</b>；使用者裁量、非規則觸發），基期日與進度見<a href="./">首頁</a>。指數不會重設；換版用基期當天收盤成交，不回溯。</li>
+        <li><b>選股日 S＝2026-12-03 收盤</b>（v5 原名單；證交所、櫃買中心官方表）。12/4 收盤在選股作業時還沒公布。</li>
         <li><b>智邦 12/4 除權</b>（參考價 1,711.19），在基期之後：照一般除權處理，股數 × f、價位（進場價、加碼上限價、減碼價、基本目標價）÷ 約 1.0051。</li>
         <li>12/1～12/3 這批股票沒有除權息、減資或變更面額；事件已用證交所、櫃買中心與 FinMind 逐筆雙來源核對。</li>
       </ul>
@@ -1316,7 +1545,8 @@ table.md td.rng{white-space:nowrap;overflow-wrap:normal}
     <li><b>除權息：</b>兩個來源相符才入帳；現金股利進現金，股數與價位依調整係數同步調整。</li>
     <li><b>賣出（每檔每日最多一種）：</b>收盤 ≥ 基本目標價 → 全部賣出；否則收盤 ≥ 減碼價且沒減過 → 賣一半（一次）；否則市值占比超過目標權重 1.5 倍 → 賣回目標權重。</li>
     <li><b>買進：</b>穩健版等待中的股票，收盤 ≤ 進場價才買。</li>
-    <li><b>基期之後用小數股，</b>讓指數反映規則；不扣手續費與證交稅。</li>
+    <li><b>基期之後用小數股，</b>讓指數反映規則；一般買賣不扣手續費與證交稅<span class="sw-post">，〔12/15〕換版的買賣（含之後的延後成交與補買）例外，已扣</span><span class="sw-pre">，換版的買賣例外，會扣</span>。</li>
+    <li><b>換版那天：</b>股數＝權重 × 換版前淨值 ÷ 當天收盤，只買賣差額；手續費 0.1425%、賣出另加證交稅 0.3%，從淨值扣。</li>
   </ol>
 </div></section>
 
@@ -1324,7 +1554,9 @@ table.md td.rng{white-space:nowrap;overflow-wrap:normal}
   <div class="sec-head"><h2>誠實揭露</h2></div>
   <ul class="facts" style="max-width:60em">
     <li><b>人工事件尚未自動化：</b>積極版的月底技術檢查與 2 月中重跑，目前還沒有自動化，要人工執行。</li>
-    <li><b>基期之後的買賣用小數股、不扣手續費與證交稅</b>（另列備忘），實際下單會有差異。</li>
+    <li><b>基期之後的買賣用小數股、不扣手續費與證交稅</b>（另列備忘），實際下單會有差異。換版的買賣例外：手續費與證交稅從淨值扣（買 0.1425%；賣 0.1425%＋證交稅 0.3%）。</li>
+    <li><b>這次換版是裁量：</b>事先寫好的換版條件沒有成立，是使用者決定提前換；Fable 原本建議等 2 月中。所以換版不能當成規則的成績；原 v5 組合的影子淨值保留到 2 月中對照。</li>
+    <li><b>積極版是過渡版：</b>照現在的積極版規則選出來的名單，五項都不如穩健版的名單；Fable 不建議換積極版，使用者決定兩版都換。積極版的規則要等 v5.2 修。</li>
     <li><b>規則沒有回測。</b>技術面是追趨勢，趨勢反轉時會失靈。</li>
     <li><b>簡式更新股、名單外保護股、記憶體通路股沒有完整 dossier，一律不進組合。</b></li>
     <li><b>替代指標不是 v5 研究本身的結論：</b>敏感度下緣、產業成長交叉核對、產業評等、2027 成長、分母，用的是替代指標，代價是這些數字的意義和舊版不同。</li>
@@ -1514,8 +1746,8 @@ table.md td.rng{white-space:nowrap;overflow-wrap:normal}
 </div></section>
 
 <section id="cal-index"><div class="wrap">
-  <div class="sec-head"><h2>CLAUDE 指數 v5 的日期</h2><p>和 <a href="#claude-upcoming">CLAUDE 指數分頁</a>的追蹤規則相同；每日數字在<a href="./">首頁</a>。</p></div>
-  <ul class="dec"><li><b>2026-12-04</b>定案日（真實追蹤起點；基期是回溯的 12/1 收盤＝100）。智邦當天除權（參考價 1,711.19），股數 × f、價位 ÷ 約 1.0051。</li><li><b>2026-12-10 後</b>11 月營收公布；對 v5 前 40 名檢查一次（尚未做）。</li><li><b>2026 年 12 月中</b>官方本益比檢查（尚未做）。</li><li><b>每月底</b>積極版的技術檢查（人工事件，尚未自動化）。</li><li><b>2027 年 2 月中</b>兩版重跑，合格股不足的現金交給重跑決定（人工事件，尚未自動化）。</li></ul>
+  <div class="sec-head"><h2>CLAUDE 指數的日期</h2><p>和 <a href="#claude-upcoming">CLAUDE 指數分頁</a>的追蹤規則相同；每日數字在<a href="./">首頁</a>。</p></div>
+  <ul class="dec"><li class="sw-post"><b>〔2026-12-15〕</b>換版基期（v5 → v5.1，使用者裁量）：用當天收盤成交，指數不重設。</li><li class="sw-pre"><b>換版基期</b>已決定換版（v5 → v5.1，使用者裁量），基期日與進度見<a href="./">首頁</a>；當天範圍內收跌停達 10% 就順延，最多 5 個交易日。</li><li class="sw-post"><b>2027-02-15（約略）</b>原 v5 組合的影子淨值停止計算（2 月中例行重跑）。</li><li><b>2026-12-04</b>定案日（真實追蹤起點；基期是回溯的 12/1 收盤＝100）。智邦當天除權（參考價 1,711.19），股數 × f、價位 ÷ 約 1.0051。</li><li><b>2026-12-10 後</b>11 月營收公布；對 v5 前 40 名檢查一次（尚未做）。</li><li><b>2026 年 12 月中</b>官方本益比檢查（尚未做）。</li><li><b>每月底</b>積極版的技術檢查（人工事件，尚未自動化）。</li><li><b>2027 年 2 月中</b>兩版重跑，合格股不足的現金交給重跑決定（人工事件，尚未自動化）。</li></ul>
   <p class="cap">日期是依 v5 追蹤規則排定的人工檢查點，不是研究結論；重跑要用新的收盤整套重算並重新送審。</p>
 </div></section>
 
@@ -1546,7 +1778,7 @@ table.md td.rng{white-space:nowrap;overflow-wrap:normal}
   <p class="tab-h">審查與限制</p>
   <div class="sec-head"><h2>審查紀錄：每輪一張卡</h2>
   <p>v5 的每一份規格與每一檔個股結論，都要 Fable 審查者同意才算定稿。34 檔完整 dossier 逐檔判定；前 25 名全部是完整 dossier。</p></div>
-  <div class="rounds"><div class="round" id="rv-method"><b>方法規格 · 12/2</b><p>12/2 晚 Fable 審規格 r1（AGREE WITH CHANGES，必改 10 項），再審 r2（AGREE WITH CHANGES，照改即 AGREE (final)）；規格定為 r2 final。使用者的六點決定逐字未改。</p></div><div class="round" id="rv-macro"><b>大盤層 · 12/3</b><p>Fable AGREE；大盤層的三情境本益比、隱含指數水準與對照歷史分位照審查意見全部改完後定稿，不再送審。</p></div><div class="round" id="rv-engine"><b>引擎與對帳 · 12/3</b><p>引擎審查 r1 為 AGREE WITH CHANGES，驗收後 AGREE (final)，規格改為 r3；對帳審查 r1 為 AGREE WITH CHANGES，口徑對齊後兩邊都不為對帳改看法。</p></div><div class="round" id="rv-industry"><b>產業層 G1–G4 · 12/3</b><p>四組產業層第二階段各經 Fable 審查 r1（AGREE WITH CHANGES），照改後定稿；只動少數幾格數字，其餘不變。</p></div><div class="round" id="rv-screen"><b>篩選 · 12/3</b><p>使用者「精簡做完」後，篩選審查 r1（AGREE WITH CHANGES）的修正已改，名單 final，規格定為 r4。</p></div><div class="round" id="rv-dossier"><b>個股 dossier · 12/3–12/4</b><p>A、B、C 批 Fable 審完（AGREE 或 AGREE WITH CHANGES）；D 批 8 檔全 AGREE（AES-KY 只改文字、數字不動）；大聯大 dossier AGREE。共 34 檔完整 dossier。</p></div><div class="round" id="rv-rank"><b>主排名 · 12/4</b><p>Fable 審方法並要求：加今天倍數 ±15% 範圍、前 25 名不可有簡式股、新上市股的個股寬度用細分類 p75、華擎改品牌細分類、瑞儀套淨值下限只當參考。重跑後條件全符合，前 25 名定案。Excel 另審（AGREE WITH CHANGES），必改 9 項已改。</p></div><div class="round" id="rv-index"><b>CLAUDE 指數 v5 · 12/4</b><p>22 項規則對應表：20 項 AGREE（其中 5 項附揭露或改名），2 項要改且已改（穩健名單改用 v5 判定、補除權息雙來源核對）；r2 AGREE (final)。現金偏高，使用者選 A：照規則留現金。</p></div></div>
+  <div class="rounds"><div class="round" id="rv-method"><b>方法規格 · 12/2</b><p>12/2 晚 Fable 審規格 r1（AGREE WITH CHANGES，必改 10 項），再審 r2（AGREE WITH CHANGES，照改即 AGREE (final)）；規格定為 r2 final。使用者的六點決定逐字未改。</p></div><div class="round" id="rv-macro"><b>大盤層 · 12/3</b><p>Fable AGREE；大盤層的三情境本益比、隱含指數水準與對照歷史分位照審查意見全部改完後定稿，不再送審。</p></div><div class="round" id="rv-engine"><b>引擎與對帳 · 12/3</b><p>引擎審查 r1 為 AGREE WITH CHANGES，驗收後 AGREE (final)，規格改為 r3；對帳審查 r1 為 AGREE WITH CHANGES，口徑對齊後兩邊都不為對帳改看法。</p></div><div class="round" id="rv-industry"><b>產業層 G1–G4 · 12/3</b><p>四組產業層第二階段各經 Fable 審查 r1（AGREE WITH CHANGES），照改後定稿；只動少數幾格數字，其餘不變。</p></div><div class="round" id="rv-screen"><b>篩選 · 12/3</b><p>使用者「精簡做完」後，篩選審查 r1（AGREE WITH CHANGES）的修正已改，名單 final，規格定為 r4。</p></div><div class="round" id="rv-dossier"><b>個股 dossier · 12/3–12/4</b><p>A、B、C 批 Fable 審完（AGREE 或 AGREE WITH CHANGES）；D 批 8 檔全 AGREE（AES-KY 只改文字、數字不動）；大聯大 dossier AGREE。共 34 檔完整 dossier。</p></div><div class="round" id="rv-rank"><b>主排名 · 12/4</b><p>Fable 審方法並要求：加今天倍數 ±15% 範圍、前 25 名不可有簡式股、新上市股的個股寬度用細分類 p75、華擎改品牌細分類、瑞儀套淨值下限只當參考。重跑後條件全符合，前 25 名定案。Excel 另審（AGREE WITH CHANGES），必改 9 項已改。</p></div><div class="round" id="rv-index"><b>CLAUDE 指數 v5 · 12/4</b><p>22 項規則對應表：20 項 AGREE（其中 5 項附揭露或改名），2 項要改且已改（穩健名單改用 v5 判定、補除權息雙來源核對）；r2 AGREE (final)。現金偏高，使用者選 A：照規則留現金。</p></div><div class="round" id="rv-index51"><b>指數 v5.1 · 12/13～12/14</b><p>v5.1 的指數計算（事件層、R1 跌停延後、R2 跌下來不算加分、R3 智邦上限 5%）經 Fable 多輪審查，定為 12/14 建議版 R。Fable 建議先不換、等 2 月中例行重跑；使用者決定提前換版（使用者裁量，非規則觸發）。換版的引擎設計與網站設計也經 Fable 審查。</p></div></div>
   <div class="cols" style="margin-top:1.5rem">
     <div class="panel prose">
       <h3>主要決定與修正</h3>
@@ -1641,7 +1873,8 @@ table.md td.rng{white-space:nowrap;overflow-wrap:normal}
 <footer><div class="wrap">
   <span>研究整理，不是買賣建議。我不是持牌投資顧問。CLAUDE 指數是假設性的模型組合，不是針對個人的建議。</span>
   <span>CLAUDE 指數有兩個版本（穩健版、積極版），兩個都是假設性的模型組合，不是針對個人的建議；規則都沒有回測。</span>
-  <span>台股電子 2027 研究（v5） · 排名與估值報酬以 2026/12/2 收盤為準 · CLAUDE 指數選股日 2026/12/3、基期 2026/12/1 收盤＝100（回溯基期） · 資料：證交所、櫃買中心、FinMind、公開資訊觀測站</span>
+  <span>本站為獨立研究專案，研究內容由 AI 模型 Claude 協助整理；與 Anthropic 無關，不是 Anthropic 的官方產品。「CLAUDE 指數」是這個研究專案的名稱。</span>
+  <span>台股電子 2027 研究（v5） · 排名與估值報酬以 2026/12/2 收盤為準 · CLAUDE 指數基期 2026/12/1 收盤＝100（回溯基期）、原選股日 2026/12/3<span class="sw-post">；〔2026/12/15〕換成 v5.1（選股日 2026/12/14，使用者裁量）</span><span class="sw-pre">；已決定換成 v5.1（使用者裁量），基期日見首頁</span> · 資料：證交所、櫃買中心、FinMind、公開資訊觀測站</span>
 </div></footer>
 <div id="tip" hidden></div>
 
@@ -1695,6 +1928,8 @@ function route(){
   if(!/^[A-Za-z0-9-]+$/.test(id))return;
   const m=/^stk-([A-Za-z0-9]+)$/.exec(id);if(m){revealStock(m[1]);return;}
   let e=document.getElementById(id);
+  /* 換版：網址指到這個版本沒顯示的換版前／後文字時，改開換版段落 */
+  if(e&&e.closest){const v=e.closest('.sw-post,.sw-pre');if(v&&getComputedStyle(v).display==='none')e=document.getElementById('claude-switch')||e;}
   if(!e&&/^src-/.test(id)){const box=$('#review-sources-box');showTab('review');box.open=true;
     loadLazy(box).then(()=>{const t=document.getElementById(id);if(t){openAncestors(t);mark(t);requestAnimationFrame(()=>scrollToEl(t));}else scrollToEl(box);});return;}
   if(!e){pending=id;
