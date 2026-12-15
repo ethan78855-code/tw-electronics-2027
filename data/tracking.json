@@ -1046,7 +1046,13 @@
     "n_deferred": 0,
     "nav_post": 898284.27,
     "nav_pre": 899979.51,
-    "nvda": null,
+    "nvda": {
+     "as_of": "2026-12-15",
+     "hold_new": 17.92,
+     "hold_old": 18.33,
+     "total_new": 8.62,
+     "total_old": 12.89
+    },
     "open_deferrals": 0,
     "planned_base_date": "2026-12-15",
     "postponed": [],
@@ -1288,7 +1294,7 @@
      "label": "2 月中重跑（日期約略）：合格股不足而多留的現金，等重跑時重新判斷（需 Fable 審查）"
     }
    ],
-   "updated_at": "2026-12-15T18:35:20+08:00",
+   "updated_at": "2026-12-15T19:01:29+08:00",
    "verified": true,
    "version": "aggressive",
    "vs_bench_pp": 2.79
@@ -3039,7 +3045,13 @@
     "n_deferred": 0,
     "nav_post": 951272.81,
     "nav_pre": 952806.78,
-    "nvda": null,
+    "nvda": {
+     "as_of": "2026-12-15",
+     "hold_new": 27.93,
+     "hold_old": 16.81,
+     "total_new": 12.17,
+     "total_old": 8.78
+    },
     "open_deferrals": 0,
     "planned_base_date": "2026-12-15",
     "postponed": [],
@@ -3295,7 +3307,7 @@
      "label": "2 月中重跑（日期約略）：合格股不足而多留的現金，等重跑時重新判斷（需 Fable 審查）"
     }
    ],
-   "updated_at": "2026-12-15T18:35:20+08:00",
+   "updated_at": "2026-12-15T19:01:29+08:00",
    "verified": true,
    "version": "stable",
    "vs_bench_pp": 8.09
