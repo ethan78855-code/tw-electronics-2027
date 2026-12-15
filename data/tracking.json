@@ -348,6 +348,35 @@
    "taiex_tr": 85754.32,
    "trades": [],
    "verified": true
+  },
+  "2026-12-15": {
+   "closes": {
+    "1785": 75.5,
+    "2345": 1585.0,
+    "2382": 258.5,
+    "3231": 141.0,
+    "3661": 4090.0,
+    "3665": 1230.0,
+    "3702": 78.7,
+    "5274": 10600.0,
+    "6139": 511.0,
+    "6209": 44.15,
+    "6213": 428.0,
+    "6669": 1370.0
+   },
+   "date": "2026-12-15",
+   "day_chg": -1.69,
+   "dividends": [],
+   "flags": [
+    "加權報酬指數 未驗證：官方 83609.51、FinMind None",
+    "等待換版判定（候選日 2026-12-15）：當天帳本未驗證（價格或除權息）；v5.1 新代號的收盤還沒有兩個來源驗證。只算暫定值，不交易",
+    "當日未驗證：只算暫定值，不執行任何買賣；下次執行會重驗"
+   ],
+   "index": 89.998,
+   "taiex": 36102.06,
+   "taiex_tr": 83609.51,
+   "trades": [],
+   "verified": false
   }
  },
  "agg_events": {
@@ -370,50 +399,50 @@
   "current": {
    "base_date": "2026-12-01",
    "base_date_planned": "2026-12-01",
-   "bench_px": 89.1385,
-   "bench_tr": 89.2675,
+   "bench_px": 86.9091,
+   "bench_tr": 87.0348,
    "capital": 1000000,
    "cash": {
     "free": 26.7056,
-    "pct": 29.17,
+    "pct": 29.67,
     "proceeds": 0.0,
     "reserve": 0.0,
     "total": 26.7056,
     "total_ntd": 267056.0
    },
    "cash_target_pct": 5,
-   "day_chg": 0.16,
+   "day_chg": -1.69,
    "div_cum": 0.0,
    "entry_test": false,
    "fees_memo": 0.1044,
    "groups": [
     {
      "name": "AI 伺服器代工",
-     "w": 20.43
+     "w": 20.22
     },
     {
      "name": "IC 設計－AI／ASIC／IP／高速介面",
-     "w": 14.29
+     "w": 14.34
     },
     {
      "name": "半導體材料",
-     "w": 6.7
-    },
-    {
-     "name": "連接器與線材",
-     "w": 5.46
-    },
-    {
-     "name": "網通－資料中心",
-     "w": 5.45
+     "w": 6.75
     },
     {
      "name": "電子通路",
-     "w": 5.37
+     "w": 5.38
+    },
+    {
+     "name": "網通－資料中心",
+     "w": 5.31
+    },
+    {
+     "name": "連接器與線材",
+     "w": 5.19
     },
     {
      "name": "CCL 與上游材料",
-     "w": 4.89
+     "w": 4.95
     },
     {
      "name": "廠務工程",
@@ -421,7 +450,7 @@
     },
     {
      "name": "光學鏡頭與元件",
-     "w": 3.7
+     "w": 3.64
     }
    ],
    "holdings": [
@@ -434,15 +463,15 @@
      "bear_S": 51.0,
      "cap": 7.0,
      "code": "3231",
-     "contrib": -0.9383,
+     "contrib": -1.2105,
      "entry": null,
      "halted": false,
-     "last_close": 146.5,
+     "last_close": 141.0,
      "market": "TWSE",
      "name": "緯創",
      "range_hi_S": 119.2,
      "range_lo_S": 62.0,
-     "ret_since_base": -12.28,
+     "ret_since_base": -15.57,
      "risk": "中",
      "segment": "AI 伺服器代工",
      "shares": 419.0,
@@ -452,7 +481,7 @@
      "trim": 318.3,
      "trim_gt_target": true,
      "verdict": "脆弱",
-     "w_now": 6.7054,
+     "w_now": 6.5645,
      "w_target": 7.0,
      "wait_amount": 0.0
     },
@@ -465,15 +494,15 @@
      "bear_S": 29.4,
      "cap": 7.0,
      "code": "3661",
-     "contrib": -0.3321,
+     "contrib": -0.2489,
      "entry": null,
      "halted": false,
-     "last_close": 4040.0,
+     "last_close": 4090.0,
      "market": "TWSE",
      "name": "世芯-KY",
      "range_hi_S": 128.5,
      "range_lo_S": 46.5,
-     "ret_since_base": -4.49,
+     "ret_since_base": -3.31,
      "risk": "高",
      "segment": "IC 設計－AI／ASIC／IP／高速介面",
      "shares": 16.0,
@@ -483,7 +512,7 @@
      "trim": 7077.1,
      "trim_gt_target": false,
      "verdict": "穩健",
-     "w_now": 7.0611,
+     "w_now": 7.2713,
      "w_target": 7.0,
      "wait_amount": 0.0
     },
@@ -496,15 +525,15 @@
      "bear_S": 23.9,
      "cap": 7.0,
      "code": "6669",
-     "contrib": -1.2158,
+     "contrib": -1.3534,
      "entry": null,
      "halted": false,
-     "last_close": 1395.0,
+     "last_close": 1370.0,
      "market": "TWSE",
      "name": "緯穎",
      "range_hi_S": 78.2,
      "range_lo_S": 32.9,
-     "ret_since_base": -15.96,
+     "ret_since_base": -17.47,
      "risk": "中",
      "segment": "AI 伺服器代工",
      "shares": 42.0,
@@ -514,7 +543,7 @@
      "trim": 2564.4,
      "trim_gt_target": true,
      "verdict": "脆弱",
-     "w_now": 6.4002,
+     "w_now": 6.3935,
      "w_target": 7.0,
      "wait_amount": 0.0
     },
@@ -527,15 +556,15 @@
      "bear_S": -11.5,
      "cap": 7.0,
      "code": "5274",
-     "contrib": -0.1081,
+     "contrib": -0.3933,
      "entry": null,
      "halted": false,
-     "last_close": 11025.0,
+     "last_close": 10600.0,
      "market": "TPEx",
      "name": "信驊",
      "range_hi_S": 63.7,
      "range_lo_S": 5.6,
-     "ret_since_base": -1.47,
+     "ret_since_base": -5.27,
      "risk": "中",
      "segment": "IC 設計－AI／ASIC／IP／高速介面",
      "shares": 6.0,
@@ -545,7 +574,7 @@
      "trim": 13912.7,
      "trim_gt_target": false,
      "verdict": "脆弱",
-     "w_now": 7.2261,
+     "w_now": 7.0668,
      "w_target": 7.0,
      "wait_amount": 0.0
     },
@@ -558,15 +587,15 @@
      "bear_S": 0.2,
      "cap": 7.0,
      "code": "3665",
-     "contrib": -2.117,
+     "contrib": -2.5123,
      "entry": null,
      "halted": false,
-     "last_close": 1315.0,
+     "last_close": 1230.0,
      "market": "TWSE",
      "name": "貿聯-KY",
      "range_hi_S": 50.9,
      "range_lo_S": -1.2,
-     "ret_since_base": -27.95,
+     "ret_since_base": -32.6,
      "risk": "中",
      "segment": "連接器與線材",
      "shares": 38.0,
@@ -576,7 +605,7 @@
      "trim": 2033.2,
      "trim_gt_target": true,
      "verdict": "脆弱",
-     "w_now": 5.4586,
+     "w_now": 5.1935,
      "w_target": 7.0,
      "wait_amount": 0.0
     },
@@ -589,15 +618,15 @@
      "bear_S": -7.1,
      "cap": 7.0,
      "code": "2382",
-     "contrib": -0.3178,
+     "contrib": -0.506,
      "entry": null,
      "halted": false,
-     "last_close": 265.0,
+     "last_close": 258.5,
      "market": "TWSE",
      "name": "廣達",
      "range_hi_S": 34.8,
      "range_lo_S": -0.4,
-     "ret_since_base": -4.16,
+     "ret_since_base": -6.51,
      "risk": "中",
      "segment": "AI 伺服器代工",
      "shares": 253.0,
@@ -607,7 +636,7 @@
      "trim": 325.9,
      "trim_gt_target": true,
      "verdict": "脆弱",
-     "w_now": 7.3238,
+     "w_now": 7.2669,
      "w_target": 7.0,
      "wait_amount": 0.0
     },
@@ -620,15 +649,15 @@
      "bear_S": -6.2,
      "cap": 7.0,
      "code": "1785",
-     "contrib": -0.9409,
+     "contrib": -1.0197,
      "entry": null,
      "halted": false,
-     "last_close": 76.2,
+     "last_close": 75.5,
      "market": "TPEx",
      "name": "光洋科",
      "range_hi_S": 32.7,
      "range_lo_S": -1.9,
-     "ret_since_base": -12.31,
+     "ret_since_base": -13.12,
      "risk": "中",
      "segment": "半導體材料",
      "shares": 805.0,
@@ -638,7 +667,7 @@
      "trim": 98.3,
      "trim_gt_target": true,
      "verdict": "脆弱",
-     "w_now": 6.7007,
+     "w_now": 6.7532,
      "w_target": 7.0,
      "wait_amount": 0.0
     },
@@ -651,15 +680,15 @@
      "bear_S": 0.4,
      "cap": 5.0,
      "code": "6213",
-     "contrib": -0.5567,
+     "contrib": -0.5893,
      "entry": null,
      "halted": false,
-     "last_close": 430.0,
+     "last_close": 428.0,
      "market": "TWSE",
      "name": "聯茂",
      "range_hi_S": 76.2,
      "range_lo_S": 19.6,
-     "ret_since_base": -10.23,
+     "ret_since_base": -10.65,
      "risk": "高",
      "segment": "CCL 與上游材料",
      "shares": 104.0,
@@ -669,7 +698,7 @@
      "trim": 811.0,
      "trim_gt_target": false,
      "verdict": "脆弱",
-     "w_now": 4.8851,
+     "w_now": 4.9459,
      "w_target": 5.0,
      "wait_amount": 0.0
     },
@@ -682,15 +711,15 @@
      "bear_S": 1.0,
      "cap": 5.0,
      "code": "6209",
-     "contrib": -1.7589,
+     "contrib": -1.9086,
      "entry": null,
      "halted": false,
-     "last_close": 45.6,
+     "last_close": 44.15,
      "market": "TWSE",
      "name": "今國光",
      "range_hi_S": 27.5,
      "range_lo_S": -5.0,
-     "ret_since_base": -32.24,
+     "ret_since_base": -34.4,
      "risk": "高",
      "segment": "光學鏡頭與元件",
      "shares": 742.0,
@@ -700,7 +729,7 @@
      "trim": 74.2,
      "trim_gt_target": true,
      "verdict": "脆弱",
-     "w_now": 3.6961,
+     "w_now": 3.64,
      "w_target": 5.0,
      "wait_amount": 0.0
     },
@@ -713,15 +742,15 @@
      "bear_S": -4.9,
      "cap": 5.0,
      "code": "6139",
-     "contrib": -0.9089,
+     "contrib": -1.0045,
      "entry": null,
      "halted": false,
-     "last_close": 520.0,
+     "last_close": 511.0,
      "market": "TWSE",
      "name": "亞翔",
      "range_hi_S": 62.4,
      "range_lo_S": 9.2,
-     "ret_since_base": -16.67,
+     "ret_since_base": -18.11,
      "risk": "高",
      "segment": "廠務工程",
      "shares": 80.0,
@@ -731,7 +760,7 @@
      "trim": 681.3,
      "trim_gt_target": false,
      "verdict": "脆弱",
-     "w_now": 4.5443,
+     "w_now": 4.5423,
      "w_target": 5.0,
      "wait_amount": 0.0
     },
@@ -744,15 +773,15 @@
      "bear_S": 3.9,
      "cap": 5.0,
      "code": "3702",
-     "contrib": -0.0873,
+     "contrib": -0.1777,
      "entry": null,
      "halted": false,
-     "last_close": 80.0,
+     "last_close": 78.7,
      "market": "TWSE",
      "name": "大聯大",
      "range_hi_S": 18.8,
      "range_lo_S": -5.5,
-     "ret_since_base": -1.6,
+     "ret_since_base": -3.2,
      "risk": "高",
      "segment": "電子通路",
      "shares": 615.0,
@@ -762,7 +791,7 @@
      "trim": 90.8,
      "trim_gt_target": false,
      "verdict": "脆弱",
-     "w_now": 5.3745,
+     "w_now": 5.378,
      "w_target": 5.0,
      "wait_amount": 0.0
     },
@@ -775,15 +804,15 @@
      "bear_S": 25.1,
      "cap": 15.0,
      "code": "2345",
-     "contrib": 0.0165,
+     "contrib": -0.2178,
      "entry": null,
      "halted": false,
-     "last_close": 1655.0,
+     "last_close": 1585.0,
      "market": "TWSE",
      "name": "智邦",
      "range_hi_S": 145.8,
      "range_lo_S": 30.6,
-     "ret_since_base": 0.3,
+     "ret_since_base": -3.94,
      "risk": "中",
      "segment": "網通－資料中心",
      "shares": 30.1545,
@@ -793,14 +822,14 @@
      "trim": 2822.3691,
      "trim_gt_target": true,
      "verdict": "穩健",
-     "w_now": 5.4516,
+     "w_now": 5.3107,
      "w_target": 5.0,
      "wait_amount": 0.0
     }
    ],
-   "index": 91.5436,
-   "invested": 70.83,
-   "last_date": "2026-12-14",
+   "index": 89.998,
+   "invested": 70.33,
+   "last_date": "2026-12-15",
    "model": "v5",
    "model_history": [
     {
@@ -811,12 +840,12 @@
     }
    ],
    "model_label": "v5（12/03 定稿）",
-   "next_due": "2026-12-15",
+   "next_due": "2026-12-16",
    "note": null,
    "phase": "live",
    "schema": 2,
    "selection_date": "2026-12-03",
-   "since_base": -8.46,
+   "since_base": -10.0,
    "source_line": "資料：證交所、櫃買中心、FinMind；每個交易日收盤後更新",
    "static": {
     "all_base": 26.5,
@@ -874,7 +903,7 @@
     "decided_date": "2026-12-14",
     "discretionary": true,
     "discretionary_note": "使用者裁量、非規則觸發",
-    "engine_status": "planned",
+    "engine_status": "waiting_data",
     "fable_note": "Fable 原本建議先不換，等 2 月中例行重跑",
     "from_model": "v5",
     "id": "v5_to_v51_S1214R",
@@ -885,11 +914,16 @@
     "roll_count": 0,
     "selection_date": "2026-12-14",
     "shadow_until": "2027-02-15",
-    "status": "planned",
+    "status": "waiting_close",
     "to_model": "v5.1",
     "transitional": true,
     "transitional_note": "v5.2 前的過渡版",
-    "variant": "12/14 建議版 R"
+    "variant": "12/14 建議版 R",
+    "waiting": {
+     "days": 1,
+     "reason": "當天帳本未驗證（價格或除權息）；v5.1 新代號的收盤還沒有兩個來源驗證",
+     "since": "2026-12-15"
+    }
    },
    "title": "CLAUDE 指數 v5 積極版",
    "total_w": 74.0,
@@ -907,10 +941,10 @@
      "label": "2 月中重跑（日期約略）：合格股不足而多留的現金，等重跑時重新判斷（需 Fable 審查）"
     }
    ],
-   "updated_at": "2026-12-15T00:02:34+08:00",
-   "verified": true,
+   "updated_at": "2026-12-15T15:36:55+08:00",
+   "verified": false,
    "version": "aggressive",
-   "vs_bench_pp": 2.28
+   "vs_bench_pp": 2.96
   },
   "series": {
    "bench_px": [
@@ -923,7 +957,8 @@
     93.0025,
     93.5967,
     88.6239,
-    89.1385
+    89.1385,
+    86.9091
    ],
    "bench_tr": [
     100.0,
@@ -935,7 +970,8 @@
     93.003,
     93.7321,
     88.7521,
-    89.2675
+    89.2675,
+    87.0348
    ],
    "dates": [
     "2026-12-01",
@@ -947,7 +983,8 @@
     "2026-12-09",
     "2026-12-10",
     "2026-12-11",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
    ],
    "index": [
     100.0,
@@ -959,7 +996,8 @@
     95.3092,
     96.2174,
     91.3929,
-    91.5436
+    91.5436,
+    89.998
    ],
    "invested": [
     73.29,
@@ -971,11 +1009,12 @@
     71.98,
     72.24,
     70.78,
-    70.83
+    70.83,
+    70.33
    ]
   }
  },
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "days": {
   "2026-12-01": {
    "closes": {
@@ -1308,6 +1347,34 @@
    "taiex_tr": 85754.32,
    "trades": [],
    "verified": true
+  },
+  "2026-12-15": {
+   "closes": {
+    "2317": 206.0,
+    "2345": 1585.0,
+    "2356": 38.7,
+    "3019": 109.0,
+    "3231": 141.0,
+    "3324": 765.0,
+    "3661": 4090.0,
+    "5274": 10600.0,
+    "5388": 72.0,
+    "6213": 428.0,
+    "6669": 1370.0
+   },
+   "date": "2026-12-15",
+   "day_chg": -1.11,
+   "dividends": [],
+   "flags": [
+    "加權報酬指數 未驗證：官方 83609.51、FinMind None",
+    "等待換版判定（候選日 2026-12-15）：當天帳本未驗證（價格或除權息）；v5.1 新代號的收盤還沒有兩個來源驗證。只算暫定值，不交易",
+    "當日未驗證：只算暫定值，不執行任何買賣；下次執行會重驗"
+   ],
+   "index": 95.2807,
+   "taiex": 36102.06,
+   "taiex_tr": 83609.51,
+   "trades": [],
+   "verified": false
   }
  },
  "events": {
@@ -1351,50 +1418,50 @@
   "current": {
    "base_date": "2026-12-01",
    "base_date_planned": "2026-12-01",
-   "bench_px": 89.1385,
-   "bench_tr": 89.2675,
+   "bench_px": 86.9091,
+   "bench_tr": 87.0348,
    "capital": 1000000,
    "cash": {
     "free": 45.5318,
-    "pct": 47.26,
+    "pct": 47.79,
     "proceeds": 0.0,
     "reserve": 0.0,
     "total": 45.5318,
     "total_ntd": 455318.0
    },
    "cash_target_pct": 20,
-   "day_chg": 0.76,
+   "day_chg": -1.11,
    "div_cum": 0.0,
    "entry_test": true,
    "fees_memo": 0.0776,
    "groups": [
     {
      "name": "AI 伺服器代工",
-     "w": 18.52
+     "w": 18.31
     },
     {
      "name": "IC 設計－AI／ASIC／IP／高速介面",
-     "w": 9.19
+     "w": 9.17
     },
     {
      "name": "網通－資料中心",
-     "w": 7.25
+     "w": 7.02
     },
     {
      "name": "網通－消費／寬頻／企業與衛星",
-     "w": 5.45
+     "w": 5.52
     },
     {
      "name": "光學鏡頭與元件",
-     "w": 4.55
+     "w": 4.58
     },
     {
      "name": "散熱",
-     "w": 4.53
+     "w": 4.34
     },
     {
      "name": "CCL 與上游材料",
-     "w": 3.26
+     "w": 3.28
     }
    ],
    "holdings": [
@@ -1407,15 +1474,15 @@
      "bear_S": 25.1,
      "cap": 12.0,
      "code": "2345",
-     "contrib": 0.0219,
+     "contrib": -0.288,
      "entry": 2235.1922,
      "halted": false,
-     "last_close": 1655.0,
+     "last_close": 1585.0,
      "market": "TWSE",
      "name": "智邦",
      "range_hi_S": 145.8,
      "range_lo_S": 30.6,
-     "ret_since_base": 0.3,
+     "ret_since_base": -3.94,
      "risk": "中",
      "segment": "網通－資料中心",
      "shares": 42.2162,
@@ -1425,7 +1492,7 @@
      "trim": 2822.3691,
      "trim_gt_target": true,
      "verdict": "穩健",
-     "w_now": 7.2513,
+     "w_now": 7.0227,
      "w_target": 7.0,
      "wait_amount": 0.0
     },
@@ -1438,15 +1505,15 @@
      "bear_S": 51.0,
      "cap": 5.0,
      "code": "3231",
-     "contrib": -0.6362,
+     "contrib": -0.8159,
      "entry": 270.5,
      "halted": false,
-     "last_close": 146.5,
+     "last_close": 141.0,
      "market": "TWSE",
      "name": "緯創",
      "range_hi_S": 119.2,
      "range_lo_S": 62.0,
-     "ret_since_base": -12.28,
+     "ret_since_base": -15.57,
      "risk": "中",
      "segment": "AI 伺服器代工",
      "shares": 299.0,
@@ -1456,7 +1523,7 @@
      "trim": 318.3,
      "trim_gt_target": true,
      "verdict": "脆弱",
-     "w_now": 4.5462,
+     "w_now": 4.4247,
      "w_target": 5.0,
      "wait_amount": 0.0
     },
@@ -1469,15 +1536,15 @@
      "bear_S": 29.4,
      "cap": 5.0,
      "code": "3661",
-     "contrib": -0.2169,
+     "contrib": -0.1616,
      "entry": 6154.0,
      "halted": false,
-     "last_close": 4040.0,
+     "last_close": 4090.0,
      "market": "TWSE",
      "name": "世芯-KY",
      "range_hi_S": 128.5,
      "range_lo_S": 46.5,
-     "ret_since_base": -4.49,
+     "ret_since_base": -3.31,
      "risk": "高",
      "segment": "IC 設計－AI／ASIC／IP／高速介面",
      "shares": 11.0,
@@ -1487,7 +1554,7 @@
      "trim": 7077.1,
      "trim_gt_target": false,
      "verdict": "穩健",
-     "w_now": 4.6122,
+     "w_now": 4.7218,
      "w_target": 5.0,
      "wait_amount": 0.0
     },
@@ -1500,15 +1567,15 @@
      "bear_S": 8.6,
      "cap": 5.0,
      "code": "3324",
-     "contrib": -0.6165,
+     "contrib": -0.8671,
      "entry": 1089.3,
      "halted": false,
-     "last_close": 808.0,
+     "last_close": 765.0,
      "market": "TPEx",
      "name": "雙鴻",
      "range_hi_S": 102.4,
      "range_lo_S": 10.8,
-     "ret_since_base": -11.98,
+     "ret_since_base": -16.67,
      "risk": "中",
      "segment": "散熱",
      "shares": 54.0,
@@ -1518,7 +1585,7 @@
      "trim": 1478.5,
      "trim_gt_target": false,
      "verdict": "脆弱",
-     "w_now": 4.5284,
+     "w_now": 4.3356,
      "w_target": 5.0,
      "wait_amount": 0.0
     },
@@ -1531,15 +1598,15 @@
      "bear_S": 23.9,
      "cap": 5.0,
      "code": "6669",
-     "contrib": -0.8251,
+     "contrib": -0.9131,
      "entry": 2179.8,
      "halted": false,
-     "last_close": 1395.0,
+     "last_close": 1370.0,
      "market": "TWSE",
      "name": "緯穎",
      "range_hi_S": 78.2,
      "range_lo_S": 32.9,
-     "ret_since_base": -15.96,
+     "ret_since_base": -17.47,
      "risk": "中",
      "segment": "AI 伺服器代工",
      "shares": 30.0,
@@ -1549,7 +1616,7 @@
      "trim": 2564.4,
      "trim_gt_target": true,
      "verdict": "脆弱",
-     "w_now": 4.3434,
+     "w_now": 4.3136,
      "w_target": 5.0,
      "wait_amount": 0.0
     },
@@ -1562,15 +1629,15 @@
      "bear_S": 12.6,
      "cap": 5.0,
      "code": "2317",
-     "contrib": -0.3996,
+     "contrib": -0.4733,
      "entry": 278.8,
      "halted": false,
-     "last_close": 209.0,
+     "last_close": 206.0,
      "market": "TWSE",
      "name": "鴻海",
      "range_hi_S": 51.4,
      "range_lo_S": 22.3,
-     "ret_since_base": -7.73,
+     "ret_since_base": -9.05,
      "risk": "低",
      "segment": "AI 伺服器代工",
      "shares": 220.0,
@@ -1580,7 +1647,7 @@
      "trim": 328.0,
      "trim_gt_target": true,
      "verdict": "脆弱",
-     "w_now": 4.7721,
+     "w_now": 4.7565,
      "w_target": 5.0,
      "wait_amount": 0.0
     },
@@ -1593,15 +1660,15 @@
      "bear_S": -11.5,
      "cap": 5.0,
      "code": "5274",
-     "contrib": -0.0685,
+     "contrib": -0.2477,
      "entry": 12165.4,
      "halted": false,
-     "last_close": 11025.0,
+     "last_close": 10600.0,
      "market": "TPEx",
      "name": "信驊",
      "range_hi_S": 63.7,
      "range_lo_S": 5.6,
-     "ret_since_base": -1.47,
+     "ret_since_base": -5.27,
      "risk": "中",
      "segment": "IC 設計－AI／ASIC／IP／高速介面",
      "shares": 4.0,
@@ -1611,7 +1678,7 @@
      "trim": 13912.7,
      "trim_gt_target": false,
      "verdict": "脆弱",
-     "w_now": 4.5769,
+     "w_now": 4.45,
      "w_target": 5.0,
      "wait_amount": 0.0
     },
@@ -1624,15 +1691,15 @@
      "bear_S": -6.2,
      "cap": 5.0,
      "code": "2356",
-     "contrib": -0.3323,
+     "contrib": -0.4294,
      "entry": 43.3,
      "halted": false,
-     "last_close": 39.45,
+     "last_close": 38.7,
      "market": "TWSE",
      "name": "英業達",
      "range_hi_S": 36.2,
      "range_lo_S": 0.7,
-     "ret_since_base": -6.41,
+     "ret_since_base": -8.19,
      "risk": "中",
      "segment": "AI 伺服器代工",
      "shares": 1186.0,
@@ -1642,7 +1709,7 @@
      "trim": 50.9,
      "trim_gt_target": true,
      "verdict": "脆弱",
-     "w_now": 4.8559,
+     "w_now": 4.8172,
      "w_target": 5.0,
      "wait_amount": 0.0
     },
@@ -1655,15 +1722,15 @@
      "bear_S": 5.1,
      "cap": 5.0,
      "code": "3019",
-     "contrib": -0.6435,
+     "contrib": -0.6717,
      "entry": 125.1,
      "halted": false,
-     "last_close": 109.5,
+     "last_close": 109.0,
      "market": "TWSE",
      "name": "亞光",
      "range_hi_S": 36.5,
      "range_lo_S": 0.9,
-     "ret_since_base": -12.4,
+     "ret_since_base": -12.8,
      "risk": "中",
      "segment": "光學鏡頭與元件",
      "shares": 400.0,
@@ -1673,7 +1740,7 @@
      "trim": 147.2,
      "trim_gt_target": true,
      "verdict": "脆弱",
-     "w_now": 4.5458,
+     "w_now": 4.576,
      "w_target": 5.0,
      "wait_amount": 0.0
     },
@@ -1686,7 +1753,7 @@
      "bear_S": 7.1,
      "cap": 5.0,
      "code": "5388",
-     "contrib": 0.1515,
+     "contrib": 0.1532,
      "entry": 69.5,
      "halted": false,
      "last_close": 72.0,
@@ -1704,7 +1771,7 @@
      "trim": 81.8,
      "trim_gt_target": true,
      "verdict": "脆弱",
-     "w_now": 5.4544,
+     "w_now": 5.5158,
      "w_target": 5.0,
      "wait_amount": 0.0
     },
@@ -1717,15 +1784,15 @@
      "bear_S": 0.4,
      "cap": 3.5,
      "code": "6213",
-     "contrib": -0.3712,
+     "contrib": -0.3907,
      "entry": 678.3,
      "halted": false,
-     "last_close": 430.0,
+     "last_close": 428.0,
      "market": "TWSE",
      "name": "聯茂",
      "range_hi_S": 76.2,
      "range_lo_S": 19.6,
-     "ret_since_base": -10.23,
+     "ret_since_base": -10.65,
      "risk": "高",
      "segment": "CCL 與上游材料",
      "shares": 73.0,
@@ -1735,14 +1802,14 @@
      "trim": 811.0,
      "trim_gt_target": false,
      "verdict": "脆弱",
-     "w_now": 3.2578,
+     "w_now": 3.2792,
      "w_target": 3.5,
      "wait_amount": 0.0
     }
    ],
-   "index": 96.3524,
-   "invested": 52.74,
-   "last_date": "2026-12-14",
+   "index": 95.2807,
+   "invested": 52.21,
+   "last_date": "2026-12-15",
    "model": "v5",
    "model_history": [
     {
@@ -1753,12 +1820,12 @@
     }
    ],
    "model_label": "v5（12/03 定稿）",
-   "next_due": "2026-12-15",
+   "next_due": "2026-12-16",
    "note": null,
    "phase": "live",
    "schema": 2,
    "selection_date": "2026-12-03",
-   "since_base": -3.65,
+   "since_base": -4.72,
    "source_line": "資料：證交所、櫃買中心、FinMind；每個交易日收盤後更新",
    "static": {
     "all_base": 24.1,
@@ -1814,7 +1881,7 @@
     "decided_date": "2026-12-14",
     "discretionary": true,
     "discretionary_note": "使用者裁量、非規則觸發",
-    "engine_status": "planned",
+    "engine_status": "waiting_data",
     "fable_note": "Fable 原本建議先不換，等 2 月中例行重跑",
     "from_model": "v5",
     "id": "v5_to_v51_S1214R",
@@ -1825,11 +1892,16 @@
     "roll_count": 0,
     "selection_date": "2026-12-14",
     "shadow_until": "2027-02-15",
-    "status": "planned",
+    "status": "waiting_close",
     "to_model": "v5.1",
     "transitional": false,
     "transitional_note": null,
-    "variant": "12/14 建議版 R"
+    "variant": "12/14 建議版 R",
+    "waiting": {
+     "days": 1,
+     "reason": "當天帳本未驗證（價格或除權息）；v5.1 新代號的收盤還沒有兩個來源驗證",
+     "since": "2026-12-15"
+    }
    },
    "title": "CLAUDE 指數 v5 穩健版",
    "total_w": 55.5,
@@ -1847,10 +1919,10 @@
      "label": "2 月中重跑（日期約略）：合格股不足而多留的現金，等重跑時重新判斷（需 Fable 審查）"
     }
    ],
-   "updated_at": "2026-12-15T00:02:34+08:00",
-   "verified": true,
+   "updated_at": "2026-12-15T15:36:55+08:00",
+   "verified": false,
    "version": "stable",
-   "vs_bench_pp": 7.08
+   "vs_bench_pp": 8.25
   },
   "series": {
    "bench_px": [
@@ -1863,7 +1935,8 @@
     93.0025,
     93.5967,
     88.6239,
-    89.1385
+    89.1385,
+    86.9091
    ],
    "bench_tr": [
     100.0,
@@ -1875,7 +1948,8 @@
     93.003,
     93.7321,
     88.7521,
-    89.2675
+    89.2675,
+    87.0348
    ],
    "dates": [
     "2026-12-01",
@@ -1887,7 +1961,8 @@
     "2026-12-09",
     "2026-12-10",
     "2026-12-11",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
    ],
    "index": [
     100.0,
@@ -1899,7 +1974,8 @@
     98.4423,
     99.3317,
     95.6261,
-    96.3524
+    96.3524,
+    95.2807
    ],
    "invested": [
     49.47,
@@ -1911,7 +1987,8 @@
     53.75,
     54.16,
     52.39,
-    52.74
+    52.74,
+    52.21
    ]
   }
  },
@@ -1926,7 +2003,7 @@
   "roll_count": 0,
   "selection_date": "2026-12-14",
   "shadow_until": "2027-02-15",
-  "status": "planned",
+  "status": "waiting_close",
   "to_model": "v5.1"
  }
 }
