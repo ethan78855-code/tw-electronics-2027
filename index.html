@@ -638,7 +638,7 @@ table.ht .since{display:block;font-weight:400;font-size:11.5px;color:var(--ink-3
         <div class="vstats" id="s-vs-st"></div>
         <div class="alloc" aria-hidden="true"><i id="s-al-st" style="width:0"></i></div>
         <p class="alloc-cap" id="s-cash-st"></p>
-        <div class="rng"><div class="k">引用區間：敏感度下緣～主 RA</div><div class="v" id="s-rng-st">—</div><p class="sw-r2" id="s-r2-st" hidden></p><p>持股加權、占總資金、現金以 0% 計；新算，未回測。<span class="cite-note">模型沒有算出虧損不代表不會虧；敏感度下緣不是悲觀情境。</span></p></div>
+        <div class="rng"><div class="k">引用區間：敏感度下緣～主 RA</div><div class="v" id="s-rng-st">—</div><p class="sw-r2" id="s-r2-st" hidden></p><p>持股加權、占總資金、現金以 0% 計；以 <span data-derived="sel-date">—</span> 收盤計算，新算，未回測。<span class="cite-note">模型沒有算出虧損不代表不會虧；敏感度下緣不是悲觀情境。</span></p></div>
         <p class="vfoot" id="s-grp-st"></p>
         <a class="more" href="research.html#claude-stable">看穩健版的規則與每日追蹤 →</a>
       </article>
@@ -648,7 +648,7 @@ table.ht .since{display:block;font-weight:400;font-size:11.5px;color:var(--ink-3
         <div class="vstats" id="s-vs-ag"></div>
         <div class="alloc" aria-hidden="true"><i id="s-al-ag" style="width:0"></i></div>
         <p class="alloc-cap" id="s-cash-ag"></p>
-        <div class="rng"><div class="k">引用區間：敏感度下緣～主 RA</div><div class="v" id="s-rng-ag">—</div><p class="sw-r2" id="s-r2-ag" hidden></p><p>持股加權、占總資金、現金以 0% 計；新算，未回測。<span class="cite-note">模型沒有算出虧損不代表不會虧；敏感度下緣不是悲觀情境。</span></p></div>
+        <div class="rng"><div class="k">引用區間：敏感度下緣～主 RA</div><div class="v" id="s-rng-ag">—</div><p class="sw-r2" id="s-r2-ag" hidden></p><p>持股加權、占總資金、現金以 0% 計；以 <span data-derived="sel-date">—</span> 收盤計算，新算，未回測。<span class="cite-note">模型沒有算出虧損不代表不會虧；敏感度下緣不是悲觀情境。</span></p></div>
         <p class="vfoot" id="s-grp-ag"></p>
         <a class="more" href="research.html#agg">看積極版的規則與每日追蹤 →</a>
       </article>
@@ -665,7 +665,7 @@ table.ht .since{display:block;font-weight:400;font-size:11.5px;color:var(--ink-3
     <div class="tblbox live" id="s-tblbox" data-show="stable">
       <div class="tw st"><div class="tbl-wrap" tabindex="0" role="region" aria-label="穩健版持股明細，可左右捲動" id="s-tbl-st"></div><p class="sw-sold" id="s-sold-st" hidden></p></div>
       <div class="tw ag"><div class="tbl-wrap" tabindex="0" role="region" aria-label="積極版持股明細，可左右捲動" id="s-tbl-ag"></div><p class="sw-sold" id="s-sold-ag" hidden></p></div>
-      <p class="tscroll-hint">表格可左右滑動。權重是占總資金的百分比；「自起算日」是從股票名稱下標的那一天收盤算起的報酬。減碼價、目標價、進場價與每檔的估值數字只放在<a href="research.html#claude">研究頁</a>。</p>
+      <p class="tscroll-hint">表格可左右滑動。權重是占總資金的百分比；<span id="s-ret-note">「自基期」是從基期收盤算起的報酬。</span>減碼價、目標價、進場價與每檔的估值數字只放在<a href="research.html#claude">研究頁</a>。</p>
       <p class="vfoot" id="s-tbl-note"></p>
     </div>
   </div>
@@ -682,7 +682,7 @@ table.ht .since{display:block;font-weight:400;font-size:11.5px;color:var(--ink-3
       <article class="pcard rv">
         <span class="n">重點 1</span>
         <h3>合格股少，現金偏高</h3>
-        <p>v5 在「本益比不回升」的口徑下，風險調整後報酬大幅縮水，再放進單檔與群組上限，剩下的股票放不滿。規則沒有改，放不進去的留現金，等 2 月中重跑再判斷。</p>
+        <p>模型假設「本益比不回升」，風險調整後報酬大幅縮水，再放進單檔與群組上限，剩下的股票放不滿。規則不會為了放滿而放寬，放不進去的留現金，等 2 月中重跑再判斷。</p>
         <div class="proof">S 日試算現金<br>穩健版 <b data-derived="cash-st" data-fmt="1">—</b>%（目標 20%）　積極版 <b data-derived="cash-ag" data-fmt="1">—</b>%（目標 5%）</div>
       </article>
       <article class="pcard rv d1">
@@ -694,7 +694,7 @@ table.ht .since{display:block;font-weight:400;font-size:11.5px;color:var(--ink-3
       <article class="pcard rv d2">
         <span class="n">重點 3</span>
         <h3>悲觀端怎麼讀</h3>
-        <p><b>模型沒有算出虧損，不代表不會虧。</b>v5 主口徑把本益比固定在今天，空頭情境只是 EPS 走低；「敏感度下緣」只是本益比再打 85 折等敏感度，<b>不是悲觀情境</b>。</p>
+        <p><b>模型沒有算出虧損，不代表不會虧。</b>主口徑（沿用 v5）把本益比固定在今天，空頭情境只是 EPS 走低；「敏感度下緣」只是本益比再打 85 折等敏感度，<b>不是悲觀情境</b>。</p>
         <div class="proof">持股全跌 30%（算術）<br>穩健版 <b data-derived="d30-st">—</b>　積極版 <b data-derived="d30-ag">—</b></div>
       </article>
     </div>
@@ -727,7 +727,7 @@ table.ht .since{display:block;font-weight:400;font-size:11.5px;color:var(--ink-3
           <li><b>留現金的代價：</b>合格股少，現金遠高於目標，大盤上漲時會落後；換來的是不硬塞不合格的股票。</li>
           <li id="s-scope"><b>範圍：</b>只限 34 檔有完整 dossier 的股票。舊版持有的台積電、台達電、金像電、文曄、致茂、奇鋐等，因為 v5 沒有 dossier 或數字不合格，不在範圍內。</li>
           <li><b>技術面是追趨勢：</b>趨勢反轉時會失靈。</li>
-          <li><b>選股日晚於基期（回溯基期）：</b>S 日是 2026-12-03 收盤，基期是更早的 2026-12-01 收盤，所以 12/1～12/3 的表現含事後資訊，不能當成規則的實際成績；2026-12-04 起才是定案後的真實追蹤。</li>
+          <li><b>選股日晚於基期（回溯基期）：</b>v5 名單的選股日是 2026-12-03 收盤，基期是更早的 2026-12-01 收盤，所以 12/1～12/3 的表現含事後資訊，不能當成規則的實際成績；2026-12-04 起才是定案後的真實追蹤。</li>
           <li><b>舊指標換了替代指標：</b>「敏感度下緣」「產業評等」「2027 成長」等不是 v5 研究本身的結論，意義和舊版不同。</li>
           <li><b>記錄方式：</b>基期之後的買賣用小數股（基期零股捨去）；<span data-sw-fee>不扣手續費與證交稅</span>；現金利率 0。</li>
         </ul>
@@ -1083,7 +1083,7 @@ function render(D){
   var bmOf=function(c){return num(c.bench_tr)?c.bench_tr-100:null};
   V.forEach(function(v){var c=v.c,k=v.k,box=document.querySelector('.ver[data-ver="'+k+'"]');
     box.classList.toggle('pend',!v.live);
-    setD('meta-'+k,(v.live?'基期 '+c.base_date+' 收盤 = 100':'基期預定 '+planned+' 收盤 = 100')+'・名單 '+listCount(v)+' 檔・現金目標 '+c.cash_target_pct+'%');
+    setD('meta-'+k,(v.live?'基期 '+c.base_date+' 收盤 = 100':'基期預定 '+planned+' 收盤 = 100')+'・名單 '+listCount(v)+' 檔・現金目標 '+c.cash_target_pct+'%'+(v.live&&c.cash&&num(c.cash.pct)?'（實際 '+fmt(c.cash.pct,0)+'%）':''));
     setD('idx-'+k,v.live?c.index:'待基期');
     setD('day-'+k,v.live?c.day_chg:null,true);setD('since-'+k,v.live?c.since_base:null,true);
     setD('bench-'+k,v.live?bmOf(c):null,true);setD('diff-'+k,v.live?c.vs_bench_pp:null,true);
@@ -1210,7 +1210,10 @@ function render(D){
     $('s-vs-'+k).innerHTML='<div>指數<b'+(v.live?'':' class="txt"')+'>'+(v.live?fmt(c.index,2):'待基期')+'</b></div><div>'+lbl+'持股<b>'+(num(inv)?fmt(inv,1):'—')+'%</b></div><div>'+lbl+'現金<b>'+(num(cash)?fmt(cash,1):'—')+'%</b></div>';
     $('s-al-'+k).style.width=Math.max(0,Math.min(100,inv||0))+'%';
     var cc=c.cash,cl;
-    if(v.live&&cc&&num(cc.total_ntd)) cl='色塊是持股，灰色是現金。現金 '+ntd(cc.total_ntd)+'：等待進場保留 '+ntd((cc.reserve||0)*10000)+'、賣出與股利所得 '+ntd((cc.proceeds||0)*10000)+'、其餘（未分配與零股餘數）'+ntd((cc.free||0)*10000)+'。';
+    var swd5=!!(v.sw&&v.sw.switched);
+    if(v.live&&cc&&num(cc.total_ntd)&&swd5&&!(cc.reserve>0)&&!(cc.proceeds>0)) cl='色塊是持股，灰色是現金。現金 '+ntd(cc.total_ntd)+'：'+md(v.sw.B)+' 換版後沒有放進股票的錢（合格股不夠）。之前的賣出所得已併進來。';
+    else if(v.live&&cc&&num(cc.total_ntd)&&swd5) cl='色塊是持股，灰色是現金。現金 '+ntd(cc.total_ntd)+'：等待進場保留 '+ntd((cc.reserve||0)*10000)+'、換版之後的賣出與股利所得 '+ntd((cc.proceeds||0)*10000)+'、其餘 '+ntd((cc.free||0)*10000)+'（'+md(v.sw.B)+' 換版後沒有放進股票的錢，之前的賣出所得已併進來）。';
+    else if(v.live&&cc&&num(cc.total_ntd)) cl='色塊是持股，灰色是現金。現金 '+ntd(cc.total_ntd)+'：等待進場保留 '+ntd((cc.reserve||0)*10000)+'、賣出與股利所得 '+ntd((cc.proceeds||0)*10000)+'、其餘（未分配與零股餘數）'+ntd((cc.free||0)*10000)+'。';
     else cl='色塊是持股，灰色是現金。試算：S 日收盤、零股捨去後投入 '+ntd(stt.invested_amt)+'，現金 '+ntd(stt.cash_amt)+'（含零股餘數）；尚未成交。';
     if(v.sw&&v.sw.switched){var vs=v.sw;
       if(vs.nDefer>0)cl+='還有 '+vs.nDefer+' 檔延後'+(num(vs.reserved)?'，延後買進先保留 '+ntd(vs.reserved)+'（算在等待進場保留裡）':'')+'。';
@@ -1228,6 +1231,7 @@ function render(D){
   /* 9. 持股明細表（8 欄；「換版動作」只在換版完成後出現） */
   V.forEach(function(v){$('s-tbl-'+v.k).innerHTML=holdTable(v,nameOf);renderSold(v,nameOf)});
   var anyDefer=V.some(function(v){return v.sw&&v.sw.nDefer>0}),anySw=V.some(function(v){return v.sw&&v.sw.switched});
+  $('s-ret-note').textContent=anySw?'「自起算日」是從股票名稱下標的那一天收盤算起的報酬。':'「自基期」是從基期收盤算起的報酬。';
   $('s-tbl-note').innerHTML=(anyPend?'「待基期」＝基期還沒建立。':'')+
     (anySw?'<br>「換版動作」是 '+esc(md(SW.B))+' 換版那天每檔做了什麼；「自起算日」：換版新買的從成交那天算，原來就有的照原來的日子算。':'')+
     (anyDefer?'<br>「延後買進」＝換版當天鎖漲跌停或停牌買不到，錢先保留，之後照規則重驗，沒過就取消；「延後賣出」＝鎖跌停賣不掉，第一個沒鎖住的收盤賣出。':'')+
@@ -1261,6 +1265,7 @@ function render(D){
     if(cut>0){title=lb.slice(0,cut);rest=lb.slice(cut+1)}
     else{var p=lb.indexOf('（');if(p>0){title=lb.slice(0,p);rest=lb.slice(p+1).replace(/）\s*$/,'')}else{title=lb;rest=''}}
     var key=u.date+'|'+title;
+    if(/^月底技術檢查/.test(title)){if(seen[key])return;seen[key]={date:u.date,title:title,rest:rest,v:'ag',vn:V.some(function(v){return v.k==='ag'&&v.sw&&v.sw.switched&&v.sw.shadow&&v.sw.shadow.ok&&!v.sw.shadow.ended})?'積極版（正式與影子）':'積極版'};ups.push(seen[key]);return}
     if(seen[key]){if(seen[key].v!==t[1]){seen[key].v='both';seen[key].vn='兩個版本'}return}
     seen[key]={date:u.date,title:title,rest:rest,v:t[1],vn:t[2]};ups.push(seen[key])})});
   ups.sort(function(a,b){return a.date<b.date?-1:a.date>b.date?1:0});ups=ups.slice(0,4);
@@ -1353,11 +1358,21 @@ function renderSwitchText(SW,V,S,A){
   if(!SW.allAborted){
     var nv=SW.list.filter(function(v){return v.nvda});
     if(!nv.length)pts.push(switched?'<b>輝達曝險：</b>基期市值重算中，算好後補上。':'<b>輝達曝險：</b>換版當天用基期市值重算，算好後放在這裡。');
-    else{var up=nv.every(function(v){return num(v.nvda.holdNew)&&num(v.nvda.holdOld)&&v.nvda.holdNew>=v.nvda.holdOld});
-      var asOf=nv.map(function(v){return v.nvda.asOf}).filter(Boolean)[0]||B;
-      var one=function(v){var nm=v.k==='st'?'穩健版':'積極版';if(!v.nvda)return '新'+nm+'重算中';
-        return '新'+nm+'的輝達供應鏈曝險約 <span class="num">'+(num(v.nvda.holdNew)?fmt(v.nvda.holdNew,0)+'%':'（重算中）')+'</span>，原 v5 '+nm+'約 <span class="num">'+(num(v.nvda.holdOld)?fmt(v.nvda.holdOld,0)+'%':'（重算中）')+'</span>'};
-      pts.push('<b>'+(up?'輝達曝險沒有變低。':'輝達曝險。')+'</b>只看持股，'+SW.list.filter(function(v){return !v.aborted}).map(one).join('；')+'。數字用 '+D2(asOf)+' 市值計算，多數是低信心的推測。換版改掉的是「估值沒算進事件」，不是曝險高低。')}
+    else{var act=SW.list.filter(function(v){return !v.aborted}),asOf=nv.map(function(v){return v.nvda.asOf}).filter(Boolean)[0]||B;
+      var nmOf=function(v){return v.k==='st'?'穩健版':'積極版'};
+      /* 逐版判斷：只看持股，升降超過 2 個百分點才寫變高或變低（判斷值，經 Fable 審查） */
+      var dirOf=function(v){var x=v.nvda;if(!x||!num(x.holdNew)||!num(x.holdOld))return '';var d=x.holdNew-x.holdOld;return d>2?'變高':d<-2?'變低':'差不多'};
+      var ds=act.map(dirOf);
+      var head=ds.some(function(x){return !x})?'輝達曝險。':(ds.length>1&&ds.every(function(x){return x===ds[0]})?'輝達曝險：兩版都'+ds[0]+'。':'輝達曝險：'+act.map(function(v,i){return nmOf(v)+ds[i]}).join('，')+'。');
+      var pc0=function(x){return num(x)?'約 <span class="num">'+fmt(x,0)+'%</span>':'（重算中）'},pc1=function(x){return '<span class="num">'+fmt(x,1)+'%</span>'};
+      var one=function(v,i){var nm=nmOf(v),x=v.nvda;if(!x)return '新'+nm+'重算中';
+        return '新'+nm+(i?'':'的輝達供應鏈曝險')+pc0(x.holdNew)+(ds[i]==='變高'?'，高於原 v5 '+nm+'的':ds[i]==='變低'?'，低於原 v5 '+nm+'的':'，原 v5 '+nm)+pc0(x.holdOld)};
+      var tv=act.filter(function(v){return v.nvda&&num(v.nvda.totalNew)&&num(v.nvda.totalOld)});
+      var tot=tv.length?'占總資金：'+tv.map(function(v){return nmOf(v)+' '+pc1(v.nvda.totalNew)+'（原 '+pc1(v.nvda.totalOld)+'）'}).join('，')+
+        tv.filter(function(v){return dirOf(v)==='差不多'&&v.nvda.totalNew<v.nvda.totalOld-2}).map(function(v){return '；'+nmOf(v)+'占總資金變低，是因為現金變多'}).join('')+'。':'';
+      var ov=act.filter(function(v){return v.nvda&&num(v.nvda.holdNew)&&v.nvda.holdNew>25}).map(function(v){return '新'+nmOf(v)});
+      pts.push('<b>'+head+'</b>只看持股，'+act.map(one).join('；')+'。'+tot+(ov.length?'研究裡有一條 25% 的提醒線，'+ov.join('、')+'超過了；那條線是提醒，不是上限。':'')+
+        '數字用 '+D2(asOf)+' 市值計算，多數是低信心的推測。換版改掉的是「估值沒算進事件」，不是曝險高低。')}
   }
   $('s-sw-pts').innerHTML=pts.map(function(p){return '<li>'+p+'</li>'}).join('');
   var until=SW.until?'（'+esc(SW.until)+'）':'';
