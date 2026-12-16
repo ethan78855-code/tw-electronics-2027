@@ -3009,10 +3009,17 @@ function showTab(id){
 function topH(){const t=$('#top');if(t)document.documentElement.style.setProperty('--top-h',t.offsetHeight+'px');
   const q=$('#q');if(q)q.placeholder=innerWidth<600?'代號或名稱':'搜尋股票：3231 或 緯創';}
 function openAncestors(e){let p=e;while(p){if(p.tagName==='DETAILS'&&!p.open)p.open=true;p=p.parentElement;}}
+/* 從帶 # 的連結進來時，字型和每日資料會晚到，內容跟著變高：讀者自己動過之前，每次有東西晚到就再對一次位置 */
+let moved=false,at=null,loaded=document.readyState==='complete';
+const noteAt=()=>{at={y:window.scrollY,h:document.documentElement.scrollHeight};};
+['wheel','touchmove','pointerdown','keydown'].forEach(n=>addEventListener(n,()=>{moved=true;},{passive:true,capture:true}));
+/* 拖捲軸沒有上面那些事件：整頁高度沒變、位置卻離開了，就是讀者自己捲的 */
+addEventListener('scroll',()=>{if(loaded&&at&&document.documentElement.scrollHeight===at.h&&Math.abs(window.scrollY-at.y)>4)moved=true;},{passive:true});
+function resettle(){if(location.hash&&!moved)requestAnimationFrame(()=>{if(!moved)route();});}
 /* 全部展開時，段落捲到才排版，高度會跟著變，所以連對幾個畫面 */
-function pin(e,block){let n=flat?10:1;const f=()=>{e.scrollIntoView({block:block||'start',inline:'nearest',behavior:'instant'});if(--n>0)requestAnimationFrame(f);};f();}
+function pin(e,block){let n=flat?10:1;const f=()=>{e.scrollIntoView({block:block||'start',inline:'nearest',behavior:'instant'});noteAt();if(--n>0)requestAnimationFrame(f);};f();}
 function scrollToEl(e){const p=e.closest?e.closest('.tabp'):null;
-  if(!flat&&(TABS.indexOf(e.id)>=0||(p&&e===p.firstElementChild)))window.scrollTo({top:0,behavior:'instant'});else pin(e);}
+  if(!flat&&(TABS.indexOf(e.id)>=0||(p&&e===p.firstElementChild))){window.scrollTo({top:0,behavior:'instant'});noteAt();}else pin(e);}
 let marked=null;function mark(e){if(marked)marked.classList.remove('mark-hit');marked=null;if(e&&e.tagName==='TR'&&/^src-/.test(e.id)){marked=e;e.classList.add('mark-hit');}}
 /* 舊網址指到已經不存在的段落時，仍然停在對的分頁 */
 const PREFIX=[[/^(claude|agg|hold|ahold|cmp)/,'claude'],[/^(rank|stk)/,'rank'],[/^(outlook|grp|ind)/,'outlook'],[/^(cal|ev)/,'calendar'],[/^(review|rv)/,'review'],[/^(home|rule)/,'home']];
@@ -3020,6 +3027,7 @@ const PREFIX=[[/^(claude|agg|hold|ahold|cmp)/,'claude'],[/^(rank|stk)/,'rank'],[
 const OLD={'claude-v51':'claude-v51-stable','claude-holdings':'claude-v51-stable','agg-holdings':'claude-v51-agg','claude-track':'claude-today','claude-stable-notes':'claude-range','agg-risk':'claude-v5','claude-near':'claude-v5',
   'rank-top20':'rank-table','rank-flags':'rank-table','rank-supp':'rank-robust','rank-method':'rank-limits','rank-recon':'rank-limits'};
 function route(){
+  moved=false;at=null;
   let id='';try{id=decodeURIComponent((location.hash||'').slice(1));}catch(e){id='';}
   pending=null;id=OLD[id]||id.replace(/^(a?hold)51-/,'$1-');
   if(!id){showTab('home');return;}
@@ -3111,11 +3119,9 @@ function setData(doc){
   const pi=$('#pill-index');if(pi){pi.textContent=T&&T.as_of?tpl(VT.pill_index||'指數：資料到 {as_of_md}',{as_of_md:mdOf(T.as_of)}):(VT.pill_index_fail||'指數資料暫時讀不到');pi.classList.toggle('bad',!T||STALE);}
   ONDATA.forEach(f=>{try{f();}catch(e){if(window.console)console.error(e);}});
   redraw(true);lateTarget();scrollMarks();
-  if(location.hash&&T)requestAnimationFrame(()=>{if(Math.abs(window.scrollY-(routeY==null?window.scrollY:routeY))<4)route();});
+  resettle();
 }
-let routeY=null;
 function startData(){const m=$('meta[name="hub-data"]'),url=m?m.getAttribute('content'):'data/tracking.json';
-  routeY=window.scrollY;
   fetch(url,{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('http');return r.json();}).then(setData).catch(()=>setData(null));}
 
 /* ---------- 開始 ---------- */
@@ -3123,8 +3129,9 @@ drawTable(); /* 排名表 25 列一開始就有：別的分頁上的「看它在
 topH();setVer('stable');route();requestAnimationFrame(()=>requestAnimationFrame(startData));
 let lastW=innerWidth,tm;
 addEventListener('resize',()=>{if(innerWidth===lastW)return;lastW=innerWidth;clearTimeout(tm);tm=setTimeout(()=>{topH();redraw(true);},120);});
-if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{topH();redraw(true);});
-if(document.readyState!=='complete')addEventListener('load',()=>setTimeout(()=>{topH();if(location.hash)route();routeY=window.scrollY;},60));
+if(document.fonts&&document.fonts.ready){document.fonts.ready.then(()=>{topH();redraw(true);resettle();});
+  if(document.fonts.addEventListener)document.fonts.addEventListener('loadingdone',resettle);}
+if(!loaded)addEventListener('load',()=>setTimeout(()=>{topH();at=null;loaded=true;resettle();},60));
 })();
 
 </script>
