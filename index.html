@@ -709,7 +709,7 @@ table.ht .since{display:block;font-weight:400;font-size:11.5px;color:var(--ink-3
         <h3 class="sub">離分界很近</h3>
         <ul class="notes" id="s-near-v51" hidden>
           <li><b>名單不穩：</b>世芯-KY 因為股價漲了約 7% 出局，今國光因為長期趨勢轉向下出局。</li>
-          <li><b>穩健版資格剛好通過：</b>中磊（敏感度下緣 +1.5%）、AES-KY（+2.9%）、廣達（+3.4%）；川湖用保守算法（跌下來不算加分）是 +2.1%。</li>
+          <li><b>穩健版資格剛好通過：</b>中磊（敏感度下緣 +1.5%）、AES-KY（+2.9%）、廣達（+3.4%）；川湖用保守算法（跌下來不算加分）是 +2.2%。</li>
           <li><b>估值口徑：</b>樺漢的收盤離口徑切換的價格只有 1.9%。</li>
         </ul>
         <ul class="notes" id="s-near-v5">
@@ -758,7 +758,7 @@ table.ht .since{display:block;font-weight:400;font-size:11.5px;color:var(--ink-3
     <div class="doors">
       <a class="door rv" href="research.html#home"><b>模型設計</b><span>估值方法、規則表與實例</span><i aria-hidden="true">→</i></a>
       <a class="door rv" href="research.html#claude"><b>CLAUDE 指數</b><span>兩個版本的每日追蹤、持股與事件紀錄</span><i aria-hidden="true">→</i></a>
-      <a class="door rv" href="research.html#rank"><b>個股排名</b><span>估值結果，可搜尋與篩選</span><i aria-hidden="true">→</i></a>
+      <a class="door rv" href="research.html#rank"><b>個股排名</b><span>v5.1 前 25 名，含輝達事件四種情況</span><i aria-hidden="true">→</i></a>
       <a class="door rv" href="research.html#outlook"><b>產業展望</b><span>各產業看 2027 與 2028–2030</span><i aria-hidden="true">→</i></a>
       <a class="door rv" href="research.html#calendar"><b>觀察日曆</b><span>接下來要盯的日期與事件</span><i aria-hidden="true">→</i></a>
       <a class="door rv" href="research.html#review"><b>審查與限制</b><span>Fable 的審查紀錄、未驗證項目與免責</span><i aria-hidden="true">→</i></a>
@@ -1339,6 +1339,7 @@ function renderSwitchText(SW,V,S,A){
   if(switched)meta.push('基期 '+md(B)+' 收盤');else if(SW.status==='rolled')meta.push('原定基期 '+md(B0)+(num(SW.roll)?'，已順延 '+SW.roll+' 個交易日':'')+(C?'，下一個候選日 '+md(C):''));else if(SW.status!=='aborted')meta.push('基期預定 '+md(C)+' 收盤');
   $('s-sw-meta').textContent=meta.join('・');
   pts.push('<b>為什麼換。</b>原來的 v5 名單是 12/3 收盤選的，用的研究價格是 12/2，沒有算進 12/2 起輝達暫停出貨的報導。暫停的範圍說法不一：日經 12/2 說全面暫停，包含美國客戶；工商時報與 TrendForce 12/7 說只限受管制產品，加上 5 個新納管的市場。輝達沒有正式說明範圍，只在 12/4 的延遲申報通知（NT 10-Q）寫正在重新評估台灣部分受管制產品的出貨，並揭露內控有重大缺失；季報（10-Q）已在美東 12/9 如期申報，沒有重編。v5.1 把這件事算進估值之後，原來兩版各有大約四分之一的部位不再合格（12/14 計算：穩健約 26%、積極約 25%）。');
+  if(switched)pts.push('<b>換版當天的新消息。</b>'+md(B)+' 下午另有報導：輝達暫停部分晶片出貨給中國客戶。這在選股（'+md(SW.sel)+' 收盤）之後，組合沒有因此變動。我們另外做了粗略試算：穩健版有三檔持股會低於當初選股的門檻，細節在<a href="research.html#claude-trial">研究頁</a>。照規則，下一次重新選股是 2 月中。');
   pts.push('<b>這是裁量，不是規則。</b>事先寫好的換版條件沒有成立。負責審查的 AI 模型 Fable 建議等到 2 月中的例行重跑再換；使用者決定現在換。所以這次換版不能當成規則的成績。');
   if(switched)pts.push('<b>基期不回溯。</b>換版用 <span class="num">'+Dfull(B)+'</span> 的收盤價成交，不用更早的價格。指數沒有重設成 100：線從 12/1 的 100 一路接下去。');
   else if(SW.status==='aborted')pts.push('<b>為什麼中止。</b>基期原定 '+D2(B0)+'；之後連續順延 5 個交易日，範圍內收在跌停價的股票都還超過 10%，照規則中止，組合沒有動，帳照原來的 v5 組合算。');
@@ -1410,7 +1411,7 @@ function renderSwitchText(SW,V,S,A){
     $('s-scale-3n').textContent='49';$('s-scale-3').textContent='檔進指數範圍（A／B 級、定價與 RA 齊全）';
     $('s-fn-lede').textContent='不是挑幾檔熱門股。916 是 v5 的初篩（2026-12-02）；v5.1 沒有重新初篩，是用同一份深入名單重估，再照規則放進兩個版本。選股日 S＝'+(SW.sel||'—')+' 收盤，指數用新算，未回測。';
     $('s-fn-1p').textContent='上市櫃電子與半導體（v5 初篩）。';
-    setN('s-fn-2n',68);$('s-fn-2h').textContent='用 v5.1 重估';$('s-fn-2p').textContent='沿用 v5 的深入名單重估 68 檔：完成 67 檔，排出名次的 63 檔。';$('s-fn-2b').style.width=(68/916*100).toFixed(2)+'%';
+    setN('s-fn-2n',68);$('s-fn-2h').textContent='用 v5.1 重估';$('s-fn-2p').textContent='沿用 v5 的深入名單重估 68 檔：完成 67 檔，排出名次的 63 檔；其中 49 檔是定案名次，其餘是簡式暫列。';$('s-fn-2b').style.width=(68/916*100).toFixed(2)+'%';
     setN('s-fn-3n',49);$('s-fn-3h').textContent='指數範圍';$('s-fn-3p').textContent='A／B 級、v5.1 定價與 RA 都齊全的股票；範圍外的股票，數字再好也不放進組合。';$('s-fn-3b').style.width=(49/916*100).toFixed(2)+'%';
     $('s-fn-note').textContent='橫條長度是占 916 檔的比例。916 是 v5 初篩，v5.1 沿用名單重估。記憶體股兩版都排除。';
     /* 06 風險 */
