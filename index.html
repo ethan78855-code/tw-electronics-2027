@@ -961,6 +961,7 @@ function readVer(k,c,shadowRaw,evs,days,shared,today){
   var wt=obj(s.waiting)?s.waiting:null;vs.waitSince=wt?dOr(wt.since):null;
   vs.cand=cand||(st==='waiting_close'?vs.waitSince:null)||((st==='planned'||st==='waiting_close')&&!(vs.roll>0)?vs.B0:null);
   if(vs.switched&&!vs.B)throw new Error(k+' 已換版但沒有 base_date');
+  vs.Bver=vs.B&&obj(days)&&obj(days[vs.B])?days[vs.B].verified!==false:null;   /* 換版那一天的收盤驗證了沒 */
   vs.navPre=nOr(pickv(s,['nav_pre']));vs.navPost=nOr(pickv(s,['nav_post']));
   vs.buy=nOr(pickv(s,['buy']));vs.sell=nOr(pickv(s,['sell']));
   vs.cost=nOr(pickv(s,['cost']));vs.costBase=nOr(pickv(s,['cost_at_base']));vs.costPts=nOr(pickv(s,['cost_pts']));
@@ -1303,7 +1304,7 @@ function renderSwitchText(SW,V,S,A){
   var D2=function(d){return esc(md(d))},Dfull=function(d){return esc(d||'—')};
   var verNames=function(list){return list.map(function(v){return v.k==='st'?'穩健版':'積極版'})};
   var swList=SW.list.filter(function(v){return v.switched}),abList=SW.list.filter(function(v){return v.aborted});
-  var unver=V.some(function(v){return v.sw&&v.sw.switched&&v.c.verified===false});
+  var unver=V.some(function(v){return v.sw&&v.sw.switched&&(v.sw.Bver==null?v.c.verified===false:!v.sw.Bver)});
   var tmp=unver?'（暫定值，尚未驗證）':'';
   var link=' <a href="#s-switch">看說明 ↓</a>';
   var deferByVer=function(){var a=swList.filter(function(v){return v.nDefer>0});
